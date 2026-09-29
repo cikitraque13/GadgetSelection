@@ -14,7 +14,10 @@ $content = ob_get_clean();
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>GadgetSelection</title>
+<title><?= htmlspecialchars((string)($seo['title'] ?? 'GadgetSelection'), ENT_QUOTES, 'UTF-8') ?></title>
+<meta name="description" content="<?= htmlspecialchars((string)($seo['description'] ?? ''), ENT_QUOTES, 'UTF-8') ?>">
+<link rel="canonical" href="<?= htmlspecialchars((string)($seo['canonical'] ?? 'https://gadgetselection.com/'), ENT_QUOTES, 'UTF-8') ?>">
+<meta name="robots" content="<?= htmlspecialchars((string)($seo['robots'] ?? 'index,follow'), ENT_QUOTES, 'UTF-8') ?>">
     <!-- GadgetSelection favicon -->
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="16x16" href="/public/assets/favicons/favicon-16x16.png">

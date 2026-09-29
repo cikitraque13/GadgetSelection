@@ -4,7 +4,7 @@
             <img src="/public/assets/logo_gadgetselection_premium.webp" alt="GadgetSelection">
         </a>
 
-        <h1 class="sr-only">Gadgets seleccionados para escenarios reales</h1>
+        <span class="sr-only">Gadgets seleccionados para escenarios reales</span>
 
         <nav class="main-nav primary-nav" aria-label="Navegacion principal">
             <div class="nav-group nav-group--worlds">
