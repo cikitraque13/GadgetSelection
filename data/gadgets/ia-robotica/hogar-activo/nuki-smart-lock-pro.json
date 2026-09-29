@@ -1,0 +1,23 @@
+{
+  "id": "nuki-smart-lock-pro",
+  "title": "Nuki Smart Lock Pro",
+  "brand": "Nuki",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "hogar-activo"
+  ],
+  "category": "",
+  "ranking": 8,
+  "ranking_label": "Mejor para acceso inteligente",
+  "summary": "Cerradura inteligente con WiFi y Bluetooth integrados, Matter, acceso remoto y batería recargable, sin necesidad de bridge adicional.",
+  "best_for": "Automatizar el acceso a casa, abrir y cerrar a distancia y gestionar permisos desde el móvil o mediante el ecosistema Smart Home.",
+  "not_for": "",
+  "score": "9.1",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/hogar-activo/nuki-smart-lock-pro.jpg",
+  "affiliate_url": "https://link.amazon/B06oQq9WZ",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

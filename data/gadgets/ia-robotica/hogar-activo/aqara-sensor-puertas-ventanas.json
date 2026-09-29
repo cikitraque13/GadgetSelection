@@ -1,0 +1,23 @@
+{
+  "id": "aqara-sensor-puertas-ventanas",
+  "title": "Aqara Sensor de Puertas y Ventanas",
+  "brand": "Aqara",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "hogar-activo"
+  ],
+  "category": "",
+  "ranking": 6,
+  "ranking_label": "Mejor para puertas y ventanas",
+  "summary": "Sensor inalámbrico Zigbee que detecta la apertura y cierre de puertas y ventanas y permite activar alertas y automatizaciones domésticas.",
+  "best_for": "Controlar accesos y crear automatizaciones cuando se abre o cierra una puerta, ventana, cajón o armario.",
+  "not_for": "",
+  "score": "8.5",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/hogar-activo/aqara-sensor-puertas-ventanas.jpg",
+  "affiliate_url": "https://link.amazon/B0hgQSWLx",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

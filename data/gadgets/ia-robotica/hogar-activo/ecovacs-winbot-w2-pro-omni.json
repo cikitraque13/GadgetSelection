@@ -1,0 +1,23 @@
+{
+  "id": "ecovacs-winbot-w2-pro-omni",
+  "title": "ECOVACS WINBOT W2 PRO OMNI",
+  "brand": "ECOVACS",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "hogar-activo"
+  ],
+  "category": "",
+  "ranking": 3,
+  "ranking_label": "Mejor para limpiar cristales",
+  "summary": "Robot limpiacristales con estación multifunción, pulverización de triple boquilla y sistema de protección de 12 niveles.",
+  "best_for": "Ventanas grandes, cristaleras y hogares que quieren automatizar la limpieza de superficies de vidrio.",
+  "not_for": "",
+  "score": "8.7",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/hogar-activo/ecovacs-winbot-w2-pro-omni.jpg",
+  "affiliate_url": "https://link.amazon/B0hOcoEbK",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

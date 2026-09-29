@@ -1,0 +1,23 @@
+{
+  "id": "roborock-qrevo-s-pro-set",
+  "title": "Roborock Qrevo S Pro Set",
+  "brand": "Roborock",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "hogar-activo"
+  ],
+  "category": "",
+  "ranking": 2,
+  "ranking_label": "Mejor equilibrio calidad-precio",
+  "summary": "Robot aspirador y fregasuelos con 18.500 Pa, sistema antienredos, evitación de obstáculos y base automática con autolimpieza a alta temperatura.",
+  "best_for": "Hogares que buscan una limpieza muy automatizada y potente con una alternativa más equilibrada al segmento premium.",
+  "not_for": "",
+  "score": "8.8",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/hogar-activo/roborock-qrevo-s-pro-set.jpg",
+  "affiliate_url": "https://link.amazon/B057dY37E",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

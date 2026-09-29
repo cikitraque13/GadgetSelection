@@ -5,6 +5,7 @@ require_once __DIR__ . '/app/system/View.php';
 require_once __DIR__ . '/app/controllers/HomeController.php';
 require_once __DIR__ . '/app/controllers/WorldController.php';
 require_once __DIR__ . '/app/controllers/NeedController.php';
+require_once __DIR__ . '/app/catalog/GadgetRepository.php';
 
 $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
 $path = rtrim($path, '/');
@@ -80,17 +81,32 @@ if ($path === '/ia-robotica') {
 }
 
 if ($path === '/hogar-activo') {
-    View::render('pages/hogar-activo');
+    $gadgets = (new GadgetRepository(__DIR__ . DIRECTORY_SEPARATOR . 'data'))
+        ->findAllByWorldAndNeed('ia-robotica', 'hogar-activo', true);
+
+    View::render('pages/hogar-activo', [
+        'gadgets' => $gadgets,
+    ]);
     exit;
 }
 
 if ($path === '/robotica-util') {
-    View::render('pages/robotica-util');
+    $gadgets = (new GadgetRepository(__DIR__ . DIRECTORY_SEPARATOR . 'data'))
+        ->findAllByWorldAndNeed('ia-robotica', 'robotica-util', true);
+
+    View::render('pages/robotica-util', [
+        'gadgets' => $gadgets,
+    ]);
     exit;
 }
 
 if ($path === '/drones-y-makers') {
-    View::render('pages/drones-y-makers');
+    $gadgets = (new GadgetRepository(__DIR__ . DIRECTORY_SEPARATOR . 'data'))
+        ->findAllByWorldAndNeed('ia-robotica', 'drones-y-makers', true);
+
+    View::render('pages/drones-y-makers', [
+        'gadgets' => $gadgets,
+    ]);
     exit;
 }
 

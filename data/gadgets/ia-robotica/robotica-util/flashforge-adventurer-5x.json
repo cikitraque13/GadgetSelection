@@ -1,0 +1,23 @@
+{
+  "id": "flashforge-adventurer-5x",
+  "title": "Flashforge Adventurer 5X",
+  "brand": "Flashforge",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "robotica-util"
+  ],
+  "category": "",
+  "ranking": 1,
+  "ranking_label": "Mejor para fabricación multicolor",
+  "summary": "Impresora 3D multicolor de alta velocidad con sistema IFS, hasta 600 mm/s y gestión automática del filamento para fabricar piezas y prototipos.",
+  "best_for": "Crear prototipos, piezas funcionales y proyectos multicolor con un sistema rápido y automatizado.",
+  "not_for": "",
+  "score": "9.1",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/robotica-util/flashforge-adventurer-5x.jpg",
+  "affiliate_url": "https://link.amazon/B08uQZUEw",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

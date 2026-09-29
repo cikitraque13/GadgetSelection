@@ -1,0 +1,23 @@
+{
+  "id": "enabot-ebo-se-familybot",
+  "title": "Enabot EBO SE FamilyBot",
+  "brand": "Enabot",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "robotica-util"
+  ],
+  "category": "",
+  "ranking": 7,
+  "ranking_label": "Mejor para vigilar mascotas a distancia",
+  "summary": "Robot cámara móvil con vídeo 1080p, visión nocturna, audio bidireccional y recarga automática para recorrer el hogar y mantener contacto a distancia.",
+  "best_for": "Vigilar e interactuar con mascotas o supervisar el interior de casa desde el móvil mediante un robot que puede desplazarse por las habitaciones.",
+  "not_for": "",
+  "score": "9.1",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/robotica-util/enabot-ebo-se-familybot.png",
+  "affiliate_url": "https://link.amazon/B047yfHKe",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

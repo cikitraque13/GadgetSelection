@@ -1,0 +1,23 @@
+{
+  "id": "meross-interruptor-inteligente-cortina",
+  "title": "Meross Interruptor Inteligente de Cortina",
+  "brand": "Meross",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "hogar-activo"
+  ],
+  "category": "",
+  "ranking": 4,
+  "ranking_label": "Mejor para persianas automáticas",
+  "summary": "Interruptor WiFi para automatizar persianas y cortinas eléctricas, con control de apertura por porcentaje y compatibilidad con Alexa y Google Assistant.",
+  "best_for": "Automatizar persianas y cortinas eléctricas y controlar su apertura desde el móvil o mediante asistentes de voz.",
+  "not_for": "",
+  "score": "8.4",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/hogar-activo/meross-interruptor-inteligente-cortina.jpg",
+  "affiliate_url": "https://link.amazon/B02kuQZVh",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

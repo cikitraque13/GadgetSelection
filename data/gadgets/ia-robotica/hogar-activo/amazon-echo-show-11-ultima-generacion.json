@@ -1,0 +1,23 @@
+{
+  "id": "amazon-echo-show-11-ultima-generacion",
+  "title": "Amazon Echo Show 11 (última generación)",
+  "brand": "Amazon",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "hogar-activo"
+  ],
+  "category": "",
+  "ranking": 7,
+  "ranking_label": "Mejor para centralizar el hogar",
+  "summary": "Pantalla inteligente Full HD de 11\" con Alexa, audio espacial, cámara de 13 MP y controlador de Hogar digital integrado.",
+  "best_for": "Centralizar dispositivos compatibles, rutinas, videollamadas y control del hogar desde una única pantalla.",
+  "not_for": "",
+  "score": "9.0",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/hogar-activo/amazon-echo-show-11-ultima-generacion.jpg",
+  "affiliate_url": "https://link.amazon/B0ePQwgEk",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

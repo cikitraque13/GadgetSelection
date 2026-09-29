@@ -1,0 +1,23 @@
+{
+  "id": "bobovr-m3-pro",
+  "title": "BOBOVR M3 Pro",
+  "brand": "BOBOVR",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "robotica-util"
+  ],
+  "category": "",
+  "ranking": 6,
+  "ranking_label": "Mejor para ampliar la autonomía VR",
+  "summary": "Correa ergonómica compatible con Meta Quest 3 y Quest 3S, con batería magnética intercambiable de 5200 mAh para mejorar el reparto del peso y prolongar las sesiones de realidad virtual.",
+  "best_for": "Mejorar la comodidad y ampliar la autonomía de las Meta Quest 3 y Quest 3S con una batería intercambiable que añade aproximadamente 2 horas de uso según la aplicación.",
+  "not_for": "",
+  "score": "9.0",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/robotica-util/bobovr-m3-pro.jpg",
+  "affiliate_url": "https://link.amazon/B04UGkQ8c",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

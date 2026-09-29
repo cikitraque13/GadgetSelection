@@ -1,0 +1,23 @@
+{
+  "id": "meta-quest-3-512-gb",
+  "title": "Meta Quest 3 512 GB",
+  "brand": "Meta",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "robotica-util"
+  ],
+  "category": "",
+  "ranking": 5,
+  "ranking_label": "Mejor para realidad mixta premium",
+  "summary": "Visor premium de realidad virtual y mixta con Snapdragon XR2 Gen 2, 8 GB de RAM, 512 GB de almacenamiento y pantalla de mayor resolución para una experiencia visual más avanzada.",
+  "best_for": "Quienes buscan dar el salto desde la Quest 3S a una experiencia superior en calidad visual, almacenamiento y realidad mixta.",
+  "not_for": "",
+  "score": "9.4",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/robotica-util/meta-quest-3-512-gb.jpg",
+  "affiliate_url": "https://link.amazon/B080GbHrG",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

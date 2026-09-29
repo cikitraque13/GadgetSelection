@@ -1,0 +1,23 @@
+{
+  "id": "dolphin-nautilus-cc-plus",
+  "title": "Dolphin Nautilus CC Plus",
+  "brand": "Dolphin",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "drones-y-makers"
+  ],
+  "category": "",
+  "ranking": 5,
+  "ranking_label": "Mejor para automatizar la piscina",
+  "summary": "Robot limpiafondos para piscinas de hasta 12 m, diseñado para limpiar fondo y paredes mediante cepillado activo, doble filtración y ciclos programables de limpieza.",
+  "best_for": "Automatizar el mantenimiento periódico de la piscina y reducir la limpieza manual de suciedad, residuos y paredes mediante ciclos de trabajo programados.",
+  "not_for": "",
+  "score": "9.0",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/drones-y-makers/dolphin-nautilus-cc-plus.jpg",
+  "affiliate_url": "https://link.amazon/B02RU3mJL",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

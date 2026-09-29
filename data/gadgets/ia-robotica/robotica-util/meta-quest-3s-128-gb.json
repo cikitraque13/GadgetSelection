@@ -1,0 +1,23 @@
+{
+  "id": "meta-quest-3s-128-gb",
+  "title": "Meta Quest 3S 128 GB",
+  "brand": "Meta",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "robotica-util"
+  ],
+  "category": "",
+  "ranking": 4,
+  "ranking_label": "Mejor para realidad virtual y mixta",
+  "summary": "Visor autónomo de realidad virtual y mixta con Snapdragon XR2 Gen 2, 8 GB de RAM, passthrough a color y controles Touch Plus para experiencias inmersivas sin cables.",
+  "best_for": "Jugar, entrenar, explorar experiencias inmersivas y combinar contenidos virtuales con el entorno real sin depender de una consola.",
+  "not_for": "",
+  "score": "9.1",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/robotica-util/meta-quest-3s-128-gb.jpg",
+  "affiliate_url": "https://link.amazon/B0ggGRWYp",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

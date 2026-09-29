@@ -1,0 +1,23 @@
+{
+  "id": "dji-pack-neo-2-vuela-mas",
+  "title": "DJI Pack Neo 2 Vuela Más",
+  "brand": "DJI",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "drones-y-makers"
+  ],
+  "category": "",
+  "ranking": 1,
+  "ranking_label": "Mejor para vuelo inteligente y seguimiento",
+  "summary": "Dron compacto de 151 g con cámara 4K, ActiveTrack, control gestual y detección omnidireccional de obstáculos, acompañado de tres baterías y centro de carga para ampliar las sesiones de vuelo.",
+  "best_for": "Capturar viajes, actividades y tomas aéreas con seguimiento automático y controles sencillos, en un dron ligero diseñado para volar y grabar con mínima preparación.",
+  "not_for": "",
+  "score": "9.3",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/drones-y-makers/dji-pack-neo-2-vuela-mas.jpg",
+  "affiliate_url": "https://link.amazon/B02etepsq",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

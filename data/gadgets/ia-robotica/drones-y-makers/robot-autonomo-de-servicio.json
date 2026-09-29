@@ -1,0 +1,23 @@
+{
+  "id": "robot-autonomo-de-servicio",
+  "title": "Robot autónomo de servicio",
+  "brand": "Robot autónomo",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "drones-y-makers"
+  ],
+  "category": "",
+  "ranking": 6,
+  "ranking_label": "Mejor para robótica de servicio",
+  "summary": "Robot autónomo de servicio con cuatro niveles de carga, navegación inteligente en interiores, prevención de obstáculos y avisos por voz para transportar alimentos, bebidas y otros objetos.",
+  "best_for": "Automatizar tareas de transporte y reparto en restaurantes, hoteles, grandes espacios privados y otros entornos interiores donde resulte útil desplazar objetos con mínima intervención.",
+  "not_for": "",
+  "score": "8.9",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/drones-y-makers/robot-autonomo-de-servicio.png",
+  "affiliate_url": "https://link.amazon/B0619MnLp",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

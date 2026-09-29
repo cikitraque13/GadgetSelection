@@ -1,0 +1,23 @@
+{
+  "id": "ray-ban-meta-wayfarer",
+  "title": "Ray-Ban Meta Wayfarer",
+  "brand": "Ray-Ban",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "robotica-util"
+  ],
+  "category": "",
+  "ranking": 3,
+  "ranking_label": "Mejor para IA wearable",
+  "summary": "Gafas inteligentes con cámara de 12 MP, audio open-ear, micrófonos integrados y Meta AI para capturar, escuchar e interactuar por voz sin sacar el móvil.",
+  "best_for": "Usar IA, cámara, música, llamadas y funciones inteligentes con las manos libres en un formato de gafas de uso cotidiano.",
+  "not_for": "",
+  "score": "9.0",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/robotica-util/ray-ban-meta-wayfarer.jpg",
+  "affiliate_url": "https://link.amazon/B00vj30lp",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

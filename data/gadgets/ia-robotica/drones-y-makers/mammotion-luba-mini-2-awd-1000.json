@@ -1,0 +1,23 @@
+{
+  "id": "mammotion-luba-mini-2-awd-1000",
+  "title": "MAMMOTION LUBA Mini 2 AWD 1000",
+  "brand": "MAMMOTION",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "drones-y-makers"
+  ],
+  "category": "",
+  "ranking": 4,
+  "ranking_label": "Mejor para automatizar jardines",
+  "summary": "Robot cortacésped AWD sin cable perimetral, con navegación NetRTK, visión AI tricámara y mapeo automático, diseñado para trabajar en jardines de hasta 1.000 m² y terrenos complejos.",
+  "best_for": "Automatizar el mantenimiento de jardines con pendientes, múltiples zonas y obstáculos, utilizando navegación inteligente y tracción integral para trabajar con mínima intervención.",
+  "not_for": "",
+  "score": "9.3",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/drones-y-makers/mammotion-luba-mini-2-awd-1000.jpg",
+  "affiliate_url": "https://link.amazon/B0ipsf1sE",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dreame-l50s-pro-ultra",
+  "title": "Dreame L50s Pro Ultra",
+  "brand": "Dreame",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "hogar-activo"
+  ],
+  "category": "",
+  "ranking": 1,
+  "ranking_label": "Mejor para automatización total",
+  "summary": "Robot aspirador y fregasuelos premium con 30.000 Pa, autolimpieza de mopa a 100 °C, DuoBrush 100 % antienredos, limpieza de bordes y esquinas, superación de obstáculos de hasta 4 cm y elusión de obstáculos con IA.",
+  "best_for": "Hogares que buscan delegar al máximo la aspiración y el fregado con una base de mantenimiento automático.",
+  "not_for": "",
+  "score": "9.2",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/hogar-activo/dreame-l50s-pro-ultra.jpg",
+  "affiliate_url": "https://link.amazon/B0b6pZT1m",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

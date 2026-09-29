@@ -1,0 +1,23 @@
+{
+  "id": "aqara-2k-camara-hub-interior-g3",
+  "title": "Aqara 2K Cámara Hub Interior G3",
+  "brand": "Aqara",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "hogar-activo"
+  ],
+  "category": "",
+  "ranking": 5,
+  "ranking_label": "Mejor para vigilancia inteligente",
+  "summary": "Cámara interior 2K con visión de 360°, reconocimiento facial y de gestos mediante IA y funciones de hub para el hogar inteligente.",
+  "best_for": "Vigilar el interior de casa y centralizar automatizaciones compatibles desde un mismo dispositivo.",
+  "not_for": "",
+  "score": "8.8",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/hogar-activo/aqara-2k-camara-hub-interior-g3.jpg",
+  "affiliate_url": "https://link.amazon/B01vt4bJX",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}

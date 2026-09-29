@@ -1,0 +1,23 @@
+{
+  "id": "bambu-lab-a1-mini-lampara-led",
+  "title": "Bambu Lab A1 Mini + Lámpara LED",
+  "brand": "Bambu Lab",
+  "world_id": "ia-robotica",
+  "need_ids": [
+    "robotica-util"
+  ],
+  "category": "",
+  "ranking": 2,
+  "ranking_label": "Mejor para iniciarse en impresión 3D",
+  "summary": "Impresora 3D compacta con calibración totalmente automática, compensación activa de flujo y kit de lámpara LED, diseñada para facilitar los primeros proyectos.",
+  "best_for": "Empezar en impresión 3D con una máquina compacta, automatizada y sencilla de utilizar para piezas, proyectos creativos y prototipos.",
+  "not_for": "",
+  "score": "8.9",
+  "price": "",
+  "pros": [],
+  "cons": [],
+  "image": "/public/assets/images/gadgets/ia-robotica/robotica-util/bambu-lab-a1-mini-lampara-led.jpg",
+  "affiliate_url": "https://link.amazon/B07k67HRj",
+  "affiliate_rel": "sponsored nofollow noopener",
+  "status": "published"
+}
