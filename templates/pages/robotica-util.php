@@ -14,9 +14,9 @@ if (!function_exists('h')) {
          data-world-id="ia-robotica"
          data-need-id="robotica-util">
     <nav class="breadcrumbs">
-        <a href="/">Inicio</a>
+        <a href="/" data-ga-nav data-ga-nav-area="need" data-ga-nav-group="breadcrumb" data-ga-nav-item="home" data-ga-nav-destination-type="home" data-ga-nav-destination-id="home">Inicio</a>
         <span>›</span>
-        <a href="/ia-robotica">IA y Robótica</a>
+        <a href="/ia-robotica" data-ga-nav data-ga-nav-area="need" data-ga-nav-group="breadcrumb" data-ga-nav-item="world" data-ga-nav-destination-type="world">IA y Robótica</a>
         <span>›</span>
         <strong>Robótica útil</strong>
     </nav>
@@ -27,7 +27,7 @@ if (!function_exists('h')) {
             <h1>Robótica útil</h1>
             <p>Robots para asistir, aprender, interactuar y acercar la nueva generación de máquinas inteligentes a la vida diaria.</p>
             <div class="need-hero__actions">
-                <a href="#gadgets" class="need-primary-link">Ver gadgets recomendados</a>
+                <a href="#gadgets" class="need-primary-link" data-ga-nav data-ga-nav-area="need" data-ga-nav-group="need_hero" data-ga-nav-item="gadgets" data-ga-nav-destination-type="section" data-ga-nav-destination-id="gadgets">Ver gadgets recomendados</a>
             </div>
         </div>
 

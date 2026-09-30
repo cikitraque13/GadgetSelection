@@ -15,6 +15,47 @@
         };
     }
 
+    function pathParts(href) {
+        try {
+            var url = new URL(href, window.location.origin);
+            if (url.origin !== window.location.origin) return [];
+            return url.pathname.split('/').filter(Boolean);
+        } catch (_) {
+            return [];
+        }
+    }
+
+    function navigationParams(el, scope) {
+        scope = scope || el;
+        var destinationType = el.dataset.gaNavDestinationType || scope.dataset.gaNavDestinationType || undefined;
+        var navArea = el.dataset.gaNavArea || scope.dataset.gaNavArea || undefined;
+        var parts = pathParts(el.getAttribute('href') || '');
+        var destinationId = el.dataset.gaNavDestinationId || (parts.length ? parts[parts.length - 1] : (destinationType === 'home' ? 'home' : undefined));
+        var worldId = el.dataset.gaNavWorldId || scope.dataset.gaNavWorldId || undefined;
+        var needId = el.dataset.gaNavNeedId || scope.dataset.gaNavNeedId || undefined;
+        var pageContext = (navArea === 'world' || (navArea === 'need' && destinationType === 'section'))
+            ? document.querySelector('[data-ga-world-view], [data-ga-need-view]')
+            : null;
+
+        if (!worldId && pageContext) worldId = pageContext.dataset.worldId || undefined;
+        if (!needId && pageContext && destinationType === 'section') needId = pageContext.dataset.needId || undefined;
+        if (destinationType === 'world' && !worldId) worldId = destinationId;
+        if (destinationType === 'need') {
+            if (!needId) needId = destinationId;
+            if (!worldId && parts.length > 1) worldId = parts[0];
+        }
+
+        return {
+            nav_area: navArea,
+            nav_group: el.dataset.gaNavGroup || scope.dataset.gaNavGroup || undefined,
+            nav_item: el.dataset.gaNavItem || destinationId,
+            destination_type: destinationType,
+            destination_id: destinationId,
+            world_id: worldId,
+            need_id: needId
+        };
+    }
+
     function updateConsent(granted) {
         if (typeof window.gtag !== 'function') return;
         window.gtag('consent', 'update', {
@@ -112,14 +153,49 @@
         }
 
         document.addEventListener('click', function (event) {
-            var link = event.target.closest('[data-ga-amazon-click]');
-            if (!link) return;
-            sendEvent('amazon_click', {
-                gadget_id: link.dataset.gadgetId || undefined,
-                need_id: link.dataset.needId || undefined,
-                world_id: link.dataset.worldId || undefined,
-                destination: 'amazon'
-            });
+            var amazonLink = event.target.closest('[data-ga-amazon-click]');
+            if (amazonLink) {
+                var gadgetCard = amazonLink.closest('[data-ga-gadget-view]');
+                sendEvent('amazon_click', {
+                    gadget_id: amazonLink.dataset.gadgetId || undefined,
+                    need_id: amazonLink.dataset.needId || undefined,
+                    world_id: amazonLink.dataset.worldId || undefined,
+                    brand: gadgetCard ? (gadgetCard.dataset.brand || undefined) : undefined,
+                    ranking: gadgetCard ? (gadgetCard.dataset.ranking || undefined) : undefined,
+                    destination: 'amazon'
+                });
+            }
+
+            var navElement = event.target.closest('[data-ga-nav]');
+            var navScope = null;
+
+            if (navElement && navElement.tagName === 'FORM') navElement = null;
+
+            if (!navElement) {
+                var internalLink = event.target.closest('a[href]');
+                navScope = internalLink ? internalLink.closest('[data-ga-nav-scope]') : null;
+                if (internalLink && navScope) navElement = internalLink;
+            }
+
+            if (!navElement) return;
+            sendEvent('navigation_click', navigationParams(navElement, navScope || navElement));
+        }, true);
+
+        document.addEventListener('submit', function (event) {
+            var form = event.target.closest('form[data-ga-nav]');
+            if (!form) return;
+
+            var params = navigationParams(form, form);
+            var destination = form.elements && form.elements.world ? form.elements.world.value : '';
+            var parts = pathParts(destination);
+
+            if (parts.length) {
+                params.destination_id = parts[parts.length - 1];
+                params.nav_item = params.destination_id;
+                params.world_id = params.destination_id;
+            }
+
+            sendEvent('navigation_click', params);
         }, true);
     });
 })();

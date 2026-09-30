@@ -24,9 +24,9 @@ if (!function_exists('h')) {
          data-world-id="<?php echo h($worldId); ?>"
          data-need-id="<?php echo h($needId); ?>">
     <nav class="breadcrumbs">
-        <a href="/">Inicio</a>
+        <a href="/" data-ga-nav data-ga-nav-area="need" data-ga-nav-group="breadcrumb" data-ga-nav-item="home" data-ga-nav-destination-type="home" data-ga-nav-destination-id="home">Inicio</a>
         <span>›</span>
-        <a href="/<?php echo h($worldSlug); ?>">
+        <a href="/<?php echo h($worldSlug); ?>" data-ga-nav data-ga-nav-area="need" data-ga-nav-group="breadcrumb" data-ga-nav-item="world" data-ga-nav-destination-type="world">
             <?php echo h($worldTitle); ?>
         </a>
         <span>›</span>
@@ -40,7 +40,7 @@ if (!function_exists('h')) {
             <p><?php echo h($needDescription); ?></p>
 
             <div class="need-hero__actions">
-                <a href="#gadgets" class="need-primary-link">Ver gadgets recomendados</a>
+                <a href="#gadgets" class="need-primary-link" data-ga-nav data-ga-nav-area="need" data-ga-nav-group="need_hero" data-ga-nav-item="gadgets" data-ga-nav-destination-type="section" data-ga-nav-destination-id="gadgets">Ver gadgets recomendados</a>
             </div>
         </div>
 

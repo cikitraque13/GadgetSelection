@@ -376,7 +376,7 @@ if ($worldHeroImage !== '') {
 
                     <div class="landing-hero__primary">
                         <h1><?php echo h($heroTitle); ?></h1>
-                        <a class="landing-hero__index-link" href="#world-index">Ver indice</a>
+                        <a class="landing-hero__index-link" href="#world-index" data-ga-nav data-ga-nav-area="world" data-ga-nav-group="hero" data-ga-nav-item="world-index" data-ga-nav-destination-type="section" data-ga-nav-destination-id="world-index">Ver indice</a>
                         <p class="landing-lead"><?php echo h($heroSupport); ?></p>
                     </div>
 
@@ -447,7 +447,7 @@ if ($worldHeroImage !== '') {
             </div>
         </section>
 
-        <section id="world-index" class="landing-grid-block" aria-label="Rejilla de entradas">
+        <section id="world-index" class="landing-grid-block" aria-label="Rejilla de entradas" data-ga-nav-scope data-ga-nav-area="world" data-ga-nav-group="world_index" data-ga-nav-destination-type="need">
             <div class="landing-grid-block__head">
                 <p class="landing-section-kicker">Entradas activas</p>
                 <h2><?php echo 'Elige por necesidad, no por acumulaci' . "\u{00f3}" . 'n'; ?></h2>

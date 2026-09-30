@@ -1,4 +1,4 @@
-<section class="home-criteria-block">
+<section class="home-criteria-block" data-ga-nav-scope data-ga-nav-area="home" data-ga-nav-group="real_need" data-ga-nav-destination-type="need">
     <div class="container">
         <div class="criteria-box">
             <div class="criteria-topbar"></div>
@@ -51,7 +51,7 @@
                         </span>
                     </a>
 
-                    <a href="/hogar-activo" class="criteria-item criteria-item--hogar">
+                    <a href="/hogar-activo" class="criteria-item criteria-item--hogar" data-ga-nav-world-id="ia-robotica">
                         <span class="criteria-tick">06</span>
                         <span class="criteria-text">
                             <strong>Hogar inteligente</strong>

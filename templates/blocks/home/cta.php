@@ -1,4 +1,4 @@
-<section class="home-cta">
+<section class="home-cta" data-ga-nav-scope data-ga-nav-area="home" data-ga-nav-group="gadget_selection" data-ga-nav-destination-type="need">
     <div class="container">
         <div class="home-cta-card home-cta-card--selection">
             <div class="home-cta-copy">
@@ -15,7 +15,7 @@
                 <a href="/viaje-tecnologia/auriculares-viaje" class="cta-button">Viaje inteligente</a>
                 <a href="/entrenamiento-recuperacion/entrenamiento-casa" class="cta-button">Entrenar en casa</a>
                 <a href="/dolor-ergonomia/recuperacion-muscular" class="cta-button">Recupera en casa</a>
-                <a href="/robotica-util" class="cta-button">Robótica útil</a>
+                <a href="/robotica-util" class="cta-button" data-ga-nav-world-id="ia-robotica">Robótica útil</a>
             </div>
         </div>
     </div>

@@ -18,7 +18,7 @@
                 </p>
             </div>
 
-            <form class="footer-capture-form" action="/" method="get" onsubmit="var destination=this.elements['world'].value; if(destination){window.location.href=destination;} return false;">
+            <form class="footer-capture-form" action="/" method="get" data-ga-nav data-ga-nav-area="footer" data-ga-nav-group="world_selector" data-ga-nav-destination-type="world" onsubmit="var destination=this.elements['world'].value; if(destination){window.location.href=destination;} return false;">
                 <label class="sr-only" for="footer-world">Elige un mundo</label>
                 <div class="footer-world-select">
                     <button class="footer-world-select__trigger" type="button" aria-haspopup="listbox" aria-expanded="false">Elige un mundo</button>

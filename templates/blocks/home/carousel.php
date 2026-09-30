@@ -45,7 +45,7 @@ $slides = [
 ];
 ?>
 
-<section class="home-carousel">
+<section class="home-carousel" data-ga-nav-scope data-ga-nav-area="home" data-ga-nav-group="carousel" data-ga-nav-destination-type="world">
     <div class="container">
         <div class="carousel-shell" id="homeCarousel">
             <?php foreach ($slides as $index => $slide): ?>

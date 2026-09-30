@@ -1,13 +1,13 @@
 <header class="site-header">
     <div class="header-container">
-        <a href="/" class="logo" aria-label="Ir al inicio">
+        <a href="/" class="logo" aria-label="Ir al inicio" data-ga-nav data-ga-nav-area="header" data-ga-nav-group="brand" data-ga-nav-item="logo" data-ga-nav-destination-type="home" data-ga-nav-destination-id="home">
             <img src="/public/assets/logo_gadgetselection_premium.webp" alt="GadgetSelection">
         </a>
 
         <span class="sr-only">Gadgets seleccionados para escenarios reales</span>
 
         <nav class="main-nav primary-nav" aria-label="Navegacion principal">
-            <div class="nav-group nav-group--worlds">
+            <div class="nav-group nav-group--worlds" data-ga-nav-scope data-ga-nav-area="header" data-ga-nav-group="worlds" data-ga-nav-destination-type="world">
                 <button class="nav-link nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">
                     Mundos
                 </button>
@@ -21,7 +21,7 @@
                 </div>
             </div>
 
-            <div class="nav-group nav-group--solutions">
+            <div class="nav-group nav-group--solutions" data-ga-nav-scope data-ga-nav-area="header" data-ga-nav-group="solutions" data-ga-nav-destination-type="need">
                 <button class="nav-link nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">
                     Soluciones
                 </button>
@@ -32,11 +32,11 @@
                     <a href="/viaje-tecnologia/organizadores-cables">Viajo con demasiado cable</a>
                     <a href="/entrenamiento-recuperacion/compresion-muscular">Tengo piernas cargadas</a>
                     <a href="/outdoor-supervivencia/linternas-recargables">Necesito luz fiable</a>
-                    <a href="/hogar-activo">Quiero automatizar mi día a día</a>
+                    <a href="/hogar-activo" data-ga-nav-world-id="ia-robotica">Quiero automatizar mi día a día</a>
                 </div>
             </div>
 
-            <div class="nav-group nav-group--rankings">
+            <div class="nav-group nav-group--rankings" data-ga-nav-scope data-ga-nav-area="header" data-ga-nav-group="rankings" data-ga-nav-destination-type="need">
                 <button class="nav-link nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">
                     Rankings
                 </button>
@@ -47,11 +47,11 @@
                     <a href="/entrenamiento-recuperacion/pistolas-masaje">Top pistolas de masaje</a>
                     <a href="/outdoor-supervivencia/filtros-agua">Top filtros de agua</a>
                     <a href="/dolor-ergonomia/postura-escritorio">Top postura escritorio</a>
-                    <a href="/robotica-util">Top robótica e IA</a>
+                    <a href="/robotica-util" data-ga-nav-world-id="ia-robotica">Top robótica e IA</a>
                 </div>
             </div>
 
-            <div class="nav-group nav-group--essentials">
+            <div class="nav-group nav-group--essentials" data-ga-nav-scope data-ga-nav-area="header" data-ga-nav-group="essentials" data-ga-nav-destination-type="need">
                 <button class="nav-link nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">
                     Esenciales
                 </button>
@@ -62,11 +62,11 @@
                     <a href="/viaje-tecnologia/seguridad-equipaje">Seguridad de equipaje</a>
                     <a href="/entrenamiento-recuperacion/entrenamiento-casa">Entrenamiento en casa</a>
                     <a href="/dolor-ergonomia/muneca-antebrazo">Muneca y antebrazo</a>
-                    <a href="/drones-y-makers">Drones y makers</a>
+                    <a href="/drones-y-makers" data-ga-nav-world-id="ia-robotica">Drones y makers</a>
                 </div>
             </div>
 
-            <div class="nav-group nav-group--gadgets">
+            <div class="nav-group nav-group--gadgets" data-ga-nav-scope data-ga-nav-area="header" data-ga-nav-group="gadgets" data-ga-nav-destination-type="need">
                 <button class="nav-link nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">
                     Gadgets
                 </button>
@@ -77,7 +77,7 @@
                     <a href="/viaje-tecnologia/localizadores-bluetooth">Localizadores bluetooth</a>
                     <a href="/entrenamiento-recuperacion/hidratacion-medicion">Hidratacion y medicion</a>
                     <a href="/dolor-ergonomia/piernas-circulacion">Piernas y circulacion</a>
-                    <a href="/drones-y-makers">Drones y makers</a>
+                    <a href="/drones-y-makers" data-ga-nav-world-id="ia-robotica">Drones y makers</a>
                 </div>
             </div>
         </nav>
@@ -87,7 +87,7 @@
                 &#9776;
             </button>
 
-            <div class="menu-panel" aria-label="Menu editorial">
+            <div class="menu-panel" aria-label="Menu editorial" data-ga-nav-scope data-ga-nav-area="header" data-ga-nav-group="editorial_menu" data-ga-nav-destination-type="editorial">
                 <a href="/metodo-riguroso">Metodo riguroso</a>
                 <a href="/fallos-reales">Fallos reales</a>
                 <a href="/claves-tecnicas">Claves tecnicas</a>

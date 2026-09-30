@@ -5,7 +5,7 @@
             <img class="ia-robotica-hero__image" src="/public/assets/images/ia-robotica/hero-indice.jpg" alt="IA y Robótica: tecnología inteligente para la vida diaria" fetchpriority="high">
         </section>
 
-        <section id="world-index" class="landing-grid-block" aria-label="Entradas de IA y Robótica">
+        <section id="world-index" class="landing-grid-block" aria-label="Entradas de IA y Robótica" data-ga-nav-scope data-ga-nav-area="world" data-ga-nav-group="world_index" data-ga-nav-destination-type="need" data-ga-nav-world-id="ia-robotica">
             <div class="landing-grid-block__head">
                 <p class="landing-section-kicker">Tres entradas</p>
                 <h2>Elige cómo quieres convivir con la nueva tecnología</h2>
