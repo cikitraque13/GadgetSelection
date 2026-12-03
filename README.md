@@ -11,12 +11,13 @@ Aplicación PHP que organiza el catálogo por mundos (`/{world}`) y necesidades 
 | Dato | Valor |
 | --- | --- |
 | Repositorio | [cikitraque13/GadgetSelection](https://github.com/cikitraque13/GadgetSelection) |
-| Rama de producción | `main` en `7c4c684c5730514736392b6418c217481db9dc40`. Tras la limpieza del 3 dic 2026 es la única rama de producción. Cualquier otra rama es de trabajo y no se fusiona sin OK. |
+| Rama de producción | `main`. Tras la limpieza del 3 dic 2026 es la única rama remota. El código del sitio es el de `1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7` (fusión del PR #2). Este README se actualiza en un commit posterior, solo documentación. Cualquier otra rama es de trabajo y no se fusiona sin OK. |
 | Tags | 0 |
+| Gold freeze | Archivo local `C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip`, solo lectura. No es un tag ni una rama y no está en el repositorio. SHA256 `8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934`. Copia de la carpeta local en `1093bc8` más las notas de `docs/` y este README. Creado el 2026-12-03 a las 04:51 Europe/Madrid. |
 | Sitio | [https://gadgetselection.com/](https://gadgetselection.com/) |
 | Sitemap | [https://gadgetselection.com/sitemap.xml](https://gadgetselection.com/sitemap.xml) (51 URL) |
 | robots.txt | [https://gadgetselection.com/robots.txt](https://gadgetselection.com/robots.txt) |
-| Despliegue | Railway, proyecto `Gadgetselection_Project`, entorno `production`, servicio `GadgetSelection`. Último despliegue: SUCCESS sobre `7c4c684` el 2026-12-03 a las 03:34 Europe/Madrid (fusión del PR #1) |
+| Despliegue | Railway, proyecto `Gadgetselection_Project`, entorno `production`, servicio `GadgetSelection`. Se despliega automáticamente desde `main`. Último SUCCESS verificado antes de esta actualización del README: `1093bc8`, 2026-12-03 a las 04:42 Europe/Madrid (fusión del PR #2). El anterior, `7c4c684` a las 03:34 (PR #1), quedó reemplazado. |
 
 No hay flujos de GitHub Actions en este repositorio. No se incluye badge de CI.
 
@@ -45,7 +46,7 @@ En Windows, `start-server.ps1` arranca el mismo servidor en el puerto 8000 (`php
 
 ## Estructura del repositorio
 
-Raíz de `main` en `7c4c684`:
+Raíz de `main`. El código del sitio es el de `1093bc8`; este README cambia solo en el commit de documentación. Una sola aplicación PHP: no hay `backend/` ni `frontend/`, y no se crean vacías. `router.php` e `index.php` sirven el sitio.
 
 ```
 .
@@ -60,6 +61,7 @@ Raíz de `main` en `7c4c684`:
 ├── index.php         # Enrutado de páginas
 ├── router.php        # Entrada del servidor PHP embebido
 ├── railway.json      # Comando de arranque en Railway
+├── README.md
 ├── robots.txt
 ├── sitemap.xml
 ├── favicon.ico
@@ -102,4 +104,4 @@ La URL canónica del sitio es `https://gadgetselection.com/` (apex HTTPS). El de
 
 ## Sitemap
 
-El `sitemap.xml` de `main` es idéntico al servido en [https://gadgetselection.com/sitemap.xml](https://gadgetselection.com/sitemap.xml): 51 URL `https://gadgetselection.com/...`, sin `http://` y sin `www`. `robots.txt` apunta a ese sitemap.
+El `sitemap.xml` de `main` coincide con el servido en [https://gadgetselection.com/sitemap.xml](https://gadgetselection.com/sitemap.xml): 51 URL `https://gadgetselection.com/...`, sin `http://` y sin `www`, cada una con `<lastmod>2026-12-03</lastmod>`. Las 51 `<loc>` no cambiaron, incluidas `https://gadgetselection.com/dolor-ergonomia` y `https://gadgetselection.com/entrenamiento-recuperacion/compresion-muscular`. `robots.txt` apunta a ese sitemap.
