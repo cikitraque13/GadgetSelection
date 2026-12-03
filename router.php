@@ -36,6 +36,10 @@ function sendStaticFile(string $file): void
     exit;
 }
 
+if ($uri === '/favicon.ico') {
+    sendStaticFile($root . '/public/assets/favicons/favicon.ico');
+}
+
 if (str_starts_with($uri, '/assets/')) {
     $assetPath = $root . '/public' . $uri;
     error_log("ASSET MAP: {$uri} -> {$assetPath}");

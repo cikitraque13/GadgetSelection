@@ -21,7 +21,7 @@ $content = ob_get_clean();
 <?php endif; ?>
 <meta name="robots" content="<?= htmlspecialchars((string)($seo['robots'] ?? 'index,follow'), ENT_QUOTES, 'UTF-8') ?>">
     <!-- GadgetSelection favicon -->
-    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/public/assets/favicons/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="16x16" href="/public/assets/favicons/favicon-16x16.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/public/assets/favicons/favicon-32x32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/public/apple-touch-icon.png">
