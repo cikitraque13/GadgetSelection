@@ -1,4 +1,4 @@
-﻿Set-Location "C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean"
+﻿Set-Location "C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean"
 
 $Port = 8000
 

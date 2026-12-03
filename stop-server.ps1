@@ -1,5 +1,5 @@
 ﻿$Port = 8000
-$ProjectPath = "C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean"
+$ProjectPath = "C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean"
 
 Write-Host "Cerrando servidores PHP en puerto $Port..." -ForegroundColor Cyan
 
