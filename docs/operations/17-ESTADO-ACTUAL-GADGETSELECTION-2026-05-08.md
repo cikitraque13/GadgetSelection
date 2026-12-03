@@ -28,6 +28,29 @@ Estado comprobado el 2026-12-03:
 - Gold freeze 2026-12-03: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip, solo lectura. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. 3702 entradas, creado el 2026-12-03 a las 04:51 Europe/Madrid. No es tag ni rama y no esta en el repositorio. Copia de la carpeta local en 1093bc8 mas las notas de docs/ y el README de entonces; no contiene 6716526 ni el commit de estas notas.
 
 ============================================================
+NOTA DE ESTADO 2026-12-03 ~05:50 (Europe/Madrid)
+============================================================
+
+Adenda. El cuerpo historico no se reescribe. Esta nota actualiza la nota de estado anterior del mismo dia.
+
+Comprobado:
+
+- Repositorio: cikitraque13/GadgetSelection
+- main local y origin/main antes de este commit: 7a5c3c351801d04b5636cbf2b096b232732a91e4
+- Unica rama remota: refs/heads/main. Siguen existiendo las referencias de pull request, que no son ramas: refs/pull/1/head (140fea0711e52ca97270af0c387c39554145804f) y refs/pull/2/head (41cdc354f4d9c019e5bea43486c1068ef41265be). No se han borrado.
+- Tags remotos: 0. En el clon local hay 13 tags, no empujados. No se han borrado.
+- En el clon local hay ramas de trabajo y backup ademas de main. No se han borrado.
+- Codigo del sitio (ultima fusion de codigo): 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. Los commits posteriores en main, incluido 7a5c3c3, son documentacion.
+- Despliegue Railway activo antes de este commit: proyecto Gadgetselection_Project, entorno production, servicio GadgetSelection. SUCCESS del commit 7a5c3c3, creado el 2026-12-03 a las 04:58 Europe/Madrid (despliegue 0faa8232). El SUCCESS de 6716526 a las 04:53 quedo en estado REMOVED.
+- Este commit no cambia PHP, plantillas, datos, public/, sitemap.xml ni robots.txt. Solo .gitignore y notas en docs/. labs/ y preview/ no se borran, no se mueven y no entran en git.
+- Gold freeze: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip sigue intacto. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 321006816 bytes, comprobado antes y despues del borrado de las carpetas de septiembre.
+- El 2026-12-03, con autorizacion explicita, se eliminaron de Backups cuatro copias completas locales, fuera del repositorio: GadgetSelection_GOLD_FREEZE_2026-09-29 (3179 archivos), GadgetSelection_GOLD_FREEZE_PRE_SEARCH_CONSOLE_2026-09-29 (3252), GadgetSelection_GOLD_FREEZE_POST_CATALOG_MIGRATION_2026-09-29 (3235) y GadgetSelection_GOLD_FREEZE_POST_ANALYTICS_2026-09-30 (3272). Backups queda solo con el zip del 2026-12-03.
+- Sin seguimiento en git y ahora ignoradas: labs/, preview/. Sigue sin seguimiento y sin ignorar: public/assets/favicons/favicon.ico. No se ha anadido ni borrado.
+- Hallazgo no corregido en este commit: router.php sirve cualquier archivo fisico del repositorio. En vivo responden 200, entre otros, /docs/..., /README.md, /composer.json, /app/system/View.php y /config/app.php. No se ha cambiado router.php.
+- start-server.ps1 y stop-server.ps1 siguen apuntando a C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean, que no existe. No se han modificado. La carpeta activa es C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean.
+- Catalogo en data/: 5 JSON en data/worlds, 38 JSON en data/needs, 252 JSON en data/gadgets (21 de ellos en ia-robotica). No hay data/worlds/ia-robotica.json ni data/needs/ia-robotica. Cada JSON de gadget tiene su imagen y no sobra ninguna imagen.
+
+============================================================
 OBJETIVO
 ============================================================
 

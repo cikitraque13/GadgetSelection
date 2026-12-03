@@ -25,6 +25,18 @@ Estado comprobado el 2026-12-03:
 - Gold freeze 2026-12-03: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip, solo lectura. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. 3702 entradas, creado el 2026-12-03 a las 04:51 Europe/Madrid. No es tag ni rama y no esta en el repositorio. Copia de la carpeta local en 1093bc8 mas las notas de docs/ y el README de entonces; no contiene 6716526 ni el commit de estas notas.
 
 ============================================================
+NOTA DE ESTADO 2026-12-03 ~05:50 (Europe/Madrid)
+============================================================
+
+Adenda. El cuerpo historico no se reescribe.
+
+- main antes de este commit: 7a5c3c351801d04b5636cbf2b096b232732a91e4. Unica rama remota: main. Tags remotos: 0. Siguen refs/pull/1/head y refs/pull/2/head; no se han borrado.
+- Railway production SUCCESS sobre 7a5c3c3 el 2026-12-03 a las 04:58 Europe/Madrid, antes de este commit.
+- Este commit no cambia el codigo del sitio ni el sitemap. Solo .gitignore (labs/ y preview/ ignoradas, no borradas) y notas en docs/.
+- Gold freeze 2026-12-03 intacto. Las cuatro carpetas GOLD_FREEZE de septiembre se eliminaron de Backups. Detalle en docs/operations/17.
+
+
+============================================================
 OBJETIVO
 ============================================================
 

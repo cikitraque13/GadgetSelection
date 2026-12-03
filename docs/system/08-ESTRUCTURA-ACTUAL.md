@@ -33,6 +33,20 @@ Los backups no van dentro del repositorio. La carpeta de backups existente es C:
 
 La URL canonica del sitio es https://gadgetselection.com/.
 
+NOTA DE ESTADO 2026-12-03 ~05:50 (Europe/Madrid)
+
+Adenda. El cuerpo historico no se reescribe.
+
+- Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean
+- main antes de este commit: 7a5c3c351801d04b5636cbf2b096b232732a91e4. Codigo del sitio 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7.
+- Railway production SUCCESS sobre 7a5c3c3 el 2026-12-03 a las 04:58 Europe/Madrid, antes de este commit.
+- Estructura de la raiz de main, sin cambios en este commit: app/ (catalog, controllers, core, system), config/, data/ (editorial, gadgets, needs, worlds), docs/ (operations, system), public/ (assets/css, assets/favicons, assets/images, y en la raiz de public apple-touch-icon.png, favicon.ico, site.webmanifest, sw.js), storage/.gitkeep, templates/ (blocks, layout, pages), .gitignore, composer.json, favicon.ico, index.php, railway.json, README.md, robots.txt, router.php, sitemap.xml, start-server.ps1, stop-server.ps1.
+- Este commit anade /labs/ y /preview/ a .gitignore. Las carpetas siguen en disco, fuera de git, y no se borran ni se mueven. public/assets/favicons/favicon.ico sigue sin seguimiento y sin ignorar.
+- No se ha movido ningun archivo del codigo que se sirve.
+- Backups, fuera del repo: C:\Users\lucas\Desktop\GadgetSelection\Backups contiene solo gold-freeze-2026-12-03.zip. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. Las cuatro carpetas GOLD_FREEZE de septiembre de 2026 se eliminaron el 2026-12-03 con autorizacion explicita. Ver nota en docs/operations/17.
+- app/system/Router.php y app/system/Response.php siguen en git con 0 bytes. config/app.php sigue sin ser cargado por ningun PHP. No se han borrado en este commit.
+- Las imagenes de needs y gadgets en public/assets/images son .webp, no .png como indica el cuerpo de mayo. data/gadgets y public/assets/images/gadgets tienen la misma forma, incluidos los 21 JSON de ia-robotica.
+
 OBJETIVO
 
 Registrar la estructura operativa actual del proyecto sin replicar todo el arbol de archivos.

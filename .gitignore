@@ -1,4 +1,4 @@
-﻿.env
+.env
 *.key
 *.pem
 *.log
@@ -17,3 +17,7 @@ templates/landing/*.txt
 
 # Docs se conservan como autoridad interna,
 # pero nunca deben estar servidos públicamente.
+
+# Laboratorios y capturas locales. No forman parte del sitio ni de main.
+/labs/
+/preview/
