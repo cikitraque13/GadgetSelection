@@ -11,13 +11,17 @@ Aplicación PHP que organiza el catálogo por mundos (`/{world}`) y necesidades 
 | Dato | Valor |
 | --- | --- |
 | Repositorio | [cikitraque13/GadgetSelection](https://github.com/cikitraque13/GadgetSelection) |
-| Rama de producción | `main`. Tras la limpieza del 3 dic 2026 es la única rama remota. El código del sitio es el de `1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7` (fusión del PR #2). Este README se actualiza en un commit posterior, solo documentación. Cualquier otra rama es de trabajo y no se fusiona sin OK. |
-| Tags | 0 |
-| Gold freeze | Archivo local `C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip`, solo lectura. No es un tag ni una rama y no está en el repositorio. SHA256 `8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934`. Copia de la carpeta local en `1093bc8` más las notas de `docs/` y este README. Creado el 2026-12-03 a las 04:51 Europe/Madrid. |
+| Commit de código del sitio | `a458a1f45947a17a2ef25c4c787e4065505055fb` (cierre de seguridad de `router.php`, 2026-12-03 06:52). El commit de documentación que actualiza este README va después y solo cambia `README.md` y `docs/`. |
+| Ramas locales | Solo `main`. Las 16 ramas locales que había se eliminaron el 2026-12-03 (todas sin commits fuera de `main`, salvo `preview/gadgetselection-2-v0`, archivada antes; ver «Archivo de la rama preview»). |
+| Ramas y refs en GitHub | La única rama remota es `main`. GitHub conserva además las refs ocultas de pull request `refs/pull/1/head` (`140fea0711e52ca97270af0c387c39554145804f`) y `refs/pull/2/head` (`41cdc354f4d9c019e5bea43486c1068ef41265be`). Se intentó borrarlas con `git push origin --delete` y GitHub respondió `! [remote rejected] … (deny updating a hidden ref)`. Los dos pull requests siguen fusionados. |
+| Tags | 0 en local (los 13 tags locales se eliminaron el 2026-12-03, todos estaban contenidos en `main`) y 0 en GitHub. |
+| Gold freeze | Archivo local `C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip`, solo lectura, 321006816 bytes, SHA256 `8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934`. No es un tag ni una rama y no está en el repositorio. Verificado intacto el 2026-12-03. |
+| Archivo de la rama preview | `C:\Users\lucas\Desktop\GadgetSelection\Backups\preview-gadgetselection-2-v0-2026-12-03.bundle` (226108510 bytes, SHA256 `936E5B4D2C1294018A0CE69A6BEDE69C9914CB1355EFF3E78333E3916D281DCC`, historia completa, punta `6c1f812de08ee7e547e00849be112db562cb589d`) y `preview-gadgetselection-2-v0-tree-6c1f812.zip` (26072777 bytes, SHA256 `B0957EB1A086832211C5CD26F812CDF4D4A888877A5EE3BD28B7DC823603F689`). Son 6 commits del 2026-09-19 (Knowledge Core V0 y un preview en Python) que no están en `main`. La rama local se borró tras verificar el bundle. **No fusionar en `main`**: su `railway.json` sustituye `php -S 0.0.0.0:$PORT router.php` por un build con `Dockerfile.preview` y `python preview/server.py`. |
 | Sitio | [https://gadgetselection.com/](https://gadgetselection.com/) |
 | Sitemap | [https://gadgetselection.com/sitemap.xml](https://gadgetselection.com/sitemap.xml) (51 URL) |
 | robots.txt | [https://gadgetselection.com/robots.txt](https://gadgetselection.com/robots.txt) |
-| Despliegue | Railway, proyecto `Gadgetselection_Project`, entorno `production`, servicio `GadgetSelection`. Se despliega automáticamente desde `main`. Último SUCCESS verificado antes de esta actualización del README: `1093bc8`, 2026-12-03 a las 04:42 Europe/Madrid (fusión del PR #2). El anterior, `7c4c684` a las 03:34 (PR #1), quedó reemplazado. |
+| Despliegue | Railway, proyecto `Gadgetselection_Project`, entorno `production`, servicio `GadgetSelection`, que se despliega automáticamente desde `main`. Último despliegue verificado antes de esta actualización del README: `9cb0dc64-86c6-4c57-87fc-5001feb48cdf`, SUCCESS, commit `a458a1f`, creado el 2026-12-03 a las 06:53 (Europe/Madrid). |
+| Base de datos | Ninguna. El sitio lee los JSON de `data/`. El servicio Postgres y su volumen `postgres-volume` de Railway se eliminaron el 2026-12-03 sobre las 07:05; el contenido del volumen no se inventarió antes de borrarlo. El proyecto Railway tiene un único servicio, `GadgetSelection`, y 0 volúmenes. |
 
 No hay flujos de GitHub Actions en este repositorio. No se incluye badge de CI.
 
@@ -40,23 +44,43 @@ Equivalente, según el script `start` de `composer.json` (`php -S 0.0.0.0:${PORT
 composer start
 ```
 
-En Windows, `start-server.ps1` arranca el mismo servidor en el puerto 8000 (`php -S localhost:8000 router.php`) y `stop-server.ps1` lo detiene. Ambos scripts hacen `Set-Location` a la ruta histórica `C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean`. Si el proyecto no está en esa carpeta, ejecutar `php -S localhost:8000 router.php` desde la raíz real del clon.
+En Windows, `start-server.ps1` arranca el mismo servidor en el puerto 8000 (`php -S localhost:8000 router.php`) y `stop-server.ps1` lo detiene. Desde el commit `300e5bf` ambos scripts apuntan a la ruta real `C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean`. (Antes del 2026-12-03 este README citaba `C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean`; esa carpeta no existe.) Si el proyecto está en otra ruta, ejecutar `php -S localhost:8000 router.php` desde la raíz del clon.
 
-`router.php` sirve archivos estáticos (`/assets/*` desde `public/`, `/public/*`, y archivos físicos de la raíz como `sitemap.xml` y `robots.txt`) con el tipo MIME adecuado, y delega el resto en `index.php`.
+Desde `a458a1f`, `router.php` solo sirve: `/favicon.ico` (desde `public/assets/favicons/favicon.ico`), `/assets/*` y `/public/*` (únicamente si el archivo real queda dentro de `public/` y su extensión no es `php`, `phtml` ni `phar`), y `/sitemap.xml` y `/robots.txt` de la raíz, con el tipo MIME adecuado. Todo lo demás pasa a `index.php`. Los archivos de código, datos y documentación (`router.php`, `index.php`, `app/`, `data/`, `docs/`, `README.md`, `composer.json`, scripts) devuelven la página 404 en el sitio en vivo, no su contenido. Antes de ese commit `router.php` servía cualquier archivo físico del repositorio. `/favicon.icon` y `/favicon.exe` no existen: el archivo es `.ico`.
 
 ## Estructura del repositorio
 
-Raíz de `main`. El código del sitio es el de `1093bc8`; este README cambia solo en el commit de documentación. Una sola aplicación PHP: no hay `backend/` ni `frontend/`, y no se crean vacías. `router.php` e `index.php` sirven el sitio.
+Raíz de `main` en `a458a1f` (680 archivos en git, 0 sin seguimiento, 0 ignorados). Una sola aplicación PHP: no hay `backend/` ni `frontend/`, y no se crean vacías. `router.php` e `index.php` sirven el sitio. No hay `favicon.ico` en la raíz.
 
 ```
 .
-├── app/              # Controladores, repositorios y lógica de lectura
-├── config/
-├── data/             # Mundos, necesidades, gadgets y editorial
+├── app/              # Controladores, repositorios y lógica de lectura (catalog, controllers, core, system)
+├── config/           # app.php (no lo carga ningún PHP)
+├── data/             # Mundos, necesidades, gadgets y editorial (editorial, gadgets, needs, worlds)
 ├── docs/             # Documentación interna (operations y system)
-├── public/           # Assets públicos (CSS, imágenes)
-├── storage/
-├── templates/        # Plantillas de render
+├── public/           # Assets públicos
+│   ├── apple-touch-icon.png
+│   ├── site.webmanifest
+│   ├── sw.js
+│   └── assets/
+│       ├── analytics.js, pwa.js
+│       ├── base.css, header-footer.css, home.css, editorial.css,
+│       │   landing.css, landing-variants.css, styles.css   # styles.css importa los demás
+│       ├── logo_gadgetselection_premium.webp
+│       ├── css/world-need.css
+│       ├── favicons/                    # 5 archivos
+│       │   ├── favicon.ico
+│       │   ├── favicon-16x16.png
+│       │   ├── favicon-32x32.png
+│       │   ├── android-chrome-192x192.png
+│       │   └── android-chrome-512x512.png
+│       └── images/                      # 306 imágenes (279 .webp, 24 .jpg, 3 .png)
+│           ├── carousel/ (5)
+│           ├── gadgets/ (252)
+│           ├── ia-robotica/ (6)
+│           └── needs/ (43)
+├── storage/          # solo .gitkeep
+├── templates/        # Plantillas de render (blocks, layout, pages)
 ├── composer.json
 ├── index.php         # Enrutado de páginas
 ├── router.php        # Entrada del servidor PHP embebido
@@ -64,7 +88,6 @@ Raíz de `main`. El código del sitio es el de `1093bc8`; este README cambia sol
 ├── README.md
 ├── robots.txt
 ├── sitemap.xml
-├── favicon.ico
 ├── start-server.ps1
 └── stop-server.ps1
 ```
@@ -96,7 +119,7 @@ La URL canónica del sitio es `https://gadgetselection.com/` (apex HTTPS). El de
 
 ## Documentación
 
-`docs/` es autoridad interna y no debe servirse como sitio público (regla anotada en `.gitignore`).
+`docs/` es autoridad interna. Desde `a458a1f` el sitio en vivo ya no la sirve (devuelve 404), aunque `.gitignore` no la excluye de git.
 
 - `docs/operations/17-ESTADO-ACTUAL-GADGETSELECTION-2026-05-08.md` — instantánea operativa de mayo de 2026, con adendas posteriores en el mismo archivo. Conservar como histórico.
 - `docs/operations/18-PLAN-DE-PRODUCCION-GITHUB-RAILWAY-NAMECHEAP.md` — plan de producción GitHub / Railway / Namecheap. Conservar como histórico.

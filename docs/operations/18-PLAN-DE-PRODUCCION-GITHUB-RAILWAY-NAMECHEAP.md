@@ -52,6 +52,20 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 - Sigue sin seguimiento y sin ignorar: public/assets/favicons/favicon.ico. Es byte a byte igual a favicon.ico de la raiz y a public/favicon.ico. No se ha anadido ni borrado.
 
 ============================================================
+NOTA DE ESTADO 2026-12-03 ~07:20 (Europe/Madrid)
+============================================================
+
+Adenda posterior a la nota de ~05:56. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anade esta nota, y ese commit solo cambia README.md y docs/.
+
+- Despliegue: Railway, proyecto Gadgetselection_Project (32086e73-04db-4405-b42b-7d830ab10678), entorno production (fa2ab360-2624-4aef-850b-63d713f38b97), servicio GadgetSelection (f341e876-4433-4a33-b555-e393ef51520f). Ultimo despliegue verificado antes de este commit: 9cb0dc64-86c6-4c57-87fc-5001feb48cdf, SUCCESS, commit a458a1f45947a17a2ef25c4c787e4065505055fb, creado 2026-12-03 06:53 Madrid. Los despliegues de 970cec5 y c0ec070 figuran como REMOVED, reemplazados por este.
+- Seguridad: desde a458a1f router.php solo sirve public/, /favicon.ico, /sitemap.xml y /robots.txt. Los archivos de codigo, datos y docs devuelven 404 en vivo (detalle en docs/operations/17). SHA256 de router.php: 46411C2810717D9E1D2B83494940C68C702B08B728621ACBF21135BB47ED2F5F.
+- Postgres: el servicio Postgres (1dd5eb6e-8c6e-49e8-8dcb-adc480b41172) y su volumen postgres-volume (b629df17-ef3b-4d34-aee8-faca67d86d56, 5000 MB) se eliminaron de production el 2026-12-03 sobre las 07:05 Madrid, tras comprobar que el sitio PHP no lo usa. El contenido del volumen no se inventario. Hoy el proyecto tiene un unico servicio, GadgetSelection, 0 volumenes. Es una correccion de estado: las notas anteriores de este documento no mencionan Postgres.
+- GitHub: unica rama remota main; 0 tags remotos; las refs ocultas refs/pull/1/head y refs/pull/2/head siguen (GitHub rechazo el borrado con "deny updating a hidden ref"). En local quedan main y 0 tags.
+- La rama preview/gadgetselection-2-v0 (railway.json con Dockerfile.preview y python preview/server.py) esta archivada en Backups y borrada del clon local. No fusionar en main: sustituiria el arranque PHP de produccion.
+- Gold freeze 2026-12-03 intacto (321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934).
+
+
+============================================================
 OBJETIVO
 ============================================================
 

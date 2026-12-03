@@ -61,6 +61,24 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 - Gold freeze 2026-12-03 intacto. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. Backups contiene solo ese zip.
 - Unica rama remota: refs/heads/main. Tags remotos: 0. Siguen refs/pull/1/head y refs/pull/2/head; no se han borrado. En el clon local siguen 13 tags y 16 ramas ademas de main; no se han borrado.
 - Sigue sin seguimiento y sin ignorar: public/assets/favicons/favicon.ico. Es byte a byte igual a favicon.ico de la raiz y a public/favicon.ico. No se ha anadido ni borrado.
+
+============================================================
+NOTA DE ESTADO 2026-12-03 ~07:20 (Europe/Madrid)
+============================================================
+
+Adenda posterior a la nota de ~05:56. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anade esta nota, y ese commit solo cambia README.md y docs/.
+
+Estructura real de main tras los cambios de hoy (verificada con git ls-files y el disco; 680 archivos en git, 0 sin seguimiento, 0 ignorados):
+
+- Raiz: .gitignore, README.md, composer.json, index.php, railway.json, robots.txt, router.php, sitemap.xml, start-server.ps1, stop-server.ps1. Carpetas: app (catalog, controllers, core, system), config, data (editorial, gadgets, needs, worlds), docs (operations, system), public, storage (solo .gitkeep), templates (blocks, layout, pages). No hay favicon.ico en la raiz.
+- public/ (325 archivos en git): apple-touch-icon.png, site.webmanifest, sw.js; assets/ con analytics.js, base.css, editorial.css, header-footer.css, home.css, landing.css, landing-variants.css, logo_gadgetselection_premium.webp, pwa.js, styles.css; assets/css/world-need.css; assets/favicons/ con 5 archivos (android-chrome-192x192.png, android-chrome-512x512.png, favicon-16x16.png, favicon-32x32.png, favicon.ico); assets/images/ con 306 imagenes (carousel 5, gadgets 252, ia-robotica 6, needs 43). No hay public/favicon.ico, ni favicon.ico en la raiz, ni public/assets/js.
+- Corrige la lista de la nota de ~05:50: public/favicon.ico ya no existe (970cec5) y favicon.ico de la raiz paso a public/assets/favicons/favicon.ico (c0ec070).
+- a458a1f45947a17a2ef25c4c787e4065505055fb (2026-12-03 06:52 Madrid): cierre de seguridad de router.php. SHA256 de router.php: 46411C2810717D9E1D2B83494940C68C702B08B728621ACBF21135BB47ED2F5F. Antes router.php servia cualquier archivo fisico del repositorio (el hallazgo "no corregido" de la nota de ~05:50). Ahora solo sirve: /favicon.ico (desde public/assets/favicons/favicon.ico); /assets/* y /public/* solo si el realpath queda dentro de public/ y la extension no es php, phtml ni phar; /sitemap.xml y /robots.txt de la raiz; el resto pasa a index.php. En vivo, /router.php, /index.php, /composer.json, /config/app.php, /app/**, /data/** (JSON y PHP), /docs/**, /README.md y los scripts .ps1 devuelven la pagina HTML 404, no el contenido del archivo. Las notas anteriores que dicen que borrar app/system/Router.php, app/system/Response.php o config/app.php cambiaria 200 a 404 quedan superadas: esas URL ya dan 404 desde a458a1f. Los tres archivos siguen en git.
+- Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean. La ruta C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean (RAIZ ACTIVA del cuerpo de este documento) no existe; start-server.ps1 y stop-server.ps1 apuntan a la ruta real desde 300e5bf.
+- Backups, fuera del repositorio, en C:\Users\lucas\Desktop\GadgetSelection\Backups: gold-freeze-2026-12-03.zip (321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, intacto), preview-gadgetselection-2-v0-2026-12-03.bundle (226108510 bytes, SHA256 936E5B4D2C1294018A0CE69A6BEDE69C9914CB1355EFF3E78333E3916D281DCC) y preview-gadgetselection-2-v0-tree-6c1f812.zip (26072777 bytes, SHA256 B0957EB1A086832211C5CD26F812CDF4D4A888877A5EE3BD28B7DC823603F689). Los dos ultimos archivan la rama local preview/gadgetselection-2-v0, que se borro despues; ver docs/operations/17 para el detalle y la razon por la que no debe fusionarse.
+- Git local: una sola rama (main) y 0 tags; las 16 ramas y 13 tags locales se eliminaron hoy (lista en docs/operations/17). GitHub: unica rama remota main, 0 tags remotos, mas las refs ocultas refs/pull/1/head y refs/pull/2/head, que GitHub no deja borrar.
+
+
 OBJETIVO
 
 Registrar la estructura operativa actual del proyecto sin replicar todo el arbol de archivos.
