@@ -1,4 +1,4 @@
-PROYECTO: GadgetSelection
+﻿PROYECTO: GadgetSelection
 DOCUMENTO: ESTRUCTURA ACTUAL
 VERSION: v3.0
 ESTADO: vigente
@@ -77,6 +77,18 @@ Estructura real de main tras los cambios de hoy (verificada con git ls-files y e
 - Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean. La ruta C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean (RAIZ ACTIVA del cuerpo de este documento) no existe; start-server.ps1 y stop-server.ps1 apuntan a la ruta real desde 300e5bf.
 - Backups, fuera del repositorio, en C:\Users\lucas\Desktop\GadgetSelection\Backups: gold-freeze-2026-12-03.zip (321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, intacto), preview-gadgetselection-2-v0-2026-12-03.bundle (226108510 bytes, SHA256 936E5B4D2C1294018A0CE69A6BEDE69C9914CB1355EFF3E78333E3916D281DCC) y preview-gadgetselection-2-v0-tree-6c1f812.zip (26072777 bytes, SHA256 B0957EB1A086832211C5CD26F812CDF4D4A888877A5EE3BD28B7DC823603F689). Los dos ultimos archivan la rama local preview/gadgetselection-2-v0, que se borro despues; ver docs/operations/17 para el detalle y la razon por la que no debe fusionarse.
 - Git local: una sola rama (main) y 0 tags; las 16 ramas y 13 tags locales se eliminaron hoy (lista en docs/operations/17). GitHub: unica rama remota main, 0 tags remotos, mas las refs ocultas refs/pull/1/head y refs/pull/2/head, que GitHub no deja borrar.
+
+============================================================
+NOTA DE ESTADO 2026-12-03 ~07:22 (Europe/Madrid)
+============================================================
+
+Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta.
+
+- Estructura verificada de GadgetSelection-clean: raiz con .gitignore, README.md, composer.json, index.php, railway.json, robots.txt, router.php, sitemap.xml, start-server.ps1, stop-server.ps1. Carpetas: app, config, data, docs, public, storage, templates. No hay Backups/, labs/ ni preview/ dentro del repositorio. La carpeta Backups esta un nivel por encima, C:\Users\lucas\Desktop\GadgetSelection\Backups, y esta vacia.
+- Backups ya no contiene gold-freeze-2026-12-03.zip ni las copias de preview. Esos archivos se eliminaron el 2026-12-03 sobre las 07:14 y las 07:16 con autorizacion explicita. El gold freeze queda pendiente de regenerar. No se ha generado un zip nuevo.
+- .gitignore incluye /labs/, /preview/ y /Backups/, ademas de storage/* con excepcion de storage/.gitkeep.
+- No se ha tocado router.php ni index.php. No se ha borrado ningun archivo del repositorio: no habia residuos sueltos.
+- Git local: solo main, 0 tags. GitHub: rama main, 0 tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head, que GitHub no deja borrar.
 
 
 OBJETIVO

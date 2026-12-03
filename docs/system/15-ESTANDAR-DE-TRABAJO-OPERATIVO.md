@@ -1,4 +1,4 @@
-PROYECTO: GadgetSelection
+﻿PROYECTO: GadgetSelection
 DOCUMENTO: ESTANDAR DE TRABAJO OPERATIVO
 VERSION: v1.0
 ESTADO: vigente
@@ -12,6 +12,8 @@ Este documento es el estandar de trabajo del 2026-05-11. Se conserva como histor
 El documento 17 ya no debe leerse como estado operativo vivo: es una instantanea de mayo de 2026, con adendas en el mismo archivo. El estado actual del repositorio remoto es una sola rama, main, con 0 tags. Codigo del sitio en 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README en 6716526762afefa1eabb66f823d3eaef256487ef. Railway production SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. Sitio https://gadgetselection.com/.
 
 Actualizacion 2026-12-03 ~07:20: el estado actual esta en la nota de ~07:20 de docs/operations/17-ESTADO-ACTUAL-GADGETSELECTION-2026-05-08.md. Lo escrito arriba ("una sola rama, main, con 0 tags", codigo en 1093bc8, SUCCESS sobre 6716526) describia solo el remoto a las 04:54. Hoy: codigo del sitio en a458a1f45947a17a2ef25c4c787e4065505055fb (cierre de seguridad de router.php), SUCCESS 9cb0dc64 a las 06:53 Madrid; local con una rama (main) y 0 tags; GitHub con main, 0 tags y las refs ocultas refs/pull/1/head y refs/pull/2/head que GitHub no deja borrar.
+
+Actualizacion 2026-12-03 ~07:22: Backups (C:\Users\lucas\Desktop\GadgetSelection\Backups) esta vacia. Se eliminaron las copias de preview sobre las 07:14 y gold-freeze-2026-12-03.zip sobre las 07:16, con autorizacion explicita. El gold freeze queda pendiente de regenerar; no se ha generado un zip nuevo. Local: solo main, 0 tags. GitHub: main, 0 tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head. Codigo del sitio a458a1f. Despliegue Railway activo antes de este commit: 1145d6dd, SUCCESS, commit 5e61785, 07:14 Madrid. .gitignore cubre /labs/, /preview/, /Backups/ y storage/* salvo .gitkeep.
 
 OBJETIVO
 

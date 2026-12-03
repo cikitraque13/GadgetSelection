@@ -1,4 +1,4 @@
-PROYECTO: GadgetSelection
+﻿PROYECTO: GadgetSelection
 DOCUMENTO: ESTADO ACTUAL GADGETSELECTION
 VERSION: v1.4
 ESTADO: activo
@@ -96,6 +96,24 @@ Railway (proyecto Gadgetselection_Project, entorno production):
 
 - El 2026-12-03 sobre las 07:05 Madrid se eliminaron de production el servicio Postgres 1dd5eb6e-8c6e-49e8-8dcb-adc480b41172 (imagen postgres-ssl:18) y su volumen postgres-volume b629df17-ef3b-4d34-aee8-faca67d86d56 (5000 MB). Antes se comprobo que el sitio PHP no usa Postgres: el catalogo lee los JSON de data/, composer.json solo pide php >=8.1 y las variables del servicio GadgetSelection eran solo RAILWAY_*. El contenido del volumen NO se inventario antes de borrarlo.
 - Comprobacion de solo lectura (list-services y describe-environment): el proyecto tiene un unico servicio, GadgetSelection (f341e876-4433-4a33-b555-e393ef51520f), SUCCESS, despliegue 9cb0dc64, 1 replica en us-west2, 0 volumenes, 0 buckets, sin variables compartidas y sin cambios en cola.
+
+============================================================
+NOTA DE ESTADO 2026-12-03 ~07:22 (Europe/Madrid)
+============================================================
+
+Adenda posterior a la nota de limpieza de ~07:11 y al commit 5e61785. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta.
+
+Comprobado el 2026-12-03:
+
+- La rama local preview/gadgetselection-2-v0 ya no existe. Las copias en Backups (preview-gadgetselection-2-v0-2026-12-03.bundle y preview-gadgetselection-2-v0-tree-6c1f812.zip) se eliminaron sobre las 07:14, con autorizacion explicita. Esos archivos ya no existen.
+- El zip gold-freeze-2026-12-03.zip se elimino de Backups sobre las 07:16, con autorizacion explicita. Tenia atributo de solo lectura; se quito ese atributo y se borro el archivo. SHA256 comprobado justo antes de borrarlo: 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. 321006816 bytes. No se descomprimio. No se ha generado un zip nuevo. El gold freeze queda pendiente de regenerar al cierre, cuando Lucas lo indique.
+- C:\Users\lucas\Desktop\GadgetSelection\Backups queda vacia (0 archivos). No se ha borrado la carpeta. No se ha tocado Analytics ni C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean.zip.
+- Git local: una sola rama (main) y 0 tags. HEAD antes de este commit: 5e61785e63092007de90affcacb1fa042ff313d8. Codigo del sitio: a458a1f45947a17a2ef25c4c787e4065505055fb. router.php SHA256 46411C2810717D9E1D2B83494940C68C702B08B728621ACBF21135BB47ED2F5F. index.php no se ha tocado.
+- GitHub, git ls-remote origin: HEAD y refs/heads/main = 5e61785e63092007de90affcacb1fa042ff313d8; refs/pull/1/head = 140fea0711e52ca97270af0c387c39554145804f; refs/pull/2/head = 41cdc354f4d9c019e5bea43486c1068ef41265be; 0 tags. La UI de GitHub muestra 1 Branch y 0 Tags; esas dos refs ocultas siguen existiendo. El intento de borrarlas fue rechazado (deny updating a hidden ref). No se afirma que GitHub tenga solo main.
+- Los 6 commits de la rama preview siguen como objetos inalcanzables en el .git local (6c1f812de08ee7e547e00849be112db562cb589d y los cinco anteriores). No se ha ejecutado git gc.
+- Disco del repositorio: 0 archivos sin seguimiento, 0 ignorados, ninguna carpeta labs/, preview/ ni Backups/ dentro de GadgetSelection-clean. No habia archivos sueltos de basura que borrar. No se ha borrado ningun archivo del repositorio en esta adenda.
+- .gitignore vuelve a incluir /labs/, /preview/ y /Backups/ para que no se versionen si reaparecen. storage/* sigue ignorado salvo storage/.gitkeep, que ya estaba.
+- Railway, proyecto Gadgetselection_Project, production: un unico servicio, GadgetSelection, Online. El resto Postgres-85045d7c-d21d-4a1d-aaf6-f83533335040 se elimino sobre las 07:09. Despliegue activo antes de este commit: 1145d6dd-da85-492c-9f2e-db40a9a32c7a, SUCCESS, commit 5e61785, creado a las 07:14 Madrid. 0 volumenes. Bestya no se ha tocado.
 
 
 ============================================================

@@ -1,4 +1,4 @@
-PROYECTO: GadgetSelection
+﻿PROYECTO: GadgetSelection
 DOCUMENTO: PLAN DE PRODUCCION GITHUB RAILWAY NAMECHEAP
 VERSION: v1.1
 ESTADO: activo
@@ -64,6 +64,15 @@ Adenda posterior a la nota de ~05:56. El cuerpo historico y las notas anteriores
 - La rama preview/gadgetselection-2-v0 (railway.json con Dockerfile.preview y python preview/server.py) esta archivada en Backups y borrada del clon local. No fusionar en main: sustituiria el arranque PHP de produccion.
 - Gold freeze 2026-12-03 intacto (321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934).
 
+============================================================
+NOTA DE ESTADO 2026-12-03 ~07:22 (Europe/Madrid)
+============================================================
+
+Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta.
+
+- Las copias de preview en Backups se eliminaron sobre las 07:14 y gold-freeze-2026-12-03.zip sobre las 07:16, con autorizacion explicita. C:\Users\lucas\Desktop\GadgetSelection\Backups queda vacia. El gold freeze queda pendiente de regenerar. No se ha generado un zip nuevo.
+- Despliegue Railway activo antes de este commit: 1145d6dd-da85-492c-9f2e-db40a9a32c7a, SUCCESS, commit 5e61785, creado a las 07:14 Madrid. Unico servicio: GadgetSelection, Online. El resto Postgres-85045d7c se elimino sobre las 07:09.
+- Git local: solo main, 0 tags. GitHub: main, 0 tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head. Codigo del sitio: a458a1f. .gitignore cubre /labs/, /preview/ y /Backups/.
 
 ============================================================
 OBJETIVO

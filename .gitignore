@@ -1,4 +1,4 @@
-.env
+﻿.env
 *.key
 *.pem
 *.log
@@ -9,6 +9,10 @@ Thumbs.db
 
 /vendor/
 node_modules/
+
+/labs/
+/preview/
+/Backups/
 
 storage/*
 !storage/.gitkeep
