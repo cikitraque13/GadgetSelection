@@ -12,20 +12,20 @@ NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
 
 Este documento es una instantanea historica (cierre comercial de mayo de 2026, con adendas posteriores en el mismo archivo). El cuerpo no se reescribe. El campo ESTADO: activo y la formula de «estado real y vivo» ya no describen el repositorio ni el sitio actuales.
 
-Estado comprobado el 2026-12-03:
+Estado comprobado esa manana del 2026-12-03 (ya no es el estado actual; ver nota de autoridad ~07:50):
 
 - URL canonica: https://gadgetselection.com/
 - Repositorio: cikitraque13/GadgetSelection
-- Unica rama remota: main. Codigo del sitio en 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7 (fusion del PR #2; incluye lastmod 2026-12-03 en sitemap.xml). README actualizado en 6716526762afefa1eabb66f823d3eaef256487ef, solo documentacion. Esta nota se actualiza en un commit posterior, solo documentacion.
+- A esa hora: unica rama remota main. Codigo del sitio en 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7 (fusion del PR #2; incluye lastmod 2026-12-03 en sitemap.xml). README actualizado en 6716526762afefa1eabb66f823d3eaef256487ef, solo documentacion. El estado actual de main, ramas y despliegue esta en la nota de autoridad ~07:50.
 - Tags remotos: 0
-- Despliegue activo: Railway, proyecto Gadgetselection_Project, entorno production, servicio GadgetSelection. SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. El SUCCESS de 1093bc8 a las 04:42 quedo reemplazado. El sitio https://gadgetselection.com/ responde 200.
+- Despliegue Railway a esa hora: proyecto Gadgetselection_Project, entorno production, servicio GadgetSelection, SUCCESS sobre 6716526 a las 04:54 Europe/Madrid. El SUCCESS de 1093bc8 a las 04:42 habia quedado reemplazado. El sitio respondia 200. El despliegue actual esta en la nota de autoridad ~07:50.
 - Sitemap: https://gadgetselection.com/sitemap.xml (51 URL, las mismas que main; cada una con lastmod 2026-12-03). No se alteran https://gadgetselection.com/dolor-ergonomia ni https://gadgetselection.com/entrenamiento-recuperacion/compresion-muscular.
 - robots: https://gadgetselection.com/robots.txt
 - Estructura: una sola aplicacion PHP servida por `php -S ... router.php`. No hay backend separado ni frontend compilado. No se crean carpetas backend/ ni frontend/. Ver nota en docs/system/08.
 - Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean
 - El recuento de «5 mundos / 231 gadgets» corresponde a esta instantanea. En vivo, index.php y sitemap.xml incluyen ademas el mundo ia-robotica y las rutas /ia-robotica, /hogar-activo, /robotica-util y /drones-y-makers.
 - La ruta C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean es un directorio de trabajo de 2026, no la autoridad del repositorio.
-- Gold freeze 2026-12-03: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip, solo lectura. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. 3702 entradas, creado el 2026-12-03 a las 04:51 Europe/Madrid. No es tag ni rama y no esta en el repositorio. Copia de la carpeta local en 1093bc8 mas las notas de docs/ y el README de entonces; no contiene 6716526 ni el commit de estas notas.
+- A las 04:51 Europe/Madrid se creo C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip (solo lectura, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 3702 entradas; no era tag ni rama y no estaba en el repositorio; copia de la carpeta local en 1093bc8 mas las notas de docs/ y el README de entonces). Ese zip se elimino sobre las 07:16, con autorizacion explicita. El estado actual de Backups esta en la nota de autoridad ~07:50.
 
 ============================================================
 NOTA DE ESTADO 2026-12-03 ~05:50 (Europe/Madrid)
@@ -42,10 +42,10 @@ Comprobado:
 - En el clon local hay ramas de trabajo y backup ademas de main. No se han borrado.
 - Codigo del sitio (ultima fusion de codigo): 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. Los commits posteriores en main, incluido 7a5c3c3, son documentacion.
 - Despliegue Railway activo antes de este commit: proyecto Gadgetselection_Project, entorno production, servicio GadgetSelection. SUCCESS del commit 7a5c3c3, creado el 2026-12-03 a las 04:58 Europe/Madrid (despliegue 0faa8232). El SUCCESS de 6716526 a las 04:53 quedo en estado REMOVED.
-- Este commit no cambia PHP, plantillas, datos, public/, sitemap.xml ni robots.txt. Solo .gitignore y notas en docs/. labs/ y preview/ no se borran, no se mueven y no entran en git.
-- Gold freeze: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip sigue intacto. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 321006816 bytes, comprobado antes y despues del borrado de las carpetas de septiembre.
-- El 2026-12-03, con autorizacion explicita, se eliminaron de Backups cuatro copias completas locales, fuera del repositorio: GadgetSelection_GOLD_FREEZE_2026-09-29 (3179 archivos), GadgetSelection_GOLD_FREEZE_PRE_SEARCH_CONSOLE_2026-09-29 (3252), GadgetSelection_GOLD_FREEZE_POST_CATALOG_MIGRATION_2026-09-29 (3235) y GadgetSelection_GOLD_FREEZE_POST_ANALYTICS_2026-09-30 (3272). Backups queda solo con el zip del 2026-12-03.
-- Sin seguimiento en git y ahora ignoradas: labs/, preview/. Sigue sin seguimiento y sin ignorar: public/assets/favicons/favicon.ico. No se ha anadido ni borrado.
+- Ese commit no cambio PHP, plantillas, datos, public/, sitemap.xml ni robots.txt. Solo .gitignore y notas en docs/. En ese momento labs/ y preview/ no se borraron ni se movieron y no entraron en git; se eliminaron del disco sobre las 05:56, con autorizacion explicita.
+- En ese momento el zip gold-freeze-2026-12-03.zip seguia en Backups (SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 321006816 bytes, comprobado entonces antes y despues del borrado de las carpetas de septiembre). Ese zip se elimino sobre las 07:16.
+- El 2026-12-03, con autorizacion explicita, se eliminaron de Backups cuatro copias completas locales, fuera del repositorio: GadgetSelection_GOLD_FREEZE_2026-09-29 (3179 archivos), GadgetSelection_GOLD_FREEZE_PRE_SEARCH_CONSOLE_2026-09-29 (3252), GadgetSelection_GOLD_FREEZE_POST_CATALOG_MIGRATION_2026-09-29 (3235) y GadgetSelection_GOLD_FREEZE_POST_ANALYTICS_2026-09-30 (3272). En ese momento Backups quedo solo con el zip del 2026-12-03, que se elimino sobre las 07:16.
+- En ese momento labs/ y preview/ quedaron sin seguimiento e ignoradas. public/assets/favicons/favicon.ico seguia entonces sin seguimiento y sin ignorar. Esas carpetas se eliminaron del disco sobre las 05:56.
 - Hallazgo no corregido en este commit: router.php sirve cualquier archivo fisico del repositorio. En vivo responden 200, entre otros, /docs/..., /README.md, /composer.json, /app/system/View.php y /config/app.php. No se ha cambiado router.php.
 - start-server.ps1 y stop-server.ps1 siguen apuntando a C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean, que no existe. No se han modificado. La carpeta activa es C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean.
 - Catalogo en data/: 5 JSON en data/worlds, 38 JSON en data/needs, 252 JSON en data/gadgets (21 de ellos en ia-robotica). No hay data/worlds/ia-robotica.json ni data/needs/ia-robotica. Cada JSON de gadget tiene su imagen y no sobra ninguna imagen.
@@ -61,7 +61,7 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 - start-server.ps1 y stop-server.ps1 apuntan ahora a C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean. Antes apuntaban a C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean, que no existe. No se ha cambiado el puerto 8000 ni el arranque php -S localhost:8000 router.php.
 - No se han borrado app/system/Router.php ni app/system/Response.php. Tienen 0 bytes y ningun PHP los carga, pero router.php sirve cualquier archivo fisico del repositorio, asi que borrarlas cambiaria esas URL de 200 a 404. No se ha tocado router.php ni index.php.
 - No se ha movido ningun archivo de app/, data/, public/ ni templates/.
-- Gold freeze 2026-12-03 intacto. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. Backups contiene solo ese zip.
+- En ese momento el zip gold-freeze-2026-12-03.zip seguia en Backups (SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934) y era el unico contenido de esa carpeta. Ese zip se elimino sobre las 07:16.
 - Unica rama remota: refs/heads/main. Tags remotos: 0. Siguen refs/pull/1/head y refs/pull/2/head; no se han borrado. En el clon local siguen 13 tags y 16 ramas ademas de main; no se han borrado.
 - Sigue sin seguimiento y sin ignorar: public/assets/favicons/favicon.ico. Es byte a byte igual a favicon.ico de la raiz y a public/favicon.ico. No se ha anadido ni borrado.
 
@@ -69,7 +69,7 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 NOTA DE ESTADO 2026-12-03 ~07:20 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de ~05:56. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anade esta nota, y ese commit solo cambia README.md y docs/.
+Adenda posterior a la nota de ~05:56. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~07:50. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anadio esta nota, y ese commit solo cambio README.md y docs/.
 
 Cambios en main hoy, posteriores a 300e5bf:
 
@@ -85,12 +85,12 @@ Estructura de public tal como esta en disco y en git:
 
 Limpieza local de git, hecha el 2026-12-03 (sobre las 07:11 Madrid):
 
-- Rama preview/gadgetselection-2-v0 (punta 6c1f812de08ee7e547e00849be112db562cb589d, 6 commits que no estaban en main: d9e1d3af60a41e7263317d7f68ea07470faab934 freeze Knowledge Core V0 baseline; a70599a68ed62d6b499852e4e8ba0594f9f2f836 build GadgetSelection 2.0 preview v0; 31ca898963208780b6bea061a444be260855bb0c exclude Python runtime artifacts; 7b8d6503714482c253239fb3cdb0c1a847c0d0f3 use isolated Python image for preview; fae9a7e064648160fcbd985dc041c52bad16b3de prove preview database is read only; 6c1f812de08ee7e547e00849be112db562cb589d add preview journey deep links). Se archivo fuera del repositorio, en C:\Users\lucas\Desktop\GadgetSelection\Backups\preview-gadgetselection-2-v0-2026-12-03.bundle (226108510 bytes, SHA256 936E5B4D2C1294018A0CE69A6BEDE69C9914CB1355EFF3E78333E3916D281DCC; git bundle verify correcto, historia completa, 48 commits, incluye el merge-base 73c5cc6ecef8d1a373fc35d6b172b76ce092a3e2) y preview-gadgetselection-2-v0-tree-6c1f812.zip (26072777 bytes, SHA256 B0957EB1A086832211C5CD26F812CDF4D4A888877A5EE3BD28B7DC823603F689; git archive del arbol en 6c1f812). Despues se borro la rama local. NO debe fusionarse en main: su railway.json sustituye el arranque PHP (php -S 0.0.0.0:$PORT router.php) por un build con Dockerfile.preview y python preview/server.py, lo que tumbaria el sitio.
+- Rama preview/gadgetselection-2-v0 (punta 6c1f812de08ee7e547e00849be112db562cb589d, 6 commits que no estaban en main: d9e1d3af60a41e7263317d7f68ea07470faab934 freeze Knowledge Core V0 baseline; a70599a68ed62d6b499852e4e8ba0594f9f2f836 build GadgetSelection 2.0 preview v0; 31ca898963208780b6bea061a444be260855bb0c exclude Python runtime artifacts; 7b8d6503714482c253239fb3cdb0c1a847c0d0f3 use isolated Python image for preview; fae9a7e064648160fcbd985dc041c52bad16b3de prove preview database is read only; 6c1f812de08ee7e547e00849be112db562cb589d add preview journey deep links). Se archivo fuera del repositorio, en C:\Users\lucas\Desktop\GadgetSelection\Backups\preview-gadgetselection-2-v0-2026-12-03.bundle (226108510 bytes, SHA256 936E5B4D2C1294018A0CE69A6BEDE69C9914CB1355EFF3E78333E3916D281DCC; git bundle verify correcto, historia completa, 48 commits, incluye el merge-base 73c5cc6ecef8d1a373fc35d6b172b76ce092a3e2) y preview-gadgetselection-2-v0-tree-6c1f812.zip (26072777 bytes, SHA256 B0957EB1A086832211C5CD26F812CDF4D4A888877A5EE3BD28B7DC823603F689; git archive del arbol en 6c1f812). Despues se borro la rama local. NO debe fusionarse en main: su railway.json sustituye el arranque PHP (php -S 0.0.0.0:$PORT router.php) por un build con Dockerfile.preview y python preview/server.py, lo que tumbaria el sitio. Las copias en Backups se eliminaron sobre las 07:14, con autorizacion explicita; ya no existen.
 - Ramas locales eliminadas (todas con 0 commits fuera de main): backup/gold-final-ia-robotica-01 (581e93d); backup/gold-freeze-ia-robotica-pre (542c660); backup/gold-mobile-validated-pre-saneo-01 (ee461a3); backup/gold-post-saneo-final-03 (a7e5971); backup/gold-post-saneo-mobile-validated-02 (d74eff4); backup/gold-pre-saneo-01 (0e52129); backup/ia-robotica-checkpoint-01 (8fce55f); backup/ia-robotica-complete-pre-final-01 (80824f7); backup/ia-robotica-full-integration-01 (05b8745); backup/ia-robotica-hogar-activo-complete-01 (1b70b82); backup/ia-robotica-home-integration-01 (f844d6c); backup/ia-robotica-home-integration-02 (21e0461); backup/ia-robotica-robotica-util-complete-01 (c30e477); docs/readme-sitemap-2026-12-03 (41cdc35); feature/ia-robotica (581e93d).
 - Tags locales eliminados (todos contenidos en main; SHA del commit al que apuntaban): GOLD-FINAL-IA-ROBOTICA-01 (581e93d); GOLD-FREEZE-IA-ROBOTICA-PRE (542c660); GOLD-MOBILE-VALIDATED-PRE-SANEO-01 (ee461a3); GOLD-POST-SANEO-FINAL-03 (a7e5971); GOLD-POST-SANEO-MOBILE-VALIDATED-02 (d74eff4); GOLD-PRE-SANEO-01 (0e52129); IA-ROBOTICA-CHECKPOINT-01 (8fce55f); IA-ROBOTICA-COMPLETE-PRE-FINAL-01 (80824f7); IA-ROBOTICA-FULL-INTEGRATION-01 (05b8745); IA-ROBOTICA-HOGAR-ACTIVO-COMPLETE-01 (1b70b82); IA-ROBOTICA-HOME-INTEGRATION-01 (f844d6c); IA-ROBOTICA-HOME-INTEGRATION-02 (21e0461); IA-ROBOTICA-ROBOTICA-UTIL-COMPLETE-01 (c30e477).
-- Local ahora: una sola rama (main) y 0 tags. HEAD a458a1f hasta este commit de documentacion.
+- En ese momento, en local: una sola rama (main) y 0 tags. HEAD era a458a1f hasta el commit de documentacion de aquella nota.
 - GitHub: se intento git push origin --delete refs/pull/1/head y refs/pull/2/head. GitHub las rechazo: "! [remote rejected] refs/pull/1/head (deny updating a hidden ref)" y lo mismo con refs/pull/2/head. git ls-remote origin tras el intento: HEAD y refs/heads/main = a458a1f45947a17a2ef25c4c787e4065505055fb; refs/pull/1/head = 140fea0711e52ca97270af0c387c39554145804f; refs/pull/2/head = 41cdc354f4d9c019e5bea43486c1068ef41265be. Tags remotos: 0. La unica rama remota es main, pero GitHub conserva esas dos refs ocultas de pull request; no hay forma de borrarlas con push. Los pull requests siguen fusionados y no se han tocado.
-- Gold freeze intacto: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip, 321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, comprobado antes y despues de escribir en Backups. Backups contiene ahora ese zip y los dos archivos del archivo de la rama preview. No se ha descomprimido.
+- En ese momento el zip gold-freeze-2026-12-03.zip seguia en Backups (321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, comprobado entonces antes y despues de escribir en Backups), junto con los dos archivos del archivo de la rama preview. No se descomprimio. Las copias de preview se eliminaron sobre las 07:14 y el zip sobre las 07:16.
 
 Railway (proyecto Gadgetselection_Project, entorno production):
 
@@ -101,19 +101,42 @@ Railway (proyecto Gadgetselection_Project, entorno production):
 NOTA DE ESTADO 2026-12-03 ~07:22 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de limpieza de ~07:11 y al commit 5e61785. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta.
+Adenda posterior a la nota de limpieza de ~07:11 y al commit 5e61785. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~07:50.
 
 Comprobado el 2026-12-03:
 
 - La rama local preview/gadgetselection-2-v0 ya no existe. Las copias en Backups (preview-gadgetselection-2-v0-2026-12-03.bundle y preview-gadgetselection-2-v0-tree-6c1f812.zip) se eliminaron sobre las 07:14, con autorizacion explicita. Esos archivos ya no existen.
 - El zip gold-freeze-2026-12-03.zip se elimino de Backups sobre las 07:16, con autorizacion explicita. Tenia atributo de solo lectura; se quito ese atributo y se borro el archivo. SHA256 comprobado justo antes de borrarlo: 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. 321006816 bytes. No se descomprimio. No se ha generado un zip nuevo. El gold freeze queda pendiente de regenerar al cierre, cuando Lucas lo indique.
 - C:\Users\lucas\Desktop\GadgetSelection\Backups queda vacia (0 archivos). No se ha borrado la carpeta. No se ha tocado Analytics ni C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean.zip.
-- Git local: una sola rama (main) y 0 tags. HEAD antes de este commit: 5e61785e63092007de90affcacb1fa042ff313d8. Codigo del sitio: a458a1f45947a17a2ef25c4c787e4065505055fb. router.php SHA256 46411C2810717D9E1D2B83494940C68C702B08B728621ACBF21135BB47ED2F5F. index.php no se ha tocado.
-- GitHub, git ls-remote origin: HEAD y refs/heads/main = 5e61785e63092007de90affcacb1fa042ff313d8; refs/pull/1/head = 140fea0711e52ca97270af0c387c39554145804f; refs/pull/2/head = 41cdc354f4d9c019e5bea43486c1068ef41265be; 0 tags. La UI de GitHub muestra 1 Branch y 0 Tags; esas dos refs ocultas siguen existiendo. El intento de borrarlas fue rechazado (deny updating a hidden ref). No se afirma que GitHub tenga solo main.
+- Git local a esa hora: una sola rama (main) y 0 tags. El HEAD previo al commit e0656ac (el que anadio esta nota de ~07:22) era 5e61785e63092007de90affcacb1fa042ff313d8. El HEAD actual, e0656ac, esta en la nota de autoridad ~07:50. Codigo del sitio: a458a1f45947a17a2ef25c4c787e4065505055fb. router.php SHA256 46411C2810717D9E1D2B83494940C68C702B08B728621ACBF21135BB47ED2F5F. index.php no se ha tocado.
+- GitHub, git ls-remote origin a esa hora: HEAD y refs/heads/main = 5e61785e63092007de90affcacb1fa042ff313d8; refs/pull/1/head = 140fea0711e52ca97270af0c387c39554145804f; refs/pull/2/head = 41cdc354f4d9c019e5bea43486c1068ef41265be; 0 tags. La UI mostraba 1 Branch y 0 Tags; esas dos refs ocultas seguian existiendo. El intento de borrarlas habia sido rechazado (deny updating a hidden ref). El ls-remote actual esta en la nota de autoridad ~07:50.
 - Los 6 commits de la rama preview siguen como objetos inalcanzables en el .git local (6c1f812de08ee7e547e00849be112db562cb589d y los cinco anteriores). No se ha ejecutado git gc.
 - Disco del repositorio: 0 archivos sin seguimiento, 0 ignorados, ninguna carpeta labs/, preview/ ni Backups/ dentro de GadgetSelection-clean. No habia archivos sueltos de basura que borrar. No se ha borrado ningun archivo del repositorio en esta adenda.
 - .gitignore vuelve a incluir /labs/, /preview/ y /Backups/ para que no se versionen si reaparecen. storage/* sigue ignorado salvo storage/.gitkeep, que ya estaba.
-- Railway, proyecto Gadgetselection_Project, production: un unico servicio, GadgetSelection, Online. El resto Postgres-85045d7c-d21d-4a1d-aaf6-f83533335040 se elimino sobre las 07:09. Despliegue activo antes de este commit: 1145d6dd-da85-492c-9f2e-db40a9a32c7a, SUCCESS, commit 5e61785, creado a las 07:14 Madrid. 0 volumenes. Bestya no se ha tocado.
+- Railway, proyecto Gadgetselection_Project, production: un unico servicio, GadgetSelection, Online. El resto Postgres-85045d7c-d21d-4a1d-aaf6-f83533335040 se elimino sobre las 07:09. El despliegue activo justo antes del commit e0656ac era 1145d6dd-da85-492c-9f2e-db40a9a32c7a, entonces SUCCESS, commit 5e61785, creado a las 07:14 Madrid. El despliegue actual esta en la nota de autoridad ~07:50. 0 volumenes. Bestya no se ha tocado.
+
+
+============================================================
+NOTA DE AUTORIDAD 2026-12-03 ~07:50 (Europe/Madrid)
+============================================================
+
+Esta nota gobierna el estado actual. Las notas anteriores del 2026-12-03 en este archivo se conservan como registro horario; las frases que presentaban como actual un hecho que ya no lo es se han reescrito en pasado. El cuerpo historico de mayo (desde OBJETIVO) no se reescribe. Estas ediciones de docs/ y README.md no estan en ningun commit; main no se ha movido.
+
+Estado verificado el 2026-12-03 a las 07:47 (Europe/Madrid), inmediatamente antes de escribir esta nota:
+
+- URL canonica: https://gadgetselection.com/. Responde HTTP 200 (comprobado por HTTPS).
+- Repositorio: cikitraque13/GadgetSelection
+- HEAD y origin/main: e0656acfa1d7604a4bb9c1e0bb6d61d63825a0d3. Codigo del sitio: a458a1f45947a17a2ef25c4c787e4065505055fb (cierre de seguridad de router.php).
+- Git local: una sola rama (main) y 0 tags.
+- GitHub, git ls-remote origin: HEAD y refs/heads/main = e0656acfa1d7604a4bb9c1e0bb6d61d63825a0d3; refs/pull/1/head = 140fea0711e52ca97270af0c387c39554145804f; refs/pull/2/head = 41cdc354f4d9c019e5bea43486c1068ef41265be; 0 tags. La UI de GitHub muestra 1 Branch y 0 Tags. Las dos refs ocultas de pull request siguen; git push origin --delete fue rechazado (deny updating a hidden ref). No se afirma que GitHub tenga solo main.
+- Entornos de GitHub: Settings > Environments lista solo Gadgetselection_Project / production (id 29378114243). disciplined-wonder / preview (id 22270837140) se elimino sobre las 07:34. disciplined-wonder / production (id 15305834658) se elimino sobre las 07:36, tras comprobar que el boton de confirmar apuntaba a .../environments/15305834658. Esos nombres existieron solo como entornos de GitHub. No hay ningun proyecto Railway llamado disciplined-wonder. Railway es el proyecto Gadgetselection_Project, entorno production (fa2ab360-2624-4aef-850b-63d713f38b97), servicio GadgetSelection (f341e876-4433-4a33-b555-e393ef51520f).
+- Contador de la pagina del repo (observado a las 07:41): el lateral mostraba Deployments 12, una sola fila verde, Gadgetselection_Project / production, de hacia 17 minutos (sobre e0656ac). No se afirma que la API devuelva 12.
+- Observacion de las 07:41, no una explicacion documentada por GitHub: GET /repos/cikitraque13/GadgetSelection/deployments seguia devolviendo 94 registros: 12 de Gadgetselection_Project / production (ultimo id 8248347789, sha e0656ac, 2026-12-03T06:23:12Z = 07:23 Madrid); 77 a nombre de disciplined-wonder / production (ultimo id 6754638809, sha 85e615d, 2026-09-30); 5 a nombre de disciplined-wonder / preview (ultimo id 6536114494, sha 6c1f812, 2026-09-19). El contador de la pagina bajo por efecto de borrar los entornos (94, luego 89 al borrar preview, luego 12 al borrar production). No se borraron registros uno a uno. No se reseteo el contador a mano. La API sigue listando registros de los entornos borrados.
+- Backups: C:\Users\lucas\Desktop\GadgetSelection\Backups esta vacia. El zip gold-freeze-2026-12-03.zip se elimino sobre las 07:16, con autorizacion explicita. El gold freeze nuevo queda pendiente; no se ha generado. No se afirma que exista un zip de freeze.
+- Railway, proyecto Gadgetselection_Project (32086e73-04db-4405-b42b-7d830ab10678), entorno production, servicio GadgetSelection. Despliegue actual, comprobado en solo lectura: a6687f2d-dfa6-4f3e-a245-c61eccda3217, SUCCESS, commit e0656ac, creado 2026-12-03T06:23:09Z = 07:23 Madrid. El despliegue 1145d6dd-da85-492c-9f2e-db40a9a32c7a (commit 5e61785, 07:14 Madrid) ya no es el activo; figura como REMOVED.
+- No hay carpetas labs/ ni preview/ dentro de GadgetSelection-clean (ya verificado a las 07:22).
+- Listado actual de C:\Users\lucas\Desktop\GadgetSelection: Backups (vacia), GadgetSelection-clean y GadgetSelection-clean.zip (22/09/2026). No se ha tocado ese zip hermano.
+- Los 6 commits inalcanzables de la antigua rama preview siguen en el .git local. No se ha ejecutado git gc. No fusionar ese railway.json de preview en main.
 
 
 ============================================================

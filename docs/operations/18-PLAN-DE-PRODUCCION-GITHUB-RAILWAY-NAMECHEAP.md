@@ -12,17 +12,17 @@ NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
 
 Este documento es el plan de produccion de mayo de 2026 (v1.1, ultima actualizacion 2026-05-15 en la cabecera, con adendas posteriores en el mismo archivo). Se conserva como historico. El cuerpo no se reescribe.
 
-Estado comprobado el 2026-12-03:
+Estado comprobado esa manana del 2026-12-03 (ya no es el estado actual; el estado operativo vivo esta en la nota de autoridad ~07:50 de docs/operations/17):
 
 - URL canonica: https://gadgetselection.com/
 - Repositorio: cikitraque13/GadgetSelection
-- Unica rama remota: main. Codigo del sitio en 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README actualizado en 6716526762afefa1eabb66f823d3eaef256487ef, solo documentacion. Esta nota se actualiza en un commit posterior, solo documentacion.
+- A esa hora: unica rama remota main. Codigo del sitio en 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README actualizado en 6716526762afefa1eabb66f823d3eaef256487ef, solo documentacion. El estado actual de main esta en la nota de autoridad ~07:50 del documento 17.
 - Tags remotos: 0
-- Despliegue activo: Railway, proyecto Gadgetselection_Project, entorno production, servicio GadgetSelection. SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. El SUCCESS de 1093bc8 a las 04:42 quedo reemplazado.
+- Despliegue Railway a esa hora: proyecto Gadgetselection_Project, entorno production, servicio GadgetSelection, SUCCESS sobre 6716526 a las 04:54 Europe/Madrid. El SUCCESS de 1093bc8 a las 04:42 habia quedado reemplazado. El despliegue actual esta en la nota de autoridad ~07:50 del documento 17.
 - Sitemap: https://gadgetselection.com/sitemap.xml (51 URL, las mismas que main, con lastmod 2026-12-03)
 - El recuento de «5 mundos / 231 gadgets» corresponde a esta instantanea. En vivo el catalogo incluye ademas ia-robotica, /hogar-activo, /robotica-util y /drones-y-makers.
 - La ruta C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean es un directorio de trabajo de 2026, no la autoridad del repositorio.
-- Gold freeze 2026-12-03: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip, solo lectura. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. 3702 entradas, creado el 2026-12-03 a las 04:51 Europe/Madrid. No es tag ni rama y no esta en el repositorio. Copia de la carpeta local en 1093bc8 mas las notas de docs/ y el README de entonces; no contiene 6716526 ni el commit de estas notas.
+- A las 04:51 Europe/Madrid se creo C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip (solo lectura, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 3702 entradas). Ese zip se elimino sobre las 07:16, con autorizacion explicita. El estado actual de Backups esta en la nota de autoridad ~07:50 del documento 17.
 
 ============================================================
 NOTA DE ESTADO 2026-12-03 ~05:50 (Europe/Madrid)
@@ -32,8 +32,8 @@ Adenda. El cuerpo historico no se reescribe.
 
 - main antes de este commit: 7a5c3c351801d04b5636cbf2b096b232732a91e4. Unica rama remota: main. Tags remotos: 0. Siguen refs/pull/1/head y refs/pull/2/head; no se han borrado.
 - Railway production SUCCESS sobre 7a5c3c3 el 2026-12-03 a las 04:58 Europe/Madrid, antes de este commit.
-- Este commit no cambia el codigo del sitio ni el sitemap. Solo .gitignore (labs/ y preview/ ignoradas, no borradas) y notas en docs/.
-- Gold freeze 2026-12-03 intacto. Las cuatro carpetas GOLD_FREEZE de septiembre se eliminaron de Backups. Detalle en docs/operations/17.
+- Ese commit no cambio el codigo del sitio ni el sitemap. Solo .gitignore (en ese momento labs/ y preview/ quedaron ignoradas, no borradas) y notas en docs/. Esas carpetas se eliminaron del disco sobre las 05:56.
+- En ese momento el zip gold-freeze-2026-12-03.zip seguia en Backups. Las cuatro carpetas GOLD_FREEZE de septiembre se eliminaron de Backups ese dia. El zip se elimino sobre las 07:16. Detalle en docs/operations/17.
 
 
 ============================================================
@@ -47,7 +47,7 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 - start-server.ps1 y stop-server.ps1 apuntan ahora a C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean. Antes apuntaban a C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean, que no existe. No se ha cambiado el puerto 8000 ni el arranque php -S localhost:8000 router.php.
 - No se han borrado app/system/Router.php ni app/system/Response.php. Tienen 0 bytes y ningun PHP los carga, pero router.php sirve cualquier archivo fisico del repositorio, asi que borrarlas cambiaria esas URL de 200 a 404. No se ha tocado router.php ni index.php.
 - No se ha movido ningun archivo de app/, data/, public/ ni templates/.
-- Gold freeze 2026-12-03 intacto. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. Backups contiene solo ese zip.
+- En ese momento el zip gold-freeze-2026-12-03.zip seguia en Backups (SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934) y era el unico contenido de esa carpeta. Ese zip se elimino sobre las 07:16.
 - Unica rama remota: refs/heads/main. Tags remotos: 0. Siguen refs/pull/1/head y refs/pull/2/head; no se han borrado. En el clon local siguen 13 tags y 16 ramas ademas de main; no se han borrado.
 - Sigue sin seguimiento y sin ignorar: public/assets/favicons/favicon.ico. Es byte a byte igual a favicon.ico de la raiz y a public/favicon.ico. No se ha anadido ni borrado.
 
@@ -55,24 +55,38 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 NOTA DE ESTADO 2026-12-03 ~07:20 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de ~05:56. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anade esta nota, y ese commit solo cambia README.md y docs/.
+Adenda posterior a la nota de ~05:56. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~07:50 del documento 17. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anadio esta nota, y ese commit solo cambio README.md y docs/.
 
 - Despliegue: Railway, proyecto Gadgetselection_Project (32086e73-04db-4405-b42b-7d830ab10678), entorno production (fa2ab360-2624-4aef-850b-63d713f38b97), servicio GadgetSelection (f341e876-4433-4a33-b555-e393ef51520f). Ultimo despliegue verificado antes de este commit: 9cb0dc64-86c6-4c57-87fc-5001feb48cdf, SUCCESS, commit a458a1f45947a17a2ef25c4c787e4065505055fb, creado 2026-12-03 06:53 Madrid. Los despliegues de 970cec5 y c0ec070 figuran como REMOVED, reemplazados por este.
 - Seguridad: desde a458a1f router.php solo sirve public/, /favicon.ico, /sitemap.xml y /robots.txt. Los archivos de codigo, datos y docs devuelven 404 en vivo (detalle en docs/operations/17). SHA256 de router.php: 46411C2810717D9E1D2B83494940C68C702B08B728621ACBF21135BB47ED2F5F.
 - Postgres: el servicio Postgres (1dd5eb6e-8c6e-49e8-8dcb-adc480b41172) y su volumen postgres-volume (b629df17-ef3b-4d34-aee8-faca67d86d56, 5000 MB) se eliminaron de production el 2026-12-03 sobre las 07:05 Madrid, tras comprobar que el sitio PHP no lo usa. El contenido del volumen no se inventario. Hoy el proyecto tiene un unico servicio, GadgetSelection, 0 volumenes. Es una correccion de estado: las notas anteriores de este documento no mencionan Postgres.
 - GitHub: unica rama remota main; 0 tags remotos; las refs ocultas refs/pull/1/head y refs/pull/2/head siguen (GitHub rechazo el borrado con "deny updating a hidden ref"). En local quedan main y 0 tags.
-- La rama preview/gadgetselection-2-v0 (railway.json con Dockerfile.preview y python preview/server.py) esta archivada en Backups y borrada del clon local. No fusionar en main: sustituiria el arranque PHP de produccion.
-- Gold freeze 2026-12-03 intacto (321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934).
+- La rama local preview/gadgetselection-2-v0 (railway.json con Dockerfile.preview y python preview/server.py) se archivo entonces en Backups y se borro del clon local. Las copias en Backups se eliminaron sobre las 07:14, con autorizacion explicita; ya no existen. No fusionar en main: sustituiria el arranque PHP de produccion.
+- En ese momento el zip gold-freeze-2026-12-03.zip seguia en Backups (321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934). Se elimino sobre las 07:16.
 
 ============================================================
 NOTA DE ESTADO 2026-12-03 ~07:22 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta.
+Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~07:50 del documento 17.
 
 - Las copias de preview en Backups se eliminaron sobre las 07:14 y gold-freeze-2026-12-03.zip sobre las 07:16, con autorizacion explicita. C:\Users\lucas\Desktop\GadgetSelection\Backups queda vacia. El gold freeze queda pendiente de regenerar. No se ha generado un zip nuevo.
-- Despliegue Railway activo antes de este commit: 1145d6dd-da85-492c-9f2e-db40a9a32c7a, SUCCESS, commit 5e61785, creado a las 07:14 Madrid. Unico servicio: GadgetSelection, Online. El resto Postgres-85045d7c se elimino sobre las 07:09.
+- El despliegue Railway vigente justo antes del commit e0656ac era 1145d6dd-da85-492c-9f2e-db40a9a32c7a, entonces SUCCESS, commit 5e61785, creado a las 07:14 Madrid. Ya no es el despliegue actual (ver nota de autoridad ~07:50 del documento 17: a6687f2d, SUCCESS, sobre e0656ac). Unico servicio: GadgetSelection, Online. El resto Postgres-85045d7c se elimino sobre las 07:09.
 - Git local: solo main, 0 tags. GitHub: main, 0 tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head. Codigo del sitio: a458a1f. .gitignore cubre /labs/, /preview/ y /Backups/.
+
+============================================================
+NOTA DE AUTORIDAD 2026-12-03 ~07:50 (Europe/Madrid)
+============================================================
+
+Este documento es el plan de produccion historico de mayo de 2026. El cuerpo desde OBJETIVO no se reescribe. El estado operativo actual no se duplica aqui: esta en la nota de autoridad ~07:50 de docs/operations/17-ESTADO-ACTUAL-GADGETSELECTION-2026-05-08.md. Hechos que este archivo llego a presentar como actuales y que quedan sustituidos:
+
+- HEAD y origin/main: e0656acfa1d7604a4bb9c1e0bb6d61d63825a0d3. Codigo del sitio: a458a1f. Local: solo main, 0 tags. GitHub: 1 Branch, 0 Tags, y las refs ocultas de los pull request 1 y 2; no se afirma que GitHub tenga solo main.
+- Unico entorno de GitHub: Gadgetselection_Project / production.
+- Pagina del repo: Deployments 12. Observacion 07:41: la API publica seguia devolviendo 94 registros; no se afirma que la API devuelva 12.
+- Railway: despliegue a6687f2d, SUCCESS, sobre e0656ac, 07:23 Madrid. El sitio responde HTTP 200.
+- C:\Users\lucas\Desktop\GadgetSelection\Backups esta vacia. El zip gold-freeze-2026-12-03.zip se elimino sobre las 07:16. El gold freeze nuevo queda pendiente; no se ha generado.
+- Estas ediciones no estan en ningun commit.
+
 
 ============================================================
 OBJETIVO

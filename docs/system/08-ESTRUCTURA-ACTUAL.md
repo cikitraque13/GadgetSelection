@@ -10,11 +10,11 @@ NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
 Este documento es una instantanea del 2026-05-11. Se conserva como historico. El cuerpo no se reescribe.
 
 Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean
-Commit: codigo del sitio 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README en main 6716526762afefa1eabb66f823d3eaef256487ef. Railway production SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. Esta nota se actualiza en un commit posterior.
+Estado a esa hora (ya no vigente): codigo del sitio 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README en main 6716526762afefa1eabb66f823d3eaef256487ef. Railway production SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. El estado actual esta en la nota de autoridad ~07:50 de docs/operations/17 y en la de este archivo.
 
 No hay backend separado ni frontend compilado. Es una sola aplicacion PHP. Entrada: router.php y index.php. Arranque: php -S ... router.php (railway.json y composer.json). No existen package.json, src/, api/, backend/ ni frontend/. No se crean esas carpetas vacias.
 
-Raiz real de main, distinta de la «raiz esperada» de mayo:
+Raiz de main a esa hora, distinta de la «raiz esperada» de mayo (luego cambio; la lista actual esta en la nota de ~07:22 y en la de autoridad ~07:50):
 
     app/catalog, app/controllers, app/core, app/system
     config/app.php
@@ -27,9 +27,9 @@ Raiz real de main, distinta de la «raiz esperada» de mayo:
 
 No estan en main las carpetas assets-source ni scripts que lista la raiz esperada de mayo.
 
-Sin seguimiento en git, presentes en la carpeta local y no parte de main: labs/, preview/, public/assets/favicons/favicon.ico. No se mueven ni se borran.
+En ese momento, sin seguimiento en git y presentes en la carpeta local: labs/, preview/ y public/assets/favicons/favicon.ico. labs/ y preview/ se eliminaron del disco sobre las 05:56, con autorizacion explicita. Ya no estan en disco.
 
-Los backups no van dentro del repositorio. La carpeta de backups existente es C:\Users\lucas\Desktop\GadgetSelection\Backups (un nivel por encima de GadgetSelection-clean). Gold freeze 2026-12-03: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip, solo lectura. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. 3702 entradas, creado el 2026-12-03 a las 04:51 Europe/Madrid. No es tag ni rama y no esta en el repositorio. Copia de la carpeta local en 1093bc8 mas las notas de docs/ y el README de entonces; no contiene 6716526 ni el commit de estas notas.
+Los backups no van dentro del repositorio. La carpeta de backups es C:\Users\lucas\Desktop\GadgetSelection\Backups (un nivel por encima de GadgetSelection-clean). A las 04:51 se creo gold-freeze-2026-12-03.zip en esa carpeta (solo lectura, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 3702 entradas). Ese zip se elimino sobre las 07:16. El estado actual de Backups esta en la nota de autoridad ~07:50.
 
 La URL canonica del sitio es https://gadgetselection.com/.
 
@@ -41,9 +41,9 @@ Adenda. El cuerpo historico no se reescribe.
 - main antes de este commit: 7a5c3c351801d04b5636cbf2b096b232732a91e4. Codigo del sitio 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7.
 - Railway production SUCCESS sobre 7a5c3c3 el 2026-12-03 a las 04:58 Europe/Madrid, antes de este commit.
 - Estructura de la raiz de main, sin cambios en este commit: app/ (catalog, controllers, core, system), config/, data/ (editorial, gadgets, needs, worlds), docs/ (operations, system), public/ (assets/css, assets/favicons, assets/images, y en la raiz de public apple-touch-icon.png, favicon.ico, site.webmanifest, sw.js), storage/.gitkeep, templates/ (blocks, layout, pages), .gitignore, composer.json, favicon.ico, index.php, railway.json, README.md, robots.txt, router.php, sitemap.xml, start-server.ps1, stop-server.ps1.
-- Este commit anade /labs/ y /preview/ a .gitignore. Las carpetas siguen en disco, fuera de git, y no se borran ni se mueven. public/assets/favicons/favicon.ico sigue sin seguimiento y sin ignorar.
+- Ese commit anadio /labs/ y /preview/ a .gitignore. En ese momento las carpetas seguian en disco, fuera de git. Se eliminaron del disco sobre las 05:56, con autorizacion explicita. public/assets/favicons/favicon.ico seguia entonces sin seguimiento y sin ignorar.
 - No se ha movido ningun archivo del codigo que se sirve.
-- Backups, fuera del repo: C:\Users\lucas\Desktop\GadgetSelection\Backups contiene solo gold-freeze-2026-12-03.zip. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. Las cuatro carpetas GOLD_FREEZE de septiembre de 2026 se eliminaron el 2026-12-03 con autorizacion explicita. Ver nota en docs/operations/17.
+- Backups, fuera del repo, en ese momento: C:\Users\lucas\Desktop\GadgetSelection\Backups contenia solo gold-freeze-2026-12-03.zip (SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934). Las cuatro carpetas GOLD_FREEZE de septiembre de 2026 se eliminaron el 2026-12-03 con autorizacion explicita. El zip se elimino sobre las 07:16. Ver nota en docs/operations/17.
 - app/system/Router.php y app/system/Response.php siguen en git con 0 bytes. config/app.php sigue sin ser cargado por ningun PHP. No se han borrado en este commit.
 - Las imagenes de needs y gadgets en public/assets/images son .webp, no .png como indica el cuerpo de mayo. data/gadgets y public/assets/images/gadgets tienen la misma forma, incluidos los 21 JSON de ia-robotica.
 
@@ -58,7 +58,7 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 - start-server.ps1 y stop-server.ps1 apuntan ahora a C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean. Antes apuntaban a C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean, que no existe. No se ha cambiado el puerto 8000 ni el arranque php -S localhost:8000 router.php.
 - No se han borrado app/system/Router.php ni app/system/Response.php. Tienen 0 bytes y ningun PHP los carga, pero router.php sirve cualquier archivo fisico del repositorio, asi que borrarlas cambiaria esas URL de 200 a 404. No se ha tocado router.php ni index.php.
 - No se ha movido ningun archivo de app/, data/, public/ ni templates/.
-- Gold freeze 2026-12-03 intacto. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. Backups contiene solo ese zip.
+- En ese momento el zip gold-freeze-2026-12-03.zip seguia en Backups (SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934) y era el unico contenido de esa carpeta. Ese zip se elimino sobre las 07:16.
 - Unica rama remota: refs/heads/main. Tags remotos: 0. Siguen refs/pull/1/head y refs/pull/2/head; no se han borrado. En el clon local siguen 13 tags y 16 ramas ademas de main; no se han borrado.
 - Sigue sin seguimiento y sin ignorar: public/assets/favicons/favicon.ico. Es byte a byte igual a favicon.ico de la raiz y a public/favicon.ico. No se ha anadido ni borrado.
 
@@ -66,7 +66,7 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 NOTA DE ESTADO 2026-12-03 ~07:20 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de ~05:56. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anade esta nota, y ese commit solo cambia README.md y docs/.
+Adenda posterior a la nota de ~05:56. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~07:50. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anadio esta nota, y ese commit solo cambio README.md y docs/.
 
 Estructura real de main tras los cambios de hoy (verificada con git ls-files y el disco; 680 archivos en git, 0 sin seguimiento, 0 ignorados):
 
@@ -75,20 +75,34 @@ Estructura real de main tras los cambios de hoy (verificada con git ls-files y e
 - Corrige la lista de la nota de ~05:50: public/favicon.ico ya no existe (970cec5) y favicon.ico de la raiz paso a public/assets/favicons/favicon.ico (c0ec070).
 - a458a1f45947a17a2ef25c4c787e4065505055fb (2026-12-03 06:52 Madrid): cierre de seguridad de router.php. SHA256 de router.php: 46411C2810717D9E1D2B83494940C68C702B08B728621ACBF21135BB47ED2F5F. Antes router.php servia cualquier archivo fisico del repositorio (el hallazgo "no corregido" de la nota de ~05:50). Ahora solo sirve: /favicon.ico (desde public/assets/favicons/favicon.ico); /assets/* y /public/* solo si el realpath queda dentro de public/ y la extension no es php, phtml ni phar; /sitemap.xml y /robots.txt de la raiz; el resto pasa a index.php. En vivo, /router.php, /index.php, /composer.json, /config/app.php, /app/**, /data/** (JSON y PHP), /docs/**, /README.md y los scripts .ps1 devuelven la pagina HTML 404, no el contenido del archivo. Las notas anteriores que dicen que borrar app/system/Router.php, app/system/Response.php o config/app.php cambiaria 200 a 404 quedan superadas: esas URL ya dan 404 desde a458a1f. Los tres archivos siguen en git.
 - Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean. La ruta C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean (RAIZ ACTIVA del cuerpo de este documento) no existe; start-server.ps1 y stop-server.ps1 apuntan a la ruta real desde 300e5bf.
-- Backups, fuera del repositorio, en C:\Users\lucas\Desktop\GadgetSelection\Backups: gold-freeze-2026-12-03.zip (321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, intacto), preview-gadgetselection-2-v0-2026-12-03.bundle (226108510 bytes, SHA256 936E5B4D2C1294018A0CE69A6BEDE69C9914CB1355EFF3E78333E3916D281DCC) y preview-gadgetselection-2-v0-tree-6c1f812.zip (26072777 bytes, SHA256 B0957EB1A086832211C5CD26F812CDF4D4A888877A5EE3BD28B7DC823603F689). Los dos ultimos archivan la rama local preview/gadgetselection-2-v0, que se borro despues; ver docs/operations/17 para el detalle y la razon por la que no debe fusionarse.
+- Backups, fuera del repositorio, en ese momento contenia gold-freeze-2026-12-03.zip (321006816 bytes, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934), preview-gadgetselection-2-v0-2026-12-03.bundle (226108510 bytes, SHA256 936E5B4D2C1294018A0CE69A6BEDE69C9914CB1355EFF3E78333E3916D281DCC) y preview-gadgetselection-2-v0-tree-6c1f812.zip (26072777 bytes, SHA256 B0957EB1A086832211C5CD26F812CDF4D4A888877A5EE3BD28B7DC823603F689). Los dos ultimos archivaban la rama local preview/gadgetselection-2-v0, que ya se habia borrado. Esas copias se eliminaron sobre las 07:14 y el zip sobre las 07:16, con autorizacion explicita. Ya no existen. Ver docs/operations/17.
 - Git local: una sola rama (main) y 0 tags; las 16 ramas y 13 tags locales se eliminaron hoy (lista en docs/operations/17). GitHub: unica rama remota main, 0 tags remotos, mas las refs ocultas refs/pull/1/head y refs/pull/2/head, que GitHub no deja borrar.
 
 ============================================================
 NOTA DE ESTADO 2026-12-03 ~07:22 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico y las notas anteriores no se reescriben; donde alguna contradiga a esta, manda esta.
+Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces (Backups ya vacia; sin labs/ ni preview/ en el repo); el estado actual lo gobierna la nota de autoridad ~07:50.
 
 - Estructura verificada de GadgetSelection-clean: raiz con .gitignore, README.md, composer.json, index.php, railway.json, robots.txt, router.php, sitemap.xml, start-server.ps1, stop-server.ps1. Carpetas: app, config, data, docs, public, storage, templates. No hay Backups/, labs/ ni preview/ dentro del repositorio. La carpeta Backups esta un nivel por encima, C:\Users\lucas\Desktop\GadgetSelection\Backups, y esta vacia.
 - Backups ya no contiene gold-freeze-2026-12-03.zip ni las copias de preview. Esos archivos se eliminaron el 2026-12-03 sobre las 07:14 y las 07:16 con autorizacion explicita. El gold freeze queda pendiente de regenerar. No se ha generado un zip nuevo.
 - .gitignore incluye /labs/, /preview/ y /Backups/, ademas de storage/* con excepcion de storage/.gitkeep.
 - No se ha tocado router.php ni index.php. No se ha borrado ningun archivo del repositorio: no habia residuos sueltos.
 - Git local: solo main, 0 tags. GitHub: rama main, 0 tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head, que GitHub no deja borrar.
+
+
+============================================================
+NOTA DE AUTORIDAD 2026-12-03 ~07:50 (Europe/Madrid)
+============================================================
+
+El estado operativo actual (git, entornos de GitHub, Railway, backups, web) esta en la nota de autoridad ~07:50 de docs/operations/17-ESTADO-ACTUAL-GADGETSELECTION-2026-05-08.md. Esta nota solo fija los hechos de estructura que este documento llego a presentar como actuales y que ya no lo son. El cuerpo de mayo no se reescribe. Estas ediciones no estan en ningun commit.
+
+- Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean. No hay labs/ ni preview/ ni Backups/ dentro del repositorio.
+- HEAD y origin/main: e0656acfa1d7604a4bb9c1e0bb6d61d63825a0d3. Codigo del sitio: a458a1f. Local: solo main, 0 tags. GitHub: 1 Branch, 0 Tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head; no se afirma que GitHub tenga solo main.
+- Unico entorno de GitHub: Gadgetselection_Project / production.
+- C:\Users\lucas\Desktop\GadgetSelection\Backups esta vacia. El zip gold-freeze-2026-12-03.zip se elimino sobre las 07:16. El gold freeze nuevo queda pendiente; no se ha generado.
+- Railway: despliegue a6687f2d, SUCCESS, sobre e0656ac, 07:23 Madrid. El sitio responde HTTP 200.
+- La raiz actual coincide con la lista verificada en la nota de ~07:22: no hay favicon.ico en la raiz ni public/favicon.ico; favicon.ico esta en public/assets/favicons/.
 
 
 OBJETIVO
