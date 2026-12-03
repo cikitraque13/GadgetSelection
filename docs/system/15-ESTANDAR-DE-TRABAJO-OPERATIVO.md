@@ -5,6 +5,12 @@ ESTADO: vigente
 ULTIMA_ACTUALIZACION: 2026-05-11
 AUTORIDAD: operativa subordinada a docs/operations/17
 
+NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
+
+Este documento es el estandar de trabajo del 2026-05-11. Se conserva como historico. El cuerpo no se reescribe.
+
+El documento 17 ya no debe leerse como estado operativo vivo: es una instantanea de mayo de 2026, con adendas en el mismo archivo. El estado actual del repositorio remoto es una sola rama, main, con 0 tags. Codigo del sitio en 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README en 6716526762afefa1eabb66f823d3eaef256487ef. Railway production SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. Sitio https://gadgetselection.com/.
+
 OBJETIVO
 
 Fijar la forma correcta de trabajar en GadgetSelection-clean.

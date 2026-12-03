@@ -5,6 +5,12 @@ ESTADO: vigente
 ULTIMA_ACTUALIZACION: 2026-05-11
 AUTORIDAD: estructural subordinada a docs/operations/17
 
+NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
+
+Este documento es una instantanea estructural del 2026-05-11. Se conserva como historico. El cuerpo no se reescribe.
+
+En vivo y en main, ademas de los mundos listados abajo, index.php y sitemap.xml incluyen el mundo ia-robotica y las rutas /ia-robotica, /hogar-activo, /robotica-util y /drones-y-makers. La URL canonica del sitio es https://gadgetselection.com/.
+
 OBJETIVO
 
 Fijar las rutas activas y reservadas del sistema actual GadgetSelection.

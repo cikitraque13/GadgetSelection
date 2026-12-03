@@ -5,6 +5,12 @@ ESTADO: vigente
 ULTIMA_ACTUALIZACION: 2026-05-11
 AUTORIDAD: estructural subordinada a docs/operations/17
 
+NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
+
+Este documento es una instantanea del 2026-05-11. Se conserva como historico. El cuerpo no se reescribe.
+
+Los mundos canonicos del cuerpo no incluyen ia-robotica. Las needs de energia-autonomia listadas abajo (cables-usb-c, cargadores-gan, carga-inalambrica, energia-escritorio, powerbanks, regletas-viaje, sai-ups) ya no coinciden con el sitemap de main y del sitio en vivo, que publica: agua-ducha-depositos, averias-pinchazos-bateria, carga-exterior-camper, electricidad-12v-230v, estaciones-energia, frio-cocina-12v, habitabilidad-seguridad-camper y solar-camper. estaciones-energia sigue presente. No se alteran https://gadgetselection.com/dolor-ergonomia ni https://gadgetselection.com/entrenamiento-recuperacion/compresion-muscular.
+
 OBJETIVO
 
 Fijar el vocabulario operativo actual de GadgetSelection.

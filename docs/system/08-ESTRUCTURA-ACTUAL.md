@@ -5,6 +5,34 @@ ESTADO: vigente
 ULTIMA_ACTUALIZACION: 2026-05-11
 AUTORIDAD: estructural subordinada a docs/operations/17
 
+NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
+
+Este documento es una instantanea del 2026-05-11. Se conserva como historico. El cuerpo no se reescribe.
+
+Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean
+Commit: codigo del sitio 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README en main 6716526762afefa1eabb66f823d3eaef256487ef. Railway production SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. Esta nota se actualiza en un commit posterior.
+
+No hay backend separado ni frontend compilado. Es una sola aplicacion PHP. Entrada: router.php y index.php. Arranque: php -S ... router.php (railway.json y composer.json). No existen package.json, src/, api/, backend/ ni frontend/. No se crean esas carpetas vacias.
+
+Raiz real de main, distinta de la «raiz esperada» de mayo:
+
+    app/catalog, app/controllers, app/core, app/system
+    config/app.php
+    data/editorial, data/gadgets, data/needs, data/worlds
+    docs/operations, docs/system
+    public/assets (css, favicons, images), public/apple-touch-icon.png, public/favicon.ico, public/site.webmanifest, public/sw.js
+    storage/.gitkeep
+    templates/blocks, templates/layout, templates/pages
+    .gitignore, composer.json, favicon.ico, index.php, railway.json, README.md, robots.txt, router.php, sitemap.xml, start-server.ps1, stop-server.ps1
+
+No estan en main las carpetas assets-source ni scripts que lista la raiz esperada de mayo.
+
+Sin seguimiento en git, presentes en la carpeta local y no parte de main: labs/, preview/, public/assets/favicons/favicon.ico. No se mueven ni se borran.
+
+Los backups no van dentro del repositorio. La carpeta de backups existente es C:\Users\lucas\Desktop\GadgetSelection\Backups (un nivel por encima de GadgetSelection-clean). Gold freeze 2026-12-03: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip, solo lectura. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. 3702 entradas, creado el 2026-12-03 a las 04:51 Europe/Madrid. No es tag ni rama y no esta en el repositorio. Copia de la carpeta local en 1093bc8 mas las notas de docs/ y el README de entonces; no contiene 6716526 ni el commit de estas notas.
+
+La URL canonica del sitio es https://gadgetselection.com/.
+
 OBJETIVO
 
 Registrar la estructura operativa actual del proyecto sin replicar todo el arbol de archivos.

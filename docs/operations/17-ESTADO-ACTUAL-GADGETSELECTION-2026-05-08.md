@@ -7,6 +7,27 @@ ULTIMA ACTUALIZACION: 2026-05-13
 AUTORIDAD: operativa subordinada a docs/system
 
 ============================================================
+NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
+============================================================
+
+Este documento es una instantanea historica (cierre comercial de mayo de 2026, con adendas posteriores en el mismo archivo). El cuerpo no se reescribe. El campo ESTADO: activo y la formula de «estado real y vivo» ya no describen el repositorio ni el sitio actuales.
+
+Estado comprobado el 2026-12-03:
+
+- URL canonica: https://gadgetselection.com/
+- Repositorio: cikitraque13/GadgetSelection
+- Unica rama remota: main. Codigo del sitio en 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7 (fusion del PR #2; incluye lastmod 2026-12-03 en sitemap.xml). README actualizado en 6716526762afefa1eabb66f823d3eaef256487ef, solo documentacion. Esta nota se actualiza en un commit posterior, solo documentacion.
+- Tags remotos: 0
+- Despliegue activo: Railway, proyecto Gadgetselection_Project, entorno production, servicio GadgetSelection. SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. El SUCCESS de 1093bc8 a las 04:42 quedo reemplazado. El sitio https://gadgetselection.com/ responde 200.
+- Sitemap: https://gadgetselection.com/sitemap.xml (51 URL, las mismas que main; cada una con lastmod 2026-12-03). No se alteran https://gadgetselection.com/dolor-ergonomia ni https://gadgetselection.com/entrenamiento-recuperacion/compresion-muscular.
+- robots: https://gadgetselection.com/robots.txt
+- Estructura: una sola aplicacion PHP servida por `php -S ... router.php`. No hay backend separado ni frontend compilado. No se crean carpetas backend/ ni frontend/. Ver nota en docs/system/08.
+- Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean
+- El recuento de «5 mundos / 231 gadgets» corresponde a esta instantanea. En vivo, index.php y sitemap.xml incluyen ademas el mundo ia-robotica y las rutas /ia-robotica, /hogar-activo, /robotica-util y /drones-y-makers.
+- La ruta C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean es un directorio de trabajo de 2026, no la autoridad del repositorio.
+- Gold freeze 2026-12-03: C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip, solo lectura. SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934. 3702 entradas, creado el 2026-12-03 a las 04:51 Europe/Madrid. No es tag ni rama y no esta en el repositorio. Copia de la carpeta local en 1093bc8 mas las notas de docs/ y el README de entonces; no contiene 6716526 ni el commit de estas notas.
+
+============================================================
 OBJETIVO
 ============================================================
 
