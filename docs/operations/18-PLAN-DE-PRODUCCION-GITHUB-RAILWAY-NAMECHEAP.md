@@ -12,17 +12,17 @@ NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
 
 Este documento es el plan de produccion de mayo de 2026 (v1.1, ultima actualizacion 2026-05-15 en la cabecera, con adendas posteriores en el mismo archivo). Se conserva como historico. El cuerpo no se reescribe.
 
-Estado comprobado esa manana del 2026-12-03 (ya no es el estado actual; el estado operativo vivo esta en la nota de autoridad ~07:50 de docs/operations/17):
+Estado comprobado esa manana del 2026-12-03 (ya no es el estado actual; el estado operativo vivo esta en la nota de autoridad ~08:05 de docs/operations/17):
 
 - URL canonica: https://gadgetselection.com/
 - Repositorio: cikitraque13/GadgetSelection
-- A esa hora: unica rama remota main. Codigo del sitio en 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README actualizado en 6716526762afefa1eabb66f823d3eaef256487ef, solo documentacion. El estado actual de main esta en la nota de autoridad ~07:50 del documento 17.
+- A esa hora: unica rama remota main. Codigo del sitio en 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README actualizado en 6716526762afefa1eabb66f823d3eaef256487ef, solo documentacion. El estado actual de main esta en la nota de autoridad ~08:05 del documento 17.
 - Tags remotos: 0
-- Despliegue Railway a esa hora: proyecto Gadgetselection_Project, entorno production, servicio GadgetSelection, SUCCESS sobre 6716526 a las 04:54 Europe/Madrid. El SUCCESS de 1093bc8 a las 04:42 habia quedado reemplazado. El despliegue actual esta en la nota de autoridad ~07:50 del documento 17.
+- Despliegue Railway a esa hora: proyecto Gadgetselection_Project, entorno production, servicio GadgetSelection, SUCCESS sobre 6716526 a las 04:54 Europe/Madrid. El SUCCESS de 1093bc8 a las 04:42 habia quedado reemplazado. El despliegue actual esta en la nota de autoridad ~08:05 del documento 17.
 - Sitemap: https://gadgetselection.com/sitemap.xml (51 URL, las mismas que main, con lastmod 2026-12-03)
 - El recuento de «5 mundos / 231 gadgets» corresponde a esta instantanea. En vivo el catalogo incluye ademas ia-robotica, /hogar-activo, /robotica-util y /drones-y-makers.
 - La ruta C:\Users\lucas\Desktop\PROYECTOS\GadgetSelection-clean es un directorio de trabajo de 2026, no la autoridad del repositorio.
-- A las 04:51 Europe/Madrid se creo C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip (solo lectura, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 3702 entradas). Ese zip se elimino sobre las 07:16, con autorizacion explicita. El estado actual de Backups esta en la nota de autoridad ~07:50 del documento 17.
+- A las 04:51 Europe/Madrid se creo C:\Users\lucas\Desktop\GadgetSelection\Backups\gold-freeze-2026-12-03.zip (solo lectura, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 3702 entradas). Ese zip se elimino sobre las 07:16, con autorizacion explicita. El estado actual de Backups esta en la nota de autoridad ~08:05 del documento 17.
 
 ============================================================
 NOTA DE ESTADO 2026-12-03 ~05:50 (Europe/Madrid)
@@ -55,7 +55,7 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 NOTA DE ESTADO 2026-12-03 ~07:20 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de ~05:56. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~07:50 del documento 17. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anadio esta nota, y ese commit solo cambio README.md y docs/.
+Adenda posterior a la nota de ~05:56. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~08:05 del documento 17. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anadio esta nota, y ese commit solo cambio README.md y docs/.
 
 - Despliegue: Railway, proyecto Gadgetselection_Project (32086e73-04db-4405-b42b-7d830ab10678), entorno production (fa2ab360-2624-4aef-850b-63d713f38b97), servicio GadgetSelection (f341e876-4433-4a33-b555-e393ef51520f). Ultimo despliegue verificado antes de este commit: 9cb0dc64-86c6-4c57-87fc-5001feb48cdf, SUCCESS, commit a458a1f45947a17a2ef25c4c787e4065505055fb, creado 2026-12-03 06:53 Madrid. Los despliegues de 970cec5 y c0ec070 figuran como REMOVED, reemplazados por este.
 - Seguridad: desde a458a1f router.php solo sirve public/, /favicon.ico, /sitemap.xml y /robots.txt. Los archivos de codigo, datos y docs devuelven 404 en vivo (detalle en docs/operations/17). SHA256 de router.php: 46411C2810717D9E1D2B83494940C68C702B08B728621ACBF21135BB47ED2F5F.
@@ -68,24 +68,23 @@ Adenda posterior a la nota de ~05:56. El cuerpo historico no se reescribe. Esta 
 NOTA DE ESTADO 2026-12-03 ~07:22 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~07:50 del documento 17.
+Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~08:05 del documento 17.
 
-- Las copias de preview en Backups se eliminaron sobre las 07:14 y gold-freeze-2026-12-03.zip sobre las 07:16, con autorizacion explicita. C:\Users\lucas\Desktop\GadgetSelection\Backups queda vacia. El gold freeze queda pendiente de regenerar. No se ha generado un zip nuevo.
-- El despliegue Railway vigente justo antes del commit e0656ac era 1145d6dd-da85-492c-9f2e-db40a9a32c7a, entonces SUCCESS, commit 5e61785, creado a las 07:14 Madrid. Ya no es el despliegue actual (ver nota de autoridad ~07:50 del documento 17: a6687f2d, SUCCESS, sobre e0656ac). Unico servicio: GadgetSelection, Online. El resto Postgres-85045d7c se elimino sobre las 07:09.
+- Las copias de preview en Backups se eliminaron sobre las 07:14 y gold-freeze-2026-12-03.zip sobre las 07:16, con autorizacion explicita. A esa hora C:\Users\lucas\Desktop\GadgetSelection\Backups quedaba vacia. A esa hora el gold freeze quedaba pendiente de regenerar. A esa hora no se habia generado un zip nuevo.
+- El despliegue Railway vigente justo antes del commit e0656ac era 1145d6dd-da85-492c-9f2e-db40a9a32c7a, entonces SUCCESS, commit 5e61785, creado a las 07:14 Madrid. Ya no era el despliegue activo. La nota de autoridad ~07:50 del documento 17 consigno entonces a6687f2d, SUCCESS, sobre e0656ac. El estado actual esta en la nota ~08:05 del documento 17. Unico servicio: GadgetSelection, Online. El resto Postgres-85045d7c se elimino sobre las 07:09.
 - Git local: solo main, 0 tags. GitHub: main, 0 tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head. Codigo del sitio: a458a1f. .gitignore cubre /labs/, /preview/ y /Backups/.
 
 ============================================================
-NOTA DE AUTORIDAD 2026-12-03 ~07:50 (Europe/Madrid)
+NOTA DE AUTORIDAD 2026-12-03 ~08:05 (Europe/Madrid)
 ============================================================
 
-Este documento es el plan de produccion historico de mayo de 2026. El cuerpo desde OBJETIVO no se reescribe. El estado operativo actual no se duplica aqui: esta en la nota de autoridad ~07:50 de docs/operations/17-ESTADO-ACTUAL-GADGETSELECTION-2026-05-08.md. Hechos que este archivo llego a presentar como actuales y que quedan sustituidos:
+Este documento es el plan de produccion historico de mayo de 2026. El cuerpo desde OBJETIVO no se reescribe. El estado operativo actual no se duplica aqui: esta en la nota de autoridad ~08:05 de docs/operations/17-ESTADO-ACTUAL-GADGETSELECTION-2026-05-08.md. La nota ~07:50 de este archivo registro a las 07:47 HEAD e0656ac, Backups vacia, gold freeze pendiente y despliegue a6687f2d SUCCESS sobre e0656ac. Eso ya no es el estado actual. Hechos verificados hacia las 08:05, inmediatamente antes de este commit de alineacion:
 
-- HEAD y origin/main: e0656acfa1d7604a4bb9c1e0bb6d61d63825a0d3. Codigo del sitio: a458a1f. Local: solo main, 0 tags. GitHub: 1 Branch, 0 Tags, y las refs ocultas de los pull request 1 y 2; no se afirma que GitHub tenga solo main.
+- Commit de estabilizacion 28f6f8ec80814acddcd568fbed79a682e6e4b479 (28f6f8e). Justo antes de este commit de alineacion, HEAD, origin/main y GitHub coincidian en 28f6f8e y el arbol de trabajo estaba limpio. Este commit de alineacion mueve main; no se afirma que main siga en 28f6f8e despues de el. Codigo del sitio: a458a1f. Local: solo main, 0 tags. GitHub: 1 Branch, 0 Tags, y las refs ocultas de los pull request 1 y 2; no se afirma que GitHub tenga solo main.
 - Unico entorno de GitHub: Gadgetselection_Project / production.
-- Pagina del repo: Deployments 12. Observacion 07:41: la API publica seguia devolviendo 94 registros; no se afirma que la API devuelva 12.
-- Railway: despliegue a6687f2d, SUCCESS, sobre e0656ac, 07:23 Madrid. El sitio responde HTTP 200.
-- C:\Users\lucas\Desktop\GadgetSelection\Backups esta vacia. El zip gold-freeze-2026-12-03.zip se elimino sobre las 07:16. El gold freeze nuevo queda pendiente; no se ha generado.
-- Estas ediciones no estan en ningun commit.
+- Pagina del repo: observacion de las 07:41, Deployments 12. Observacion de esa hora: la API publica seguia devolviendo 94 registros; no se afirma que la API devuelva 12. No se ha vuelto a contar despues del push de 28f6f8e.
+- Railway, comprobado hacia las 08:01: despliegue d4251d83, SUCCESS, sobre 28f6f8e, creado a las 07:59 Madrid. El despliegue anterior a6687f2d figura como REMOVED. Este commit, al subirse a main, crea un despliegue nuevo; no se afirma que d4251d83 siga siendo el activo despues de ese push. El sitio responde HTTP 200.
+- C:\Users\lucas\Desktop\GadgetSelection\Backups no esta vacia. Contiene gold-freeze-2026-12-03.zip (295766810 bytes, 3643 entradas, creado a las 07:58:14 Europe/Madrid). El gold freeze no esta pendiente. El zip no esta en el repositorio.
 
 
 ============================================================

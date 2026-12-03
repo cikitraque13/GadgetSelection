@@ -10,7 +10,7 @@ NOTA DE ESTADO 2026-12-03 (Europe/Madrid)
 Este documento es una instantanea del 2026-05-11. Se conserva como historico. El cuerpo no se reescribe.
 
 Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean
-Estado a esa hora (ya no vigente): codigo del sitio 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README en main 6716526762afefa1eabb66f823d3eaef256487ef. Railway production SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. El estado actual esta en la nota de autoridad ~07:50 de docs/operations/17 y en la de este archivo.
+Estado a esa hora (ya no vigente): codigo del sitio 1093bc8d6e9d1b633325d91a7a90d1f3392e7ac7. README en main 6716526762afefa1eabb66f823d3eaef256487ef. Railway production SUCCESS sobre 6716526 el 2026-12-03 a las 04:54 Europe/Madrid. El estado actual esta en la nota de autoridad ~08:05 de docs/operations/17 y en la de este archivo.
 
 No hay backend separado ni frontend compilado. Es una sola aplicacion PHP. Entrada: router.php y index.php. Arranque: php -S ... router.php (railway.json y composer.json). No existen package.json, src/, api/, backend/ ni frontend/. No se crean esas carpetas vacias.
 
@@ -29,7 +29,7 @@ No estan en main las carpetas assets-source ni scripts que lista la raiz esperad
 
 En ese momento, sin seguimiento en git y presentes en la carpeta local: labs/, preview/ y public/assets/favicons/favicon.ico. labs/ y preview/ se eliminaron del disco sobre las 05:56, con autorizacion explicita. Ya no estan en disco.
 
-Los backups no van dentro del repositorio. La carpeta de backups es C:\Users\lucas\Desktop\GadgetSelection\Backups (un nivel por encima de GadgetSelection-clean). A las 04:51 se creo gold-freeze-2026-12-03.zip en esa carpeta (solo lectura, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 3702 entradas). Ese zip se elimino sobre las 07:16. El estado actual de Backups esta en la nota de autoridad ~07:50.
+Los backups no van dentro del repositorio. La carpeta de backups es C:\Users\lucas\Desktop\GadgetSelection\Backups (un nivel por encima de GadgetSelection-clean). A las 04:51 se creo gold-freeze-2026-12-03.zip en esa carpeta (solo lectura, SHA256 8e91aa02609f448a8dd279a23484982947daa3add33e5e832163d85313008934, 3702 entradas). Ese zip se elimino sobre las 07:16. El estado actual de Backups esta en la nota de autoridad ~08:05.
 
 La URL canonica del sitio es https://gadgetselection.com/.
 
@@ -66,7 +66,7 @@ Adenda posterior al commit 3a85cc2. El cuerpo historico no se reescribe.
 NOTA DE ESTADO 2026-12-03 ~07:20 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de ~05:56. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~07:50. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anadio esta nota, y ese commit solo cambio README.md y docs/.
+Adenda posterior a la nota de ~05:56. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces; el estado actual lo gobierna la nota de autoridad ~08:05. Todo lo que sigue se comprobo el 2026-12-03 antes del commit que anadio esta nota, y ese commit solo cambio README.md y docs/.
 
 Estructura real de main tras los cambios de hoy (verificada con git ls-files y el disco; 680 archivos en git, 0 sin seguimiento, 0 ignorados):
 
@@ -82,26 +82,26 @@ Estructura real de main tras los cambios de hoy (verificada con git ls-files y e
 NOTA DE ESTADO 2026-12-03 ~07:22 (Europe/Madrid)
 ============================================================
 
-Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces (Backups ya vacia; sin labs/ ni preview/ en el repo); el estado actual lo gobierna la nota de autoridad ~07:50.
+Adenda posterior a la nota de ~07:20 y al commit 5e61785. El cuerpo historico no se reescribe. Esta nota registro el estado de entonces (Backups ya vacia; sin labs/ ni preview/ en el repo); el estado actual lo gobierna la nota de autoridad ~08:05 del documento 17.
 
-- Estructura verificada de GadgetSelection-clean: raiz con .gitignore, README.md, composer.json, index.php, railway.json, robots.txt, router.php, sitemap.xml, start-server.ps1, stop-server.ps1. Carpetas: app, config, data, docs, public, storage, templates. No hay Backups/, labs/ ni preview/ dentro del repositorio. La carpeta Backups esta un nivel por encima, C:\Users\lucas\Desktop\GadgetSelection\Backups, y esta vacia.
-- Backups ya no contiene gold-freeze-2026-12-03.zip ni las copias de preview. Esos archivos se eliminaron el 2026-12-03 sobre las 07:14 y las 07:16 con autorizacion explicita. El gold freeze queda pendiente de regenerar. No se ha generado un zip nuevo.
+- Estructura verificada de GadgetSelection-clean: raiz con .gitignore, README.md, composer.json, index.php, railway.json, robots.txt, router.php, sitemap.xml, start-server.ps1, stop-server.ps1. Carpetas: app, config, data, docs, public, storage, templates. No hay Backups/, labs/ ni preview/ dentro del repositorio. La carpeta Backups esta un nivel por encima, C:\Users\lucas\Desktop\GadgetSelection\Backups. A esa hora estaba vacia.
+- A esa hora Backups ya no contenia gold-freeze-2026-12-03.zip ni las copias de preview. Esos archivos se eliminaron el 2026-12-03 sobre las 07:14 y las 07:16 con autorizacion explicita. A esa hora el gold freeze quedaba pendiente de regenerar. A esa hora no se habia generado un zip nuevo.
 - .gitignore incluye /labs/, /preview/ y /Backups/, ademas de storage/* con excepcion de storage/.gitkeep.
 - No se ha tocado router.php ni index.php. No se ha borrado ningun archivo del repositorio: no habia residuos sueltos.
 - Git local: solo main, 0 tags. GitHub: rama main, 0 tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head, que GitHub no deja borrar.
 
 
 ============================================================
-NOTA DE AUTORIDAD 2026-12-03 ~07:50 (Europe/Madrid)
+NOTA DE AUTORIDAD 2026-12-03 ~08:05 (Europe/Madrid)
 ============================================================
 
-El estado operativo actual (git, entornos de GitHub, Railway, backups, web) esta en la nota de autoridad ~07:50 de docs/operations/17-ESTADO-ACTUAL-GADGETSELECTION-2026-05-08.md. Esta nota solo fija los hechos de estructura que este documento llego a presentar como actuales y que ya no lo son. El cuerpo de mayo no se reescribe. Estas ediciones no estan en ningun commit.
+El estado operativo actual (git, entornos de GitHub, Railway, backups, web) esta en la nota de autoridad ~08:05 de docs/operations/17-ESTADO-ACTUAL-GADGETSELECTION-2026-05-08.md. Esta nota fija los hechos de estructura. El cuerpo de mayo no se reescribe. La nota ~07:50 de este archivo registro a las 07:47 HEAD e0656ac, Backups vacia, gold freeze pendiente y despliegue a6687f2d SUCCESS sobre e0656ac. Eso ya no es el estado actual.
 
-- Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean. No hay labs/ ni preview/ ni Backups/ dentro del repositorio.
-- HEAD y origin/main: e0656acfa1d7604a4bb9c1e0bb6d61d63825a0d3. Codigo del sitio: a458a1f. Local: solo main, 0 tags. GitHub: 1 Branch, 0 Tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head; no se afirma que GitHub tenga solo main.
+- Carpeta local activa: C:\Users\lucas\Desktop\GadgetSelection\GadgetSelection-clean. No hay labs/ ni preview/ ni Backups/ dentro del repositorio. La carpeta Backups esta un nivel por encima.
+- Commit de estabilizacion 28f6f8ec80814acddcd568fbed79a682e6e4b479 (28f6f8e). Justo antes de este commit de alineacion, HEAD, origin/main y GitHub coincidian en 28f6f8e y el arbol de trabajo estaba limpio. Este commit de alineacion mueve main; no se afirma que main siga en 28f6f8e despues de el. Codigo del sitio: a458a1f. Local: solo main, 0 tags. GitHub: 1 Branch, 0 Tags, y las refs ocultas refs/pull/1/head y refs/pull/2/head; no se afirma que GitHub tenga solo main.
 - Unico entorno de GitHub: Gadgetselection_Project / production.
-- C:\Users\lucas\Desktop\GadgetSelection\Backups esta vacia. El zip gold-freeze-2026-12-03.zip se elimino sobre las 07:16. El gold freeze nuevo queda pendiente; no se ha generado.
-- Railway: despliegue a6687f2d, SUCCESS, sobre e0656ac, 07:23 Madrid. El sitio responde HTTP 200.
+- C:\Users\lucas\Desktop\GadgetSelection\Backups no esta vacia. Contiene gold-freeze-2026-12-03.zip (295766810 bytes, 3643 entradas, creado a las 07:58:14 Europe/Madrid). El gold freeze no esta pendiente. El zip no esta en el repositorio. El zip anterior se elimino sobre las 07:16.
+- Railway, comprobado hacia las 08:01: despliegue d4251d83, SUCCESS, sobre 28f6f8e, creado a las 07:59 Madrid. El despliegue anterior a6687f2d figura como REMOVED. Este commit, al subirse a main, crea un despliegue nuevo; no se afirma que d4251d83 siga siendo el activo despues de ese push. El sitio responde HTTP 200.
 - La raiz actual coincide con la lista verificada en la nota de ~07:22: no hay favicon.ico en la raiz ni public/favicon.ico; favicon.ico esta en public/assets/favicons/.
 
 
