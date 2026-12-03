@@ -22,5 +22,13 @@
                 "title":  "Pistolas de masaje | GadgetSelection",
                 "description":  "Pistolas de masaje para descarga muscular, calentamiento y recuperación general."
             },
+    "body_links":  [
+                       "Para frío o calor después del esfuerzo, mira ",
+                       {
+                           "href":  "/entrenamiento-recuperacion/frio-calor-recuperacion",
+                           "text":  "frío y calor para la recuperación"
+                       },
+                       "."
+                   ],
     "status":  "draft"
 }

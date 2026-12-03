@@ -95,6 +95,16 @@
     text-decoration: underline;
 }
 
+.need-related {
+    margin: 18px 0 0;
+}
+
+.need-related a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+
 .need-hero__actions {
     display: flex;
     flex-wrap: wrap;

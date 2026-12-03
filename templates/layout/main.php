@@ -16,7 +16,9 @@ $content = ob_get_clean();
 
 <title><?= htmlspecialchars((string)($seo['title'] ?? 'GadgetSelection'), ENT_QUOTES, 'UTF-8') ?></title>
 <meta name="description" content="<?= htmlspecialchars((string)($seo['description'] ?? ''), ENT_QUOTES, 'UTF-8') ?>">
-<link rel="canonical" href="<?= htmlspecialchars((string)($seo['canonical'] ?? 'https://gadgetselection.com/'), ENT_QUOTES, 'UTF-8') ?>">
+<?php if (($seo['canonical'] ?? null) !== null): ?>
+<link rel="canonical" href="<?= htmlspecialchars((string)$seo['canonical'], ENT_QUOTES, 'UTF-8') ?>">
+<?php endif; ?>
 <meta name="robots" content="<?= htmlspecialchars((string)($seo['robots'] ?? 'index,follow'), ENT_QUOTES, 'UTF-8') ?>">
     <!-- GadgetSelection favicon -->
     <link rel="icon" href="/favicon.ico" sizes="any">

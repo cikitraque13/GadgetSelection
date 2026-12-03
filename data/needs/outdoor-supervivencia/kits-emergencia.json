@@ -22,5 +22,13 @@
                 "title":  "Kits de emergencia | GadgetSelection",
                 "description":  "Elementos compactos para preparación básica: luz, abrigo, señalización, protección y organización."
             },
+    "body_links":  [
+                       "Para lluvia, frío o viento, mira ",
+                       {
+                           "href":  "/outdoor-supervivencia/proteccion-clima",
+                           "text":  "protección para el clima"
+                       },
+                       "."
+                   ],
     "status":  "draft"
 }

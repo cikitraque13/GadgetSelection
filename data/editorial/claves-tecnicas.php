@@ -3,7 +3,7 @@
 return [
     'hero' => [
         'eyebrow' => 'Criterio tecnico sin humo',
-        'title' => 'Claves tecnicas',
+        'title' => 'Claves técnicas',
         'lead' => 'La ficha tecnica solo importa si ayuda a decidir mejor.',
         'support' => 'Filtramos los datos que afectan al uso real: compatibilidad, autonomia, potencia, tamano, materiales y limites practicos.',
         'tags' => [

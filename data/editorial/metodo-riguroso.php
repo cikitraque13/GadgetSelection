@@ -3,7 +3,7 @@
 return [
     'hero' => [
         'eyebrow' => 'Seleccion con metodo',
-        'title' => 'Metodo riguroso',
+        'title' => 'Método riguroso',
         'lead' => 'Analizamos, comparamos y descartamos antes de recomendar.',
         'support' => 'No mostramos mas opciones. Filtramos mejor para acercarte a decisiones con mas sentido y menos friccion.',
         'tags' => [

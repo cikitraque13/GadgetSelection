@@ -2,7 +2,7 @@
     <div class="legal-shell">
         <header class="legal-hero legal-hero--compact">
             <p class="legal-kicker">Privacidad</p>
-            <h1>Politica de privacidad</h1>
+            <h1>Política de privacidad</h1>
             <p class="legal-lead">Datos personales, contacto, newsletter futura y derechos del usuario.</p>
         </header>
 

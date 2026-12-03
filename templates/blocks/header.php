@@ -88,9 +88,9 @@
             </button>
 
             <div class="menu-panel" aria-label="Menu editorial" data-ga-nav-scope data-ga-nav-area="header" data-ga-nav-group="editorial_menu" data-ga-nav-destination-type="editorial">
-                <a href="/metodo-riguroso">Metodo riguroso</a>
+                <a href="/metodo-riguroso">Método riguroso</a>
                 <a href="/fallos-reales">Fallos reales</a>
-                <a href="/claves-tecnicas">Claves tecnicas</a>
+                <a href="/claves-tecnicas">Claves técnicas</a>
             </div>
         </div>
     </div>

@@ -2,7 +2,7 @@
     <div class="legal-shell">
         <header class="legal-hero legal-hero--compact">
             <p class="legal-kicker">Afiliacion</p>
-            <h1>Afiliacion Amazon</h1>
+            <h1>Afiliación Amazon</h1>
             <p class="legal-lead">Transparencia sobre enlaces de afiliado, comisiones y criterio editorial.</p>
         </header>
 

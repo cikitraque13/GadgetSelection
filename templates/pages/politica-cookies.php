@@ -2,7 +2,7 @@
     <div class="legal-shell">
         <header class="legal-hero legal-hero--compact">
             <p class="legal-kicker">Cookies</p>
-            <h1>Politica de cookies</h1>
+            <h1>Política de cookies</h1>
             <p class="legal-lead">Cookies tecnicas, terceros y consentimiento antes de medicion no esencial.</p>
         </header>
 
