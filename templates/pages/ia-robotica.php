@@ -1,6 +1,6 @@
 <section class="landing-scenario is-neutral" data-ga-world-view data-world-id="ia-robotica">
     <div class="container">
-        <h1 class="sr-only">IA y Rob?tica</h1>
+        <h1 class="sr-only">IA y Robótica</h1>
         <section class="landing-hero ia-robotica-hero" aria-label="IA y Robótica">
             <img class="ia-robotica-hero__image" src="/public/assets/images/ia-robotica/hero-indice.jpg" alt="IA y Robótica: tecnología inteligente para la vida diaria" fetchpriority="high">
         </section>

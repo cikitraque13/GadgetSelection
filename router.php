@@ -17,6 +17,8 @@ function sendStaticFile(string $file): void
     $mimeTypes = [
         'css'  => 'text/css; charset=UTF-8',
         'js'   => 'application/javascript; charset=UTF-8',
+        'txt'  => 'text/plain; charset=UTF-8',
+        'xml'  => 'application/xml; charset=UTF-8',
         'png'  => 'image/png',
         'jpg'  => 'image/jpeg',
         'jpeg' => 'image/jpeg',

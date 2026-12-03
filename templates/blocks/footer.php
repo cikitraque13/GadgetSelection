@@ -104,7 +104,7 @@
                 <a href="/aviso-legal">Aviso legal</a>
                 <a href="/politica-privacidad">Privacidad</a>
                 <a href="/politica-cookies">Cookies</a>
-                <a href="/afiliacion-amazon">Afiliacion Amazon</a>
+                <a href="/afiliacion-amazon">Afiliación Amazon</a>
             </nav>
         </div>
 

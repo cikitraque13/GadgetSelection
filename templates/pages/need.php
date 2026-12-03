@@ -38,6 +38,28 @@ if (!function_exists('h')) {
             <p class="eyebrow"><?php echo h($worldTitle); ?></p>
             <h1><?php echo h($needTitle); ?></h1>
             <p><?php echo h($needDescription); ?></p>
+            <?php
+            $bodyLinks = $need['body_links'] ?? [];
+            if (is_array($bodyLinks) && $bodyLinks !== []) {
+                echo '<p class="need-related">';
+                foreach ($bodyLinks as $segment) {
+                    if (is_string($segment)) {
+                        echo h($segment);
+                        continue;
+                    }
+                    if (!is_array($segment)) {
+                        continue;
+                    }
+                    $href = (string)($segment['href'] ?? '');
+                    $text = (string)($segment['text'] ?? '');
+                    $isInternal = $href !== '' && str_starts_with($href, '/') && !str_starts_with($href, '//');
+                    if ($isInternal && $text !== '') {
+                        echo '<a href="' . h($href) . '">' . h($text) . '</a>';
+                    }
+                }
+                echo '</p>';
+            }
+            ?>
 
             <div class="need-hero__actions">
                 <a href="#gadgets" class="need-primary-link" data-ga-nav data-ga-nav-area="need" data-ga-nav-group="need_hero" data-ga-nav-item="gadgets" data-ga-nav-destination-type="section" data-ga-nav-destination-id="gadgets">Ver gadgets recomendados</a>

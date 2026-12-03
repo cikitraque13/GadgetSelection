@@ -39,50 +39,50 @@ class View
         } else {
             $staticSeo = [
                 'pages/ia-robotica' => [
-                    'title' => 'IA y Rob?tica | GadgetSelection',
-                    'description' => 'Robots, hogar inteligente, drones y tecnolog?a ?til para convivir, crear y automatizar con m?s criterio.',
+                    'title' => 'IA y Robótica | GadgetSelection',
+                    'description' => 'Robots, hogar inteligente, drones y tecnología útil para convivir, crear y automatizar con más criterio.',
                 ],
                 'pages/hogar-activo' => [
-                    'title' => 'Hogar inteligente | IA y Rob?tica | GadgetSelection',
+                    'title' => 'Hogar inteligente | IA y Robótica | GadgetSelection',
                     'description' => 'Robots y sistemas inteligentes para limpiar, mantener y automatizar tareas del hogar y el exterior.',
                 ],
                 'pages/robotica-util' => [
-                    'title' => 'Rob?tica ?til | IA y Rob?tica | GadgetSelection',
-                    'description' => 'Robots, realidad extendida e impresi?n 3D para asistir, aprender, interactuar y acercar tecnolog?a inteligente a la vida diaria.',
+                    'title' => 'Robótica útil | IA y Robótica | GadgetSelection',
+                    'description' => 'Robots, realidad extendida e impresión 3D para asistir, aprender, interactuar y acercar tecnología inteligente a la vida diaria.',
                 ],
                 'pages/drones-y-makers' => [
-                    'title' => 'Drones y makers | IA y Rob?tica | GadgetSelection',
-                    'description' => 'Drones, rob?tica, impresi?n 3D y herramientas para explorar, crear y experimentar con tecnolog?a.',
+                    'title' => 'Drones y makers | IA y Robótica | GadgetSelection',
+                    'description' => 'Drones, robótica, impresión 3D y herramientas para explorar, crear y experimentar con tecnología.',
                 ],
                 'pages/metodo-riguroso' => [
-                    'title' => 'M?todo riguroso | GadgetSelection',
-                    'description' => 'C?mo GadgetSelection analiza, compara y descarta opciones antes de recomendar gadgets para necesidades reales.',
+                    'title' => 'Método riguroso | GadgetSelection',
+                    'description' => 'Cómo GadgetSelection analiza, compara y descarta opciones antes de recomendar gadgets para necesidades reales.',
                 ],
                 'pages/fallos-reales' => [
                     'title' => 'Fallos reales al elegir gadgets | GadgetSelection',
-                    'description' => 'Errores habituales al comprar gadgets: promesas exageradas, categor?as mezcladas, duplicados y decisiones sin contexto.',
+                    'description' => 'Errores habituales al comprar gadgets: promesas exageradas, categorías mezcladas, duplicados y decisiones sin contexto.',
                 ],
                 'pages/claves-tecnicas' => [
-                    'title' => 'Claves t?cnicas para elegir gadgets | GadgetSelection',
-                    'description' => 'Compatibilidad, autonom?a, potencia, tama?o, materiales y otros datos t?cnicos que realmente ayudan a decidir mejor.',
+                    'title' => 'Claves técnicas para elegir gadgets | GadgetSelection',
+                    'description' => 'Compatibilidad, autonomía, potencia, tamaño, materiales y otros datos técnicos que realmente ayudan a decidir mejor.',
                 ],
                 'pages/aviso-legal' => [
                     'title' => 'Aviso legal | GadgetSelection',
-                    'description' => 'Informaci?n del responsable de GadgetSelection, finalidad del sitio, condiciones de uso y responsabilidad.',
+                    'description' => 'Información del responsable de GadgetSelection, finalidad del sitio, condiciones de uso y responsabilidad.',
                     'robots' => 'noindex,follow',
                 ],
                 'pages/politica-privacidad' => [
-                    'title' => 'Pol?tica de privacidad | GadgetSelection',
-                    'description' => 'Informaci?n sobre tratamiento de datos personales, contacto, derechos del usuario y privacidad en GadgetSelection.',
+                    'title' => 'Política de privacidad | GadgetSelection',
+                    'description' => 'Información sobre tratamiento de datos personales, contacto, derechos del usuario y privacidad en GadgetSelection.',
                     'robots' => 'noindex,follow',
                 ],
                 'pages/politica-cookies' => [
-                    'title' => 'Pol?tica de cookies | GadgetSelection',
-                    'description' => 'Informaci?n sobre cookies t?cnicas, terceros, medici?n y gesti?n del consentimiento en GadgetSelection.',
+                    'title' => 'Política de cookies | GadgetSelection',
+                    'description' => 'Información sobre cookies técnicas, terceros, medición y gestión del consentimiento en GadgetSelection.',
                     'robots' => 'noindex,follow',
                 ],
                 'pages/afiliacion-amazon' => [
-                    'title' => 'Afiliaci?n Amazon | GadgetSelection',
+                    'title' => 'Afiliación Amazon | GadgetSelection',
                     'description' => 'Transparencia sobre enlaces de afiliado, posibles comisiones y criterio editorial de GadgetSelection.',
                     'robots' => 'noindex,follow',
                 ],
@@ -103,6 +103,11 @@ class View
         $requestPath = $requestPath === '' ? '/' : $requestPath;
 
         $canonical = 'https://gadgetselection.com' . ($requestPath === '/' ? '/' : $requestPath);
+
+        if ($view === 'pages/404') {
+            $robots = 'noindex,follow';
+            $canonical = null;
+        }
 
         return [
             'title' => $title,
