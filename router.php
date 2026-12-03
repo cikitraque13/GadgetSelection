@@ -40,23 +40,48 @@ if ($uri === '/favicon.ico') {
     sendStaticFile($root . '/public/assets/favicons/favicon.ico');
 }
 
+function sendIfInsidePublic(string $root, string $file): void
+{
+    $public = realpath($root . DIRECTORY_SEPARATOR . 'public');
+    $real = realpath($file);
+    if ($public === false || $real === false || !is_file($real)) {
+        http_response_code(404);
+        echo '404 static miss';
+        exit;
+    }
+
+    $publicN = rtrim(str_replace('\\', '/', $public), '/');
+    $realN = str_replace('\\', '/', $real);
+    if ($realN !== $publicN && !str_starts_with($realN, $publicN . '/')) {
+        http_response_code(404);
+        echo '404 static miss';
+        exit;
+    }
+
+    $extension = strtolower(pathinfo($real, PATHINFO_EXTENSION));
+    if (in_array($extension, ['php', 'phtml', 'phar'], true)) {
+        http_response_code(404);
+        echo '404 static miss';
+        exit;
+    }
+
+    sendStaticFile($real);
+}
+
 if (str_starts_with($uri, '/assets/')) {
     $assetPath = $root . '/public' . $uri;
     error_log("ASSET MAP: {$uri} -> {$assetPath}");
-    sendStaticFile($assetPath);
+    sendIfInsidePublic($root, $assetPath);
 }
 
 if (str_starts_with($uri, '/public/')) {
     $publicPath = $root . $uri;
     error_log("PUBLIC MAP: {$uri} -> {$publicPath}");
-    sendStaticFile($publicPath);
+    sendIfInsidePublic($root, $publicPath);
 }
 
-$physicalPath = $root . $uri;
-
-if ($uri !== '/' && is_file($physicalPath)) {
-    error_log("PHYSICAL FILE: {$uri} -> {$physicalPath}");
-    sendStaticFile($physicalPath);
+if ($uri === '/sitemap.xml' || $uri === '/robots.txt') {
+    sendStaticFile($root . $uri);
 }
 
 require $root . '/index.php';
