@@ -1,5 +1,9 @@
 ﻿# GadgetSelection
 
+Gadgetselection es una web que organiza 252 gadgets en seis mundos pensados para necesidades reales: dolor y ergonomía, outdoor y supervivencia, viaje y tecnología, entrenamiento y recuperación, energía y autonomía e inteligencia artificial y robótica. Cada gadget tiene su ficha con reseña, comparativa y enlace directo de compra a Amazon.
+
+Nuestro lema es analizar, clasificar, comparar y brindar las mejores soluciones dentro del ecosistema de Amazon.
+
 Selección de gadgets por necesidades reales.
 
 Sitio en producción: [https://gadgetselection.com/](https://gadgetselection.com/)
