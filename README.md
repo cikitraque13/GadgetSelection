@@ -26,6 +26,25 @@ Aplicación PHP que organiza el catálogo por mundos (`/{world}`) y necesidades 
 
 No hay flujos de GitHub Actions en este repositorio. No se incluye badge de CI.
 
+## Estado 2026-12-04 (Europe/Madrid)
+
+Añadido con autorización escrita de Lucas. Esta sección no reescribe la del 2026-12-03. Son lecturas distintas. No se suman. No se mezclan con Bestya Games.
+
+| Dato | Valor |
+| --- | --- |
+| `main` antes de este cambio | `9af2c4fa9bcf566840352911ee26aebbe9104319` (`9af2c4f`), commit de documentación del 2026-12-03 08:10. Local y `origin/main` coincidían en ese commit. El código del sitio sigue siendo `a458a1f`. Este cambio toca solo `README.md`. Su hash no se escribe aquí porque no existe hasta después de crearlo. |
+| Commits del 2026-12-03 | Quince, hora de Madrid, según `git log` leído el 2026-12-04 hacia las 06:00. No hay commits de Gadget Selection el 2026-12-04 hasta esta lectura. `03:31` `140fea0`; `03:32` `7c4c684`; `04:38` `41cdc35`; `04:41` `1093bc8`; `04:53` `6716526`; `04:57` `7a5c3c3`; `05:51` `3a85cc2`; `05:57` `300e5bf`; `06:13` `970cec5`; `06:19` `c0ec070`; `06:52` `a458a1f`; `07:14` `5e61785`; `07:22` `e0656ac`; `07:59` `28f6f8e`; `08:10` `9af2c4f`. |
+| Search Console, informe Páginas | Propiedad `sc-domain:gadgetselection.com`. Interfaz, solo lectura, 2026-12-04 05:53, filtro Todas las páginas conocidas. Indexadas **34**. Sin indexar **21**. Última actualización **30/11/26**. El 21 es sin indexar, no indexadas. Este informe no recoge todavía el rastreo de la madrugada del 4-12. |
+| Search Console, inspección URL a URL | API de solo lectura, 2026-12-04 05:44–05:45. De las nueve URL solicitadas el 4-12 hacia las 05:00, sin la del vegetable chopper, **6** están «Enviada e indexada», con canónica de Google igual a la propia URL: `/viaje-tecnologia/productividad-movil`, `/energia-autonomia/electricidad-12v-230v`, `/hogar-activo`, `/robotica-util`, `/dolor-ergonomia`, `/entrenamiento-recuperacion/compresion-muscular`. Siguen sin indexar **3**: `/politica-privacidad` y `/afiliacion-amazon` (excluida por noindex) y `http://gadgetselection.com/` (página con redirección). No se afirma que el informe Páginas haya pasado de 34 a 40. |
+| Canónicas | Tras el rastreo de la madrugada del 4-12, Google elige la propia URL de `/dolor-ergonomia` y de `/entrenamiento-recuperacion/compresion-muscular`. Ya no elige `bharatmatka.com` ni `kenerateai.com`. El expediente quedó archivado. No se envió reconsideración. |
+| Sitemap | [https://gadgetselection.com/sitemap.xml](https://gadgetselection.com/sitemap.xml) leído en vivo el 2026-12-04 hacia las 05:45. HTTP 200. **51** URL únicas. `lastmod` 2026-12-03. SHA256 `32fc6da1ff72c021c51d9d029b5e74e30d0e5180e2fc7069358e53b032dae5ff`. No se regeneró, no se subió y no se volvió a enviar a Search Console el 4-12. |
+| Rutina | «Reintento indexación Gadget Selection + canonicals», recreada el 2026-12-04 hacia las 05:51, activada. Cada hora en punto, hora de Madrid (`CRON_TZ=Europe/Madrid 0 * * * *`), timing exact. A las 06:03 todavía no constaba ninguna ejecución. No se afirma que haya solicitado ni indexado nada. No tiene ventana 4–31 de diciembre. Se borra sola cuando se hayan intentado todas las URL pendientes de este esfuerzo, con o sin confirmación. No toca la rutina de Bestya Games. |
+| URL 404 | **No están saneadas.** No se editó código, no se creó redirección, no se restauró contenido y no se usó la herramienta de retirada de Search Console. La baja no está pedida. Las tres están fuera del sitemap de 51 URL, no están en `robots.txt` y no aparecen enlazadas en el HTML 404 de esas rutas. Sitio vivo: aplicación PHP en Railway, no WordPress. `index.php` lleva las rutas desconocidas a `pages/404`. |
+| | `https://gadgetselection.com/blog/4-reasons-why-a-vegetable-chopper/` — vivo HTTP 404. Search Console API 2026-12-04 05:49: «No se ha encontrado (404)», último rastreo 2026-10-29 19:00:48 Madrid. Solicitar indexación el 4-12 a las 05:14, una vez, rechazado. Google seguía mostrándola en 404 a las 05:49. |
+| | `https://gadgetselection.com/blog/kitchen-gadgets/` y `https://gadgetselection.com/5728-2/` — Search Console API 2026-12-04 05:49: «Google no reconoce esta URL». Sin rastreo. Google las anota como referencias de la del vegetable chopper. |
+| Documento 11 | `docs/system/11-REGLA-DE-DECISION-COMERCIAL-Y-CLARIDAD.md` actualizado en local el 2026-12-04 a las 06:00:04. Se añadió una nota de estado del 4-12. El encabezado y el cuerpo desde Objetivo no se reescribieron. Copia previa, fuera del repositorio: `C:\Users\lucas\Desktop\GadgetSelection\Backups\Backups_doc11_20261204\`. Ese cambio no forma parte de este cambio de README. |
+
+
 ## Requisitos
 
 - PHP >= 8.1, según `composer.json`. El sitio en vivo responde con `PHP/8.6.0`.
@@ -125,6 +144,7 @@ La URL canónica del sitio es `https://gadgetselection.com/` (apex HTTPS). El de
 - `docs/operations/17-ESTADO-ACTUAL-GADGETSELECTION-2026-05-08.md` — estado operativo vivo (nota de autoridad 2026-12-03 ~07:50). El cuerpo de mayo de 2026 se conserva como histórico en el mismo archivo.
 - `docs/operations/18-PLAN-DE-PRODUCCION-GITHUB-RAILWAY-NAMECHEAP.md` — plan de producción GitHub / Railway / Namecheap. Conservar como histórico.
 - `docs/system/` — reglas de rutas, diccionario, estructura, criterio comercial y estándar de trabajo (fechadas el 2026-05-11).
+- `docs/system/11-REGLA-DE-DECISION-COMERCIAL-Y-CLARIDAD.md` — el cuerpo sigue siendo la regla del 2026-05-11. En local, desde el 2026-12-04 06:00, lleva además una nota de estado de esa fecha. Ese cambio del documento 11 no está en este cambio de README.
 
 ## Sitemap
 
