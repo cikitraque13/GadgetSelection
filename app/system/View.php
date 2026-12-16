@@ -69,22 +69,18 @@ class View
                 'pages/aviso-legal' => [
                     'title' => 'Aviso legal | GadgetSelection',
                     'description' => 'Información del responsable de GadgetSelection, finalidad del sitio, condiciones de uso y responsabilidad.',
-                    'robots' => 'noindex,follow',
                 ],
                 'pages/politica-privacidad' => [
                     'title' => 'Política de privacidad | GadgetSelection',
                     'description' => 'Información sobre tratamiento de datos personales, contacto, derechos del usuario y privacidad en GadgetSelection.',
-                    'robots' => 'noindex,follow',
                 ],
                 'pages/politica-cookies' => [
                     'title' => 'Política de cookies | GadgetSelection',
                     'description' => 'Información sobre cookies técnicas, terceros, medición y gestión del consentimiento en GadgetSelection.',
-                    'robots' => 'noindex,follow',
                 ],
                 'pages/afiliacion-amazon' => [
                     'title' => 'Afiliación Amazon | GadgetSelection',
                     'description' => 'Transparencia sobre enlaces de afiliado, posibles comisiones y criterio editorial de GadgetSelection.',
-                    'robots' => 'noindex,follow',
                 ],
             ];
 
