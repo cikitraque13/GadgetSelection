@@ -22,5 +22,13 @@
                 "title":  "Recupera en casa | GadgetSelection",
                 "description":  "Sillones, asientos y soluciones de masaje para descargar espalda, cuello y piernas en casa con mas comodidad."
             },
+    "body_links":  [
+                       "Para frío o calor localizado después del esfuerzo, mira ",
+                       {
+                           "href":  "/entrenamiento-recuperacion/frio-calor-recuperacion",
+                           "text":  "frío y calor para la recuperación"
+                       },
+                       "."
+                   ],
     "status":  "draft"
 }
