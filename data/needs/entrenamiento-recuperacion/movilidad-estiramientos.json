@@ -22,13 +22,5 @@
                 "title":  "Movilidad y estiramientos | GadgetSelection",
                 "description":  "Gadgets simples para movilidad, flexibilidad, estiramientos y trabajo corporal."
             },
-    "body_links":  [
-                       "Para recuperar con frío o calor después de estirar o entrenar, mira ",
-                       {
-                           "href":  "/entrenamiento-recuperacion/frio-calor-recuperacion",
-                           "text":  "frío y calor para la recuperación"
-                       },
-                       "."
-                   ],
     "status":  "draft"
 }

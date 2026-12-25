@@ -1,8 +1,8 @@
 <?php
 $slides = [
     [
-        'title' => 'Dolor y ergonomia',
-        'support' => 'Alivio y correccion para reducir tension y mejorar postura.',
+        'title' => 'Dolor y ergonomía',
+        'support' => 'Alivio y corrección para reducir tensión y mejorar postura.',
         'cta' => 'Corrige',
         'image' => '/public/assets/images/carousel/dolor-ergonomia.webp',
         'image_mobile' => '/public/assets/images/carousel/dolor-ergonomia.webp',
@@ -10,22 +10,22 @@ $slides = [
     ],
     [
         'title' => 'Outdoor y supervivencia',
-        'support' => 'Preparacion real para luz, agua, energia y emergencias fuera de casa.',
+        'support' => 'Preparación real para luz, agua, energía y emergencias fuera de casa.',
         'cta' => 'Explora',
         'image' => '/public/assets/images/carousel/outdoor-supervivencia.webp',
         'image_mobile' => '/public/assets/images/carousel/outdoor-supervivencia.webp',
         'href' => '/outdoor-supervivencia',
     ],
     [
-        'title' => 'Viaje y<br>tecnologia',
-        'support' => 'Orden, seguridad y movilidad para viajar con menos friccion.',
+        'title' => 'Viaje y<br>tecnología',
+        'support' => 'Orden, seguridad y movilidad para viajar con menos fricción.',
         'cta' => 'Organiza',
         'image' => '/public/assets/images/carousel/viaje-tecnologia.webp',
         'image_mobile' => '/public/assets/images/carousel/viaje-tecnologia.webp',
         'href' => '/viaje-tecnologia',
     ],
     [
-        'title' => 'Entrenamiento y recuperacion',
+        'title' => 'Entrenamiento y recuperación',
         'support' => 'Rendimiento y descarga para activar, recuperar y sostener el ritmo.',
         'cta' => 'Entrena',
         'image' => '/public/assets/images/carousel/entrenamiento-recuperacion.webp',
@@ -33,8 +33,8 @@ $slides = [
         'href' => '/entrenamiento-recuperacion',
     ],
     [
-        'title' => 'Energia y autonomia',
-        'support' => 'Autonomia real para camper, caravana y vida fuera de casa.',
+        'title' => 'Energía y autonomía',
+        'support' => 'Autonomía real para camper, caravana y vida fuera de casa.',
         'cta' => 'Equipa',
         'image' => '/public/assets/images/carousel/energia-autonomia.webp',
         'image_mobile' => '/public/assets/images/carousel/energia-autonomia.webp',
@@ -61,7 +61,7 @@ $slides = [
                 $bg = $isActive ? "background-image: url('" . htmlspecialchars($slide['image'], ENT_QUOTES, 'UTF-8') . "');" : '';
                 ?>
                 <article
-                    class="carousel-slide<?= $isActive ? ' is-active' : '' ?><?= $slide['href'] === '/ia-robotica' ? ' carousel-slide--ia-robotica' : '' ?><?= $slide['href'] === '/dolor-ergonomia' ? ' carousel-slide--dolor-ergonomia' : '' ?><?= $slide['href'] === '/energia-autonomia' ? ' carousel-slide--energia-autonomia' : '' ?>"
+                    class="carousel-slide<?= $isActive ? ' is-active' : '' ?><?= $slide['href'] === '/ia-robotica' ? ' carousel-slide--ia-robotica' : '' ?><?= $slide['href'] === '/dolor-ergonomia' ? ' carousel-slide--dolor-ergonomia' : '' ?><?= $slide['href'] === '/viaje-tecnologia' ? ' carousel-slide--viaje-tecnologia' : '' ?><?= $slide['href'] === '/entrenamiento-recuperacion' ? ' carousel-slide--entrenamiento-recuperacion' : '' ?><?= $slide['href'] === '/energia-autonomia' ? ' carousel-slide--energia-autonomia' : '' ?>"
                     style="<?= $bg ?>"
                     data-bg="<?= htmlspecialchars($slide['image'], ENT_QUOTES, 'UTF-8') ?>"
                     data-bg-mobile="<?= htmlspecialchars($slide['image_mobile'], ENT_QUOTES, 'UTF-8') ?>"
@@ -85,11 +85,16 @@ $slides = [
                 </article>
             <?php endforeach; ?>
 
-            <div class="carousel-dots" id="homeCarouselDots">
-                <?php foreach ($slides as $index => $slide): ?>
-                    <button class="carousel-dot<?= $index === 0 ? ' is-active' : '' ?>" data-index="<?= $index ?>" aria-label="Ir al slide <?= $index + 1 ?>"></button>
-                <?php endforeach; ?>
-            </div>
+            <button type="button" class="carousel-arrow carousel-arrow--prev" id="homeCarouselPrev" aria-label="Anterior">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <button type="button" class="carousel-arrow carousel-arrow--next" id="homeCarouselNext" aria-label="Siguiente">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
         </div>
     </div>
 </section>
@@ -100,7 +105,8 @@ $slides = [
     if (!root) return;
 
     const slides = Array.from(root.querySelectorAll('.carousel-slide'));
-    const dots = Array.from(document.querySelectorAll('#homeCarouselDots .carousel-dot'));
+    const prevBtn = document.getElementById('homeCarouselPrev');
+    const nextBtn = document.getElementById('homeCarouselNext');
     const mobileQuery = window.matchMedia('(max-width: 640px)');
 
     let current = 0;
@@ -134,15 +140,15 @@ $slides = [
             preload.src = slideImage(next);
         }
 
-        dots.forEach((dot, i) => {
-            dot.classList.toggle('is-active', i === index);
-        });
-
         current = index;
     }
 
     function nextSlide() {
         showSlide((current + 1) % slides.length);
+    }
+
+    function prevSlide() {
+        showSlide((current - 1 + slides.length) % slides.length);
     }
 
     function startAuto() {
@@ -155,15 +161,26 @@ $slides = [
         timer = null;
     }
 
-    dots.forEach((dot) => {
-        dot.addEventListener('click', function () {
-            showSlide(parseInt(this.dataset.index, 10));
+    if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+            prevSlide();
             startAuto();
         });
-    });
+    }
+
+    if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+            nextSlide();
+            startAuto();
+        });
+    }
 
     root.addEventListener('mouseenter', stopAuto);
     root.addEventListener('mouseleave', startAuto);
+    root.addEventListener('focusin', stopAuto);
+    root.addEventListener('focusout', function (event) {
+        if (!root.contains(event.relatedTarget)) startAuto();
+    });
 
     if (mobileQuery.addEventListener) {
         mobileQuery.addEventListener('change', function () {

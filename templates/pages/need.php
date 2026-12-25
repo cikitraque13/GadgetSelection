@@ -78,15 +78,15 @@ if (!function_exists('h')) {
 
     <section class="gadget-list-section" id="gadgets">
         <div class="section-heading section-heading--commercial">
-            <p class="eyebrow">Seleccion GadgetSelection</p>
+            <p class="eyebrow">Selección GadgetSelection</p>
             <h2>Gadgets recomendados: <?php echo h($needTitle); ?></h2>
-            <p>Productos concretos para decidir rapido: imagen, criterio de uso y enlace a Amazon. Sin enciclopedia. Sin humo.</p>
+            <p>Productos concretos para decidir rápido: imagen, criterio de uso y enlace a Amazon. Sin enciclopedia. Sin humo.</p>
         </div>
 
         <?php if (empty($gadgets)): ?>
             <div class="empty-state">
-                <h3>Catalogo pendiente</h3>
-                <p>Todavia no hay gadgets publicados para esta necesidad.</p>
+                <h3>Catálogo pendiente</h3>
+                <p>Todavía no hay gadgets publicados para esta necesidad.</p>
             </div>
         <?php else: ?>
             <div class="gadget-grid gadget-grid--commercial">
