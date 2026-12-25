@@ -22,13 +22,5 @@
                 "title":  "Compresión muscular | GadgetSelection",
                 "description":  "Accesorios y sistemas de compresión para descanso muscular y recuperación tras esfuerzo."
             },
-    "body_links":  [
-                       "Para aplicar frío o calor después del esfuerzo, mira ",
-                       {
-                           "href":  "/entrenamiento-recuperacion/frio-calor-recuperacion",
-                           "text":  "frío y calor para la recuperación"
-                       },
-                       "."
-                   ],
     "status":  "draft"
 }
