@@ -151,8 +151,12 @@
 
 .carousel-shell{
     position:relative;
-    height:500px;
+    width:100%;
+    max-width:min(100%, calc((min(620px, calc(100vh - 130px))) * 1.5));
+    height:auto;
+    aspect-ratio:3 / 2;
     margin-top:0;
+    margin-inline:auto;
     border-radius:24px;
     overflow:hidden;
     background:#111827;
@@ -164,7 +168,8 @@
     display:flex;
     align-items:stretch;
     justify-content:flex-start;
-    background-size:cover;
+    background-color:#111827;
+    background-size:contain;
     background-position:center;
     background-repeat:no-repeat;
     opacity:0;
@@ -241,22 +246,24 @@
     width:44px;
     height:44px;
     padding:0;
-    border:1px solid rgba(255,255,255,.28);
-    border-radius:999px;
-    background:rgba(255,255,255,.18);
-    color:#ffffff;
+    border:none;
+    border-radius:0;
+    background:transparent;
+    color:#fff;
     cursor:pointer;
     transform:translateY(-50%);
-    backdrop-filter:blur(16px);
-    -webkit-backdrop-filter:blur(16px);
-    box-shadow:0 8px 24px rgba(0,0,0,.16);
-    transition:background .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+    backdrop-filter:none;
+    -webkit-backdrop-filter:none;
+    box-shadow:none;
+    opacity:.92;
+    transition:opacity .22s ease, transform .22s ease;
 }
 
 .carousel-arrow svg{
-    width:18px;
-    height:18px;
+    width:30px;
+    height:30px;
     display:block;
+    filter:drop-shadow(0 2px 6px rgba(0, 0, 0, 0.55));
 }
 
 .carousel-arrow--prev{
@@ -268,14 +275,17 @@
 }
 
 .carousel-arrow:hover{
-    background:rgba(255,255,255,.32);
-    border-color:rgba(255,255,255,.46);
-    box-shadow:0 10px 28px rgba(0,0,0,.2);
+    opacity:1;
+    background:transparent;
+    border:none;
+    box-shadow:none;
+    transform:translateY(-50%) scale(1.08);
 }
 
 .carousel-arrow:focus-visible{
-    outline:2px solid rgba(255,255,255,.86);
-    outline-offset:3px;
+    outline:2px solid rgba(255,255,255,.9);
+    outline-offset:4px;
+    opacity:1;
 }
 
 /* =========================
@@ -639,10 +649,6 @@
         grid-template-columns:repeat(2,minmax(0,1fr));
     }
 
-    .carousel-shell{
-        height:460px;
-    }
-
     .carousel-content{
         padding:44px 64px 74px;
         max-width:620px;
@@ -657,8 +663,13 @@
     }
 
     .carousel-arrow{
-        width:40px;
-        height:40px;
+        width:44px;
+        height:44px;
+    }
+
+    .carousel-arrow svg{
+        width:28px;
+        height:28px;
     }
 
     .carousel-arrow--prev{
@@ -865,7 +876,10 @@
     }
 
     .carousel-shell{
-        height:264px !important;
+        width:100% !important;
+        max-width:none !important;
+        height:auto !important;
+        aspect-ratio:3 / 2 !important;
         border-radius:16px !important;
     }
 
@@ -902,13 +916,18 @@
     }
 
     .carousel-arrow{
-        width:36px !important;
-        height:36px !important;
+        width:40px !important;
+        height:40px !important;
+        background:transparent !important;
+        border:none !important;
+        box-shadow:none !important;
+        backdrop-filter:none !important;
+        -webkit-backdrop-filter:none !important;
     }
 
     .carousel-arrow svg{
-        width:16px !important;
-        height:16px !important;
+        width:28px !important;
+        height:28px !important;
     }
 
     .carousel-arrow--prev{
@@ -1081,10 +1100,6 @@
 
 @media (max-width: 380px){
 
-    .carousel-shell{
-        height:248px !important;
-    }
-
     .carousel-content{
         padding:16px 50px 40px !important;
     }
@@ -1115,12 +1130,8 @@
     }
 }
 
-/* IA y Robotica - desktop image-only slide geometry */
+/* IA y Robotica - image-only slide geometry */
 @media (min-width:641px){
-    .carousel-shell:has(.carousel-slide--ia-robotica.is-active){
-        height:auto !important;
-        aspect-ratio:1922 / 818;
-    }
     .carousel-slide--ia-robotica .carousel-content{
         width:100%;
         max-width:none;
@@ -1139,7 +1150,7 @@
 .carousel-slide--ia-robotica{background-size:contain;background-position:center center;background-repeat:no-repeat;}
 .carousel-slide--ia-robotica .carousel-overlay{background:linear-gradient(90deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.08) 38%,rgba(0,0,0,.02) 100%);}
 @media(max-width:640px){
-    .carousel-slide--ia-robotica{background-size:cover;}
+    .carousel-slide--ia-robotica{background-size:contain;background-position:center center;background-repeat:no-repeat;}
     .carousel-slide--ia-robotica .carousel-content{
         width:100%;
         max-width:none !important;
@@ -1153,42 +1164,23 @@
 }
 
 
-/* Energia y autonomia - preserve dog and source luminosity */
-.carousel-slide--energia-autonomia{
-    background-size:cover;
-    background-position:center 44%;
-}
+/* Energia y autonomia - preserve source luminosity */
 .carousel-slide--energia-autonomia .carousel-overlay{
     background:linear-gradient(90deg,rgba(0,0,0,.16) 0%,rgba(0,0,0,.08) 38%,rgba(0,0,0,0) 100%);
 }
 @media(max-width:640px){
-    .carousel-slide--energia-autonomia{
-        background-size:cover;
-        background-position:center 20%;
-    }
     .carousel-slide--energia-autonomia .carousel-overlay{
         background:linear-gradient(180deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.06) 100%) !important;
     }
 }
 
-/* Dolor y ergonomia - preserve subjects and source luminosity */
-.carousel-slide--dolor-ergonomia{
-    background-position:center 20%;
-}
+/* Dolor y ergonomia - preserve source luminosity */
 .carousel-slide--dolor-ergonomia .carousel-overlay{
     background:linear-gradient(90deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,.27) 38%,rgba(0,0,0,.10) 100%);
 }
 @media(max-width:640px){
-    .carousel-slide--dolor-ergonomia{
-        background-position:center 20%;
-    }
     .carousel-slide--dolor-ergonomia .carousel-overlay{
         background:linear-gradient(180deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,.24) 100%) !important;
     }
-}
-
-.carousel-slide--viaje-tecnologia,
-.carousel-slide--entrenamiento-recuperacion{
-    background-position:center 20%;
 }
 

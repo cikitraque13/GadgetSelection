@@ -87,12 +87,12 @@ $slides = [
 
             <button type="button" class="carousel-arrow carousel-arrow--prev" id="homeCarouselPrev" aria-label="Anterior">
                 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                    <path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
             </button>
             <button type="button" class="carousel-arrow carousel-arrow--next" id="homeCarouselNext" aria-label="Siguiente">
                 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                    <path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
             </button>
         </div>
