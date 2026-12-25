@@ -25,8 +25,7 @@ if (!function_exists('h')) {
         <div class="need-hero__content">
             <p class="eyebrow">IA y Robótica</p>
             <h1>Hogar inteligente</h1>
-            <p class="aeo-answer"><?php echo h(Aeo::ensureAnswer(Aeo::needAnswer('Hogar inteligente', 'IA y Robótica', 'Robots y sistemas inteligentes para limpiar, mantener y automatizar tareas del hogar y el exterior.', count($gadgets)))); ?></p>
-            <?php require __DIR__ . '/../blocks/aeo-updated.php'; ?>
+            <p>Robots y sistemas inteligentes para limpiar, mantener y automatizar tareas del hogar y el exterior.</p>
             <div class="need-hero__actions">
                 <a href="#gadgets" class="need-primary-link" data-ga-nav data-ga-nav-area="need" data-ga-nav-group="need_hero" data-ga-nav-item="gadgets" data-ga-nav-destination-type="section" data-ga-nav-destination-id="gadgets">Ver gadgets recomendados</a>
             </div>
@@ -46,8 +45,6 @@ if (!function_exists('h')) {
             <h2>Gadgets recomendados: Hogar inteligente</h2>
             <p>Productos concretos para decidir rapido: imagen, criterio de uso y enlace a Amazon. Sin enciclopedia. Sin humo.</p>
         </div>
-
-        <?php require __DIR__ . '/../blocks/comparison-table.php'; ?>
 
         <div class="gadget-grid gadget-grid--commercial">
             <?php foreach ($gadgets as $gadget): ?>

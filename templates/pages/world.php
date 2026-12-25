@@ -353,19 +353,12 @@ $heroStyle = '';
 if ($worldHeroImage !== '') {
     $heroStyle = "background-image:url('" . h($worldHeroImage) . "');";
 }
-
-$worldAnswer = Aeo::ensureAnswer(Aeo::worldAnswer($worldId, $worldTitle, $worldDescription, count($needs)));
 ?>
 
 <section class="<?php echo h($rootClass); ?>"
          data-ga-world-view
          data-world-id="<?php echo h($worldId); ?>">
     <div class="container">
-        <nav class="breadcrumbs" aria-label="Migas de pan">
-            <a href="/">Inicio</a>
-            <span>›</span>
-            <strong><?php echo h($worldTitle); ?></strong>
-        </nav>
         <section class="landing-hero" aria-label="Hero del mundo">
             <div
                 class="landing-hero__background"
@@ -384,8 +377,7 @@ $worldAnswer = Aeo::ensureAnswer(Aeo::worldAnswer($worldId, $worldTitle, $worldD
                     <div class="landing-hero__primary">
                         <h1><?php echo h($heroTitle); ?></h1>
                         <a class="landing-hero__index-link" href="#world-index" data-ga-nav data-ga-nav-area="world" data-ga-nav-group="hero" data-ga-nav-item="world-index" data-ga-nav-destination-type="section" data-ga-nav-destination-id="world-index">Ver indice</a>
-                        <p class="landing-lead aeo-answer"><?php echo h($worldAnswer); ?></p>
-                        <?php require __DIR__ . '/../blocks/aeo-updated.php'; ?>
+                        <p class="landing-lead"><?php echo h($heroSupport); ?></p>
                     </div>
 
                     <?php if (!empty($heroBenefits)): ?>

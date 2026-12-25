@@ -2,7 +2,6 @@
 
 require_once __DIR__ . '/../seo/Support.php';
 require_once __DIR__ . '/../seo/JsonLd.php';
-require_once __DIR__ . '/../seo/Aeo.php';
 
 class View
 {
