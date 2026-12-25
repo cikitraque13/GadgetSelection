@@ -1,15 +1,21 @@
 <?php
 
+require_once __DIR__ . '/../seo/Support.php';
+require_once __DIR__ . '/../seo/JsonLd.php';
+require_once __DIR__ . '/../seo/Aeo.php';
+
 class View
 {
     public static function render($view, $data = [])
     {
-        $seo = self::buildSeo((string)$view, $data);
+        $template = (string)$view;
+        $seo = self::buildSeo($template, $data);
+        $jsonLd = JsonLd::graphsFor($template, $data, $seo);
 
         extract($data);
 
         // ruta absoluta a la vista
-        $view = __DIR__ . '/../../templates/' . $view . '.php';
+        $view = __DIR__ . '/../../templates/' . $template . '.php';
 
         // render del layout principal
         require __DIR__ . '/../../templates/layout/main.php';

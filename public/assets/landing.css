@@ -96,6 +96,41 @@
     line-height:1.55;
 }
 
+.landing-lead.aeo-answer,
+.landing-scenario .aeo-answer{
+    max-width:68ch;
+    font-size:1.05rem;
+    line-height:1.65;
+}
+
+.landing-scenario .aeo-updated{
+    margin:10px 0 0;
+    font-size:.92rem;
+    color:#f4f7fb;
+    opacity:.92;
+}
+
+.landing-scenario .breadcrumbs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:0 0 16px;
+    font-size:.92rem;
+    color:#f4f7fb;
+}
+
+.landing-scenario .breadcrumbs a{
+    color:#f4f7fb;
+}
+
+.landing-scenario.is-neutral .breadcrumbs,
+.landing-scenario.is-neutral .breadcrumbs a,
+.landing-scenario.is-neutral > .container > .aeo-updated,
+.landing-scenario.is-neutral > .container > h1,
+.landing-scenario.is-neutral > .container > .aeo-answer{
+    color:#1a1a1a;
+}
+
 .landing-benefits{
     display:grid;
     grid-template-columns:repeat(3,minmax(0,1fr));
@@ -882,13 +917,34 @@
         line-height:1 !important;
     }
 
-    .landing-lead,
+    .landing-lead:not(.aeo-answer),
     .landing-benefits,
     .landing-hero__footer,
     .landing-context-panel,
     .landing-diagnostic,
     .landing-bridge{
         display:none !important;
+    }
+
+    .landing-lead.aeo-answer{
+        display:block !important;
+        max-width:none;
+        font-size:15px;
+        line-height:1.5;
+        color:#f7fbff;
+    }
+
+    .landing-scenario .aeo-updated,
+    .landing-scenario .breadcrumbs,
+    .landing-scenario .breadcrumbs a{
+        color:#f4f7fb;
+    }
+
+    .landing-scenario.is-neutral .breadcrumbs,
+    .landing-scenario.is-neutral .breadcrumbs a,
+    .landing-scenario.is-neutral > .container > .aeo-updated,
+    .landing-scenario.is-neutral > .container > .aeo-answer{
+        color:#1a1a1a;
     }
 }
 

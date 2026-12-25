@@ -1099,7 +1099,7 @@
 .carousel-slide--ia-robotica{background-size:contain;background-position:center center;background-repeat:no-repeat;}
 .carousel-slide--ia-robotica .carousel-overlay{background:linear-gradient(90deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.08) 38%,rgba(0,0,0,.02) 100%);}
 @media(max-width:640px){
-    .carousel-slide--ia-robotica{background-image:url('/public/assets/images/ia-robotica/IA-y-robotica-hero-mobile.jpg') !important;background-size:cover;}
+    .carousel-slide--ia-robotica{background-size:cover;}
     .carousel-slide--ia-robotica .carousel-content{
         width:100%;
         max-width:none !important;
@@ -1143,5 +1143,28 @@
     .carousel-slide--dolor-ergonomia .carousel-overlay{
         background:linear-gradient(180deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,.24) 100%) !important;
     }
+}
+
+.home-aeo{
+    padding:20px 0 8px;
+}
+.home-aeo h1{
+    margin:0 0 12px;
+    font-size:clamp(1.6rem, 3vw, 2.2rem);
+    line-height:1.15;
+    letter-spacing:-0.03em;
+    color:#10211c;
+}
+.home-aeo .aeo-answer{
+    max-width:72ch;
+    margin:0 0 10px;
+    font-size:1.05rem;
+    line-height:1.65;
+    color:#24342e;
+}
+.home-aeo .aeo-updated{
+    margin:0;
+    font-size:.92rem;
+    color:#4b5c55;
 }
 

@@ -1,7 +1,7 @@
 <header class="site-header">
     <div class="header-container">
         <a href="/" class="logo" aria-label="Ir al inicio" data-ga-nav data-ga-nav-area="header" data-ga-nav-group="brand" data-ga-nav-item="logo" data-ga-nav-destination-type="home" data-ga-nav-destination-id="home">
-            <img src="/public/assets/logo_gadgetselection_premium.webp" alt="GadgetSelection">
+            <img src="/public/assets/logo_gadgetselection_premium.webp" alt="GadgetSelection" width="730" height="487">
         </a>
 
         <span class="sr-only">Gadgets seleccionados para escenarios reales</span>
