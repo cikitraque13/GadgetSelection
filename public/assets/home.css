@@ -1145,26 +1145,3 @@
     }
 }
 
-.home-aeo{
-    padding:20px 0 8px;
-}
-.home-aeo h1{
-    margin:0 0 12px;
-    font-size:clamp(1.6rem, 3vw, 2.2rem);
-    line-height:1.15;
-    letter-spacing:-0.03em;
-    color:#10211c;
-}
-.home-aeo .aeo-answer{
-    max-width:72ch;
-    margin:0 0 10px;
-    font-size:1.05rem;
-    line-height:1.65;
-    color:#24342e;
-}
-.home-aeo .aeo-updated{
-    margin:0;
-    font-size:.92rem;
-    color:#4b5c55;
-}
-

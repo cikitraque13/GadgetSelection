@@ -37,8 +37,7 @@ if (!function_exists('h')) {
         <div class="need-hero__content">
             <p class="eyebrow"><?php echo h($worldTitle); ?></p>
             <h1><?php echo h($needTitle); ?></h1>
-            <p class="aeo-answer"><?php echo h(Aeo::ensureAnswer(Aeo::needAnswer($needTitle, $worldTitle, $needDescription, count($gadgets)))); ?></p>
-            <?php require __DIR__ . '/../blocks/aeo-updated.php'; ?>
+            <p><?php echo h($needDescription); ?></p>
             <?php
             $bodyLinks = $need['body_links'] ?? [];
             if (is_array($bodyLinks) && $bodyLinks !== []) {
@@ -83,8 +82,6 @@ if (!function_exists('h')) {
             <h2>Gadgets recomendados: <?php echo h($needTitle); ?></h2>
             <p>Productos concretos para decidir rapido: imagen, criterio de uso y enlace a Amazon. Sin enciclopedia. Sin humo.</p>
         </div>
-
-        <?php require __DIR__ . '/../blocks/comparison-table.php'; ?>
 
         <?php if (empty($gadgets)): ?>
             <div class="empty-state">
