@@ -5,6 +5,7 @@ $slides = [
         'support' => 'Alivio y correccion para reducir tension y mejorar postura.',
         'cta' => 'Corrige',
         'image' => '/public/assets/images/carousel/dolor-ergonomia.webp',
+        'image_mobile' => '/public/assets/images/carousel/dolor-ergonomia.webp',
         'href' => '/dolor-ergonomia',
     ],
     [
@@ -12,6 +13,7 @@ $slides = [
         'support' => 'Preparacion real para luz, agua, energia y emergencias fuera de casa.',
         'cta' => 'Explora',
         'image' => '/public/assets/images/carousel/outdoor-supervivencia.webp',
+        'image_mobile' => '/public/assets/images/carousel/outdoor-supervivencia.webp',
         'href' => '/outdoor-supervivencia',
     ],
     [
@@ -19,6 +21,7 @@ $slides = [
         'support' => 'Orden, seguridad y movilidad para viajar con menos friccion.',
         'cta' => 'Organiza',
         'image' => '/public/assets/images/carousel/viaje-tecnologia.webp',
+        'image_mobile' => '/public/assets/images/carousel/viaje-tecnologia.webp',
         'href' => '/viaje-tecnologia',
     ],
     [
@@ -26,6 +29,7 @@ $slides = [
         'support' => 'Rendimiento y descarga para activar, recuperar y sostener el ritmo.',
         'cta' => 'Entrena',
         'image' => '/public/assets/images/carousel/entrenamiento-recuperacion.webp',
+        'image_mobile' => '/public/assets/images/carousel/entrenamiento-recuperacion.webp',
         'href' => '/entrenamiento-recuperacion',
     ],
     [
@@ -33,13 +37,16 @@ $slides = [
         'support' => 'Autonomia real para camper, caravana y vida fuera de casa.',
         'cta' => 'Equipa',
         'image' => '/public/assets/images/carousel/energia-autonomia.webp',
+        'image_mobile' => '/public/assets/images/carousel/energia-autonomia.webp',
         'href' => '/energia-autonomia',
     ],
     [
         'title' => '',
         'support' => '',
         'cta' => 'Descubre',
-        'image' => '/public/assets/images/ia-robotica/IA-y-robotica-hero.jpg',
+        'image' => '/public/assets/images/ia-robotica/IA-y-robotica-hero.webp',
+        'image_mobile' => '/public/assets/images/ia-robotica/IA-y-robotica-hero-mobile.webp',
+        'image_fallback' => '/public/assets/images/ia-robotica/IA-y-robotica-hero.jpg',
         'href' => '/ia-robotica',
     ],
 ];
@@ -49,7 +56,20 @@ $slides = [
     <div class="container">
         <div class="carousel-shell" id="homeCarousel">
             <?php foreach ($slides as $index => $slide): ?>
-                <article class="carousel-slide<?= $index === 0 ? ' is-active' : '' ?><?= $slide['href'] === '/ia-robotica' ? ' carousel-slide--ia-robotica' : '' ?><?= $slide['href'] === '/dolor-ergonomia' ? ' carousel-slide--dolor-ergonomia' : '' ?><?= $slide['href'] === '/energia-autonomia' ? ' carousel-slide--energia-autonomia' : '' ?>" style="background-image: url('<?= htmlspecialchars($slide['image'], ENT_QUOTES, 'UTF-8') ?>');" aria-hidden="<?= $index === 0 ? 'false' : 'true' ?>">
+                <?php
+                $isActive = $index === 0;
+                $bg = $isActive ? "background-image: url('" . htmlspecialchars($slide['image'], ENT_QUOTES, 'UTF-8') . "');" : '';
+                ?>
+                <article
+                    class="carousel-slide<?= $isActive ? ' is-active' : '' ?><?= $slide['href'] === '/ia-robotica' ? ' carousel-slide--ia-robotica' : '' ?><?= $slide['href'] === '/dolor-ergonomia' ? ' carousel-slide--dolor-ergonomia' : '' ?><?= $slide['href'] === '/energia-autonomia' ? ' carousel-slide--energia-autonomia' : '' ?>"
+                    style="<?= $bg ?>"
+                    data-bg="<?= htmlspecialchars($slide['image'], ENT_QUOTES, 'UTF-8') ?>"
+                    data-bg-mobile="<?= htmlspecialchars($slide['image_mobile'], ENT_QUOTES, 'UTF-8') ?>"
+                    <?php if (!empty($slide['image_fallback'])): ?>
+                    data-bg-fallback="<?= htmlspecialchars($slide['image_fallback'], ENT_QUOTES, 'UTF-8') ?>"
+                    <?php endif; ?>
+                    aria-hidden="<?= $isActive ? 'false' : 'true' ?>"
+                >
                     <div class="carousel-overlay"></div>
                     <div class="carousel-content">
                         <?php if ($slide['title'] !== ''): ?>
@@ -81,16 +101,38 @@ $slides = [
 
     const slides = Array.from(root.querySelectorAll('.carousel-slide'));
     const dots = Array.from(document.querySelectorAll('#homeCarouselDots .carousel-dot'));
+    const mobileQuery = window.matchMedia('(max-width: 640px)');
 
     let current = 0;
     let timer = null;
 
+    function slideImage(slide) {
+        if (mobileQuery.matches && slide.dataset.bgMobile) {
+            return slide.dataset.bgMobile;
+        }
+        return slide.dataset.bg || '';
+    }
+
+    function applyBackground(slide) {
+        const image = slideImage(slide);
+        if (!image) return;
+        slide.style.backgroundImage = "url('" + image + "')";
+        slide.dataset.bgLoaded = '1';
+    }
+
     function showSlide(index) {
         slides.forEach((slide, i) => {
             const active = i === index;
+            if (active) applyBackground(slide);
             slide.classList.toggle('is-active', active);
             slide.setAttribute('aria-hidden', active ? 'false' : 'true');
         });
+
+        const next = slides[(index + 1) % slides.length];
+        if (next && next.dataset.bgLoaded !== '1') {
+            const preload = new Image();
+            preload.src = slideImage(next);
+        }
 
         dots.forEach((dot, i) => {
             dot.classList.toggle('is-active', i === index);
@@ -122,6 +164,14 @@ $slides = [
 
     root.addEventListener('mouseenter', stopAuto);
     root.addEventListener('mouseleave', startAuto);
+
+    if (mobileQuery.addEventListener) {
+        mobileQuery.addEventListener('change', function () {
+            slides.forEach((slide) => {
+                if (slide.dataset.bgLoaded === '1') applyBackground(slide);
+            });
+        });
+    }
 
     showSlide(0);
     startAuto();

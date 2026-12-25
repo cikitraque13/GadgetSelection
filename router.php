@@ -1,7 +1,10 @@
 <?php
 
+require_once __DIR__ . '/app/system/Http.php';
+
 $uri = urldecode(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/');
 $root = __DIR__;
+$GLOBALS['gs_html_response'] = false;
 
 function sendStaticFile(string $file): void
 {
@@ -13,26 +16,28 @@ function sendStaticFile(string $file): void
     }
 
     $extension = strtolower(pathinfo($file, PATHINFO_EXTENSION));
+    $mimeTypes = Http::mimeTypes();
+    $contentType = $mimeTypes[$extension] ?? 'application/octet-stream';
+    $body = file_get_contents($file);
 
-    $mimeTypes = [
-        'css'  => 'text/css; charset=UTF-8',
-        'js'   => 'application/javascript; charset=UTF-8',
-        'txt'  => 'text/plain; charset=UTF-8',
-        'xml'  => 'application/xml; charset=UTF-8',
-        'png'  => 'image/png',
-        'jpg'  => 'image/jpeg',
-        'jpeg' => 'image/jpeg',
-        'webp' => 'image/webp',
-        'svg'  => 'image/svg+xml',
-        'gif'  => 'image/gif',
-        'ico'  => 'image/x-icon',
-    ];
-
-    if (isset($mimeTypes[$extension])) {
-        header('Content-Type: ' . $mimeTypes[$extension]);
+    if ($body === false) {
+        http_response_code(500);
+        echo '500 static read error';
+        exit;
     }
 
-    readfile($file);
+    $mtime = filemtime($file);
+    if ($mtime !== false) {
+        header('Last-Modified: ' . gmdate('D, d M Y H:i:s', $mtime) . ' GMT');
+        header('ETag: "' . sha1($file . '|' . $mtime . '|' . strlen($body)) . '"');
+    }
+
+    Http::sendBody(
+        $body,
+        $contentType,
+        Http::cacheControlForExtension($extension),
+        in_array($extension, Http::compressibleExtensions(), true)
+    );
     exit;
 }
 
@@ -83,5 +88,26 @@ if (str_starts_with($uri, '/public/')) {
 if ($uri === '/sitemap.xml' || $uri === '/robots.txt') {
     sendStaticFile($root . $uri);
 }
+
+$GLOBALS['gs_html_response'] = true;
+ob_start();
+
+register_shutdown_function(static function (): void {
+    if (empty($GLOBALS['gs_html_response'])) {
+        return;
+    }
+
+    $html = '';
+    while (ob_get_level() > 0) {
+        $html = (string)ob_get_clean() . $html;
+    }
+
+    $status = http_response_code();
+    if (!is_int($status) || $status < 100) {
+        $status = 200;
+    }
+
+    Http::sendHtml($html, $status);
+});
 
 require $root . '/index.php';

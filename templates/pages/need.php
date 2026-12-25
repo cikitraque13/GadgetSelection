@@ -37,7 +37,8 @@ if (!function_exists('h')) {
         <div class="need-hero__content">
             <p class="eyebrow"><?php echo h($worldTitle); ?></p>
             <h1><?php echo h($needTitle); ?></h1>
-            <p><?php echo h($needDescription); ?></p>
+            <p class="aeo-answer"><?php echo h(Aeo::ensureAnswer(Aeo::needAnswer($needTitle, $worldTitle, $needDescription, count($gadgets)))); ?></p>
+            <?php require __DIR__ . '/../blocks/aeo-updated.php'; ?>
             <?php
             $bodyLinks = $need['body_links'] ?? [];
             if (is_array($bodyLinks) && $bodyLinks !== []) {
@@ -70,7 +71,8 @@ if (!function_exists('h')) {
             <figure class="need-hero__image">
                 <img src="<?php echo h($needImage); ?>"
                      alt="<?php echo h($needTitle); ?>"
-                     fetchpriority="high">
+                     fetchpriority="high"
+                     <?php echo SeoSupport::imgAttrs($needImage); ?>>
             </figure>
         <?php endif; ?>
     </header>
@@ -81,6 +83,8 @@ if (!function_exists('h')) {
             <h2>Gadgets recomendados: <?php echo h($needTitle); ?></h2>
             <p>Productos concretos para decidir rapido: imagen, criterio de uso y enlace a Amazon. Sin enciclopedia. Sin humo.</p>
         </div>
+
+        <?php require __DIR__ . '/../blocks/comparison-table.php'; ?>
 
         <?php if (empty($gadgets)): ?>
             <div class="empty-state">
@@ -104,6 +108,7 @@ if (!function_exists('h')) {
                     $affiliateRel = (string)($gadget['affiliate_rel'] ?? 'sponsored nofollow noopener');
                     ?>
                     <article class="gadget-card gadget-card--commercial"
+                             id="<?php echo h($gadgetId); ?>"
                              data-ga-gadget-view
                              data-world-id="<?php echo h($worldId); ?>"
                              data-need-id="<?php echo h($needId); ?>"
@@ -114,7 +119,8 @@ if (!function_exists('h')) {
                             <figure class="gadget-card__image">
                                 <img src="<?php echo h($gadgetImage); ?>"
                                      alt="<?php echo h($gadgetTitle); ?>"
-                                     loading="lazy">
+                                     loading="lazy"
+                                     <?php echo SeoSupport::imgAttrs($gadgetImage); ?>>
                             </figure>
                         <?php endif; ?>
 

@@ -4,6 +4,10 @@ ob_start();
 require $view;
 $content = ob_get_clean();
 
+$templateName = (string)($template ?? '');
+$seo = is_array($seo ?? null) ? $seo : [];
+$jsonLd = is_array($jsonLd ?? null) ? $jsonLd : [];
+
 ?>
 
 <!DOCTYPE html>
@@ -45,14 +49,15 @@ $content = ob_get_clean();
     gtag('js', new Date());
     gtag('config', 'G-F9MMB1QKDH');
     </script>
-    <script defer src="/public/assets/analytics.js"></script>
-    <script defer src="/public/assets/pwa.js"></script>
+    <script defer src="<?= htmlspecialchars(SeoSupport::assetUrl('/public/assets/analytics.js'), ENT_QUOTES, 'UTF-8') ?>"></script>
+    <script defer src="<?= htmlspecialchars(SeoSupport::assetUrl('/public/assets/pwa.js'), ENT_QUOTES, 'UTF-8') ?>"></script>
 
-<link rel="stylesheet" href="/public/assets/styles.css">
+<?php if ($templateName === 'pages/home/home'): ?>
+<link rel="preload" as="image" href="/public/assets/images/carousel/dolor-ergonomia.webp" fetchpriority="high">
+<?php endif; ?>
 
-
-<link rel="stylesheet" href="/public/assets/css/world-need.css">
-    <link rel="stylesheet" href="/public/assets/editorial.css">
+<?= SeoSupport::stylesheetTags($templateName) ?>
+<?= JsonLd::renderScripts($jsonLd) ?>
 </head>
 
 <body>

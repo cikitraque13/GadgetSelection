@@ -25,7 +25,8 @@ if (!function_exists('h')) {
         <div class="need-hero__content">
             <p class="eyebrow">IA y Robótica</p>
             <h1>Drones y makers</h1>
-            <p>Drones, impresión 3D, robótica programable y herramientas para explorar, crear y experimentar.</p>
+            <p class="aeo-answer"><?php echo h(Aeo::ensureAnswer(Aeo::needAnswer('Drones y makers', 'IA y Robótica', 'Drones, impresión 3D, robótica programable y herramientas para explorar, crear y experimentar.', count($gadgets)))); ?></p>
+            <?php require __DIR__ . '/../blocks/aeo-updated.php'; ?>
             <div class="need-hero__actions">
                 <a href="#gadgets" class="need-primary-link" data-ga-nav data-ga-nav-area="need" data-ga-nav-group="need_hero" data-ga-nav-item="gadgets" data-ga-nav-destination-type="section" data-ga-nav-destination-id="gadgets">Ver gadgets recomendados</a>
             </div>
@@ -34,7 +35,8 @@ if (!function_exists('h')) {
         <figure class="need-hero__image">
             <img src="/public/assets/images/ia-robotica/drones-y-makers.jpg"
                  alt="Drones y makers"
-                 fetchpriority="high">
+                 fetchpriority="high"
+                 <?php echo SeoSupport::imgAttrs('/public/assets/images/ia-robotica/drones-y-makers.jpg'); ?>>
         </figure>
     </header>
 
@@ -44,6 +46,8 @@ if (!function_exists('h')) {
             <h2>Gadgets recomendados: Drones y makers</h2>
             <p>Productos concretos para decidir rapido: imagen, criterio de uso y enlace a Amazon. Sin enciclopedia. Sin humo.</p>
         </div>
+
+        <?php require __DIR__ . '/../blocks/comparison-table.php'; ?>
 
         <div class="gadget-grid gadget-grid--commercial">
             <?php foreach ($gadgets as $gadget): ?>
@@ -61,6 +65,7 @@ if (!function_exists('h')) {
                 $affiliateRel = (string)($gadget['affiliate_rel'] ?? 'sponsored nofollow noopener');
                 ?>
                 <article class="gadget-card gadget-card--commercial"
+                         id="<?php echo h($gadgetId); ?>"
                          data-ga-gadget-view
                          data-world-id="ia-robotica"
                          data-need-id="drones-y-makers"
@@ -71,7 +76,8 @@ if (!function_exists('h')) {
                         <figure class="gadget-card__image">
                             <img src="<?php echo h($gadgetImage); ?>"
                                  alt="<?php echo h($gadgetTitle); ?>"
-                                 loading="lazy">
+                                 loading="lazy"
+                                 <?php echo SeoSupport::imgAttrs($gadgetImage); ?>>
                         </figure>
                     <?php endif; ?>
 
