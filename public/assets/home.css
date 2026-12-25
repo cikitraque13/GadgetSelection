@@ -189,7 +189,7 @@
     position:relative;
     z-index:3;
     max-width:720px;
-    padding:52px 56px 82px;
+    padding:52px 72px 82px;
     color:#ffffff;
 }
 
@@ -260,11 +260,11 @@
 }
 
 .carousel-arrow--prev{
-    left:16px;
+    left:10px;
 }
 
 .carousel-arrow--next{
-    right:16px;
+    right:10px;
 }
 
 .carousel-arrow:hover{
@@ -644,7 +644,7 @@
     }
 
     .carousel-content{
-        padding:44px 32px 74px;
+        padding:44px 64px 74px;
         max-width:620px;
     }
 
@@ -662,11 +662,11 @@
     }
 
     .carousel-arrow--prev{
-        left:12px;
+        left:8px;
     }
 
     .carousel-arrow--next{
-        right:12px;
+        right:8px;
     }
 
     .home-cta-card{
@@ -1126,12 +1126,12 @@
         max-width:none;
         display:flex;
         align-items:flex-end;
-        padding:0 56px 82px;
+        padding:0 72px 82px;
     }
 }
 @media (min-width:641px) and (max-width:1024px){
     .carousel-slide--ia-robotica .carousel-content{
-        padding:0 32px 74px;
+        padding:0 64px 74px;
     }
 }
 
